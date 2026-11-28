@@ -9709,3 +9709,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0a98039f65cf9079e26740,2026-11-28T21:43:54Z,2026-11-28T08:59:47Z,Mineta,test/7a41728a/1,STC,0,10+0.1,1,0,2,rejected,88928,-0.46,1.05,763.6
 6b0b4b1f9f65cf9079e27431,2026-11-28T21:57:20Z,2026-11-28T21:43:59Z,fwoodruff,root-confirm-defer,STC,0,10+0.1,1,0,2,failed,128,8.14,25.50,1.1
 6b0a771e9f65cf9079e266e7,2026-11-28T22:28:14Z,2026-11-28T06:39:26Z,luiscortespenguin,lab/learn-confirmed-tt-cutoff,STC,0,10+0.1,1,0,2,stopped,108032,0.04,1.01,927.6
+6b078fdf9f65cf9079e25d20,2026-11-28T23:03:03Z,2026-11-26T01:48:15Z,AdrianStockfish,ttPvNMP2,STC,0,10+0.1,1,0,2,rejected,30336,-2.39,1.91,260.5
+6b09b2f09f65cf9079e262e6,2026-11-28T23:04:01Z,2026-11-27T16:42:24Z,Vizvezdenec,fishermanRook1,STC,0,10+0.1,1,0,2,rejected,100128,-0.38,1.05,859.8
+6b0ab9119f65cf9079e26775,2026-11-28T23:34:28Z,2026-11-28T11:20:49Z,feeling4vibes,test/check-extensions-near-horizon,STC,0,10+0.1,1,0,2,rejected,67328,-0.82,1.29,578.1
+6b09ecac9f65cf9079e265f5,2026-11-28T23:41:30Z,2026-11-27T20:48:44Z,shawnxu,test1777,STC,1,10+0.1,1,0,2,rejected,145376,-0.11,0.88,1248.3
