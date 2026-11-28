@@ -9704,3 +9704,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b088bd29f65cf9079e25fef,2026-11-28T19:33:00Z,2026-11-26T19:43:14Z,feeling4vibes,test/higher-nmp-margin-in-ttpv,STC,0,10+0.1,1,0,2,rejected,207232,0.07,0.73,1779.4
 6b0744a09f65cf9079e25c65,2026-11-28T19:50:22Z,2026-11-25T20:27:12Z,Vizvezdenec,ttmrCutNode3,STC,0,10+0.1,1,0,2,passed,216256,0.90,0.72,1856.9
 6b077f3f9f65cf9079e25cef,2026-11-28T20:47:03Z,2026-11-26T00:37:19Z,tsoj,se-node-count-log64int,LTC,0,60+0.6,1,0.5,2.5,passed,199320,1.09,0.70,10269.0
+6b07a9549f65cf9079e25d43,2026-11-28T21:04:48Z,2026-11-26T03:36:52Z,AdrianStockfish,R_Both1,STC,0,10+0.1,1,0,2,rejected,91552,-0.46,1.10,786.1
+6b08897c9f65cf9079e25fea,2026-11-28T21:12:55Z,2026-11-26T19:33:16Z,amebaleon,unify-history-weights,STC,0,10+0.1,1,0,2,passed,299712,0.78,0.61,2573.5
+6b0a98039f65cf9079e26740,2026-11-28T21:43:54Z,2026-11-28T08:59:47Z,Mineta,test/7a41728a/1,STC,0,10+0.1,1,0,2,rejected,88928,-0.46,1.05,763.6
