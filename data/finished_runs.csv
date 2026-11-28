@@ -9695,3 +9695,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b07bcdf9f65cf9079e25d56,2026-11-28T16:12:18Z,2026-11-26T05:00:15Z,AdrianStockfish,R_Both3,STC,0,10+0.1,1,0,2,rejected,126208,-0.20,0.93,1083.7
 6b06ca219f65cf9079e25ae8,2026-11-28T16:16:47Z,2026-11-25T11:44:33Z,Kaz,kaz-contcorr02,SMP,0,5+0.05,8,0,2,rejected,277136,0.17,0.61,9518.7
 6b09b9b59f65cf9079e262ff,2026-11-28T16:29:24Z,2026-11-27T17:11:17Z,fwoodruff,tt-cut-depth-margin,STC,0,10+0.1,1,0,2,rejected,67936,-0.80,1.28,583.3
+6b09cfcf9f65cf9079e265c8,2026-11-28T16:48:46Z,2026-11-27T18:45:35Z,Mineta,test/5bdfd3e1/1,STC,0,10+0.1,1,0,2,rejected,291104,0.18,0.58,2499.6
