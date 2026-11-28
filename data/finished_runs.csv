@@ -9701,3 +9701,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0af9179f65cf9079e26e8b,2026-11-28T18:00:34Z,2026-11-28T15:53:59Z,fauzi2,altri4,STC,0,10+0.1,1,0,2,stopped,10080,-2.41,3.32,86.6
 6b0ad9a69f65cf9079e267af,2026-11-28T18:18:00Z,2026-11-28T13:39:50Z,fauzi2,altri3,SMP,0,5+0.05,8,0,2,stopped,6888,-0.20,3.92,236.6
 6b0882fe9f65cf9079e25fdb,2026-11-28T18:36:06Z,2026-11-26T19:05:34Z,Shreeyans,hist-depth-eval-surprise,STC,0,10+0.1,1,0,2,passed,212384,0.90,0.72,1823.7
+6b088bd29f65cf9079e25fef,2026-11-28T19:33:00Z,2026-11-26T19:43:14Z,feeling4vibes,test/higher-nmp-margin-in-ttpv,STC,0,10+0.1,1,0,2,rejected,207232,0.07,0.73,1779.4
