@@ -9696,3 +9696,8 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b06ca219f65cf9079e25ae8,2026-11-28T16:16:47Z,2026-11-25T11:44:33Z,Kaz,kaz-contcorr02,SMP,0,5+0.05,8,0,2,rejected,277136,0.17,0.61,9518.7
 6b09b9b59f65cf9079e262ff,2026-11-28T16:29:24Z,2026-11-27T17:11:17Z,fwoodruff,tt-cut-depth-margin,STC,0,10+0.1,1,0,2,rejected,67936,-0.80,1.28,583.3
 6b09cfcf9f65cf9079e265c8,2026-11-28T16:48:46Z,2026-11-27T18:45:35Z,Mineta,test/5bdfd3e1/1,STC,0,10+0.1,1,0,2,rejected,291104,0.18,0.58,2499.6
+6b0ab9329f65cf9079e26777,2026-11-28T17:46:20Z,2026-11-28T11:21:22Z,fwoodruff,lmr-late-cutoffs,STC,0,10+0.1,1,0,2,rejected,21376,-3.54,2.27,183.5
+6b09e2ac9f65cf9079e265df,2026-11-28T17:49:48Z,2026-11-27T20:06:04Z,Shreeyans,evaldiff-gate,STC,0,10+0.1,1,0,2,rejected,90592,-0.48,1.10,777.9
+6b0af9179f65cf9079e26e8b,2026-11-28T18:00:34Z,2026-11-28T15:53:59Z,fauzi2,altri4,STC,0,10+0.1,1,0,2,stopped,10080,-2.41,3.32,86.6
+6b0ad9a69f65cf9079e267af,2026-11-28T18:18:00Z,2026-11-28T13:39:50Z,fauzi2,altri3,SMP,0,5+0.05,8,0,2,stopped,6888,-0.20,3.92,236.6
+6b0882fe9f65cf9079e25fdb,2026-11-28T18:36:06Z,2026-11-26T19:05:34Z,Shreeyans,hist-depth-eval-surprise,STC,0,10+0.1,1,0,2,passed,212384,0.90,0.72,1823.7
