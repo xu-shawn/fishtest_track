@@ -9703,3 +9703,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0882fe9f65cf9079e25fdb,2026-11-28T18:36:06Z,2026-11-26T19:05:34Z,Shreeyans,hist-depth-eval-surprise,STC,0,10+0.1,1,0,2,passed,212384,0.90,0.72,1823.7
 6b088bd29f65cf9079e25fef,2026-11-28T19:33:00Z,2026-11-26T19:43:14Z,feeling4vibes,test/higher-nmp-margin-in-ttpv,STC,0,10+0.1,1,0,2,rejected,207232,0.07,0.73,1779.4
 6b0744a09f65cf9079e25c65,2026-11-28T19:50:22Z,2026-11-25T20:27:12Z,Vizvezdenec,ttmrCutNode3,STC,0,10+0.1,1,0,2,passed,216256,0.90,0.72,1856.9
+6b077f3f9f65cf9079e25cef,2026-11-28T20:47:03Z,2026-11-26T00:37:19Z,tsoj,se-node-count-log64int,LTC,0,60+0.6,1,0.5,2.5,passed,199320,1.09,0.70,10269.0
