@@ -9707,3 +9707,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b07a9549f65cf9079e25d43,2026-11-28T21:04:48Z,2026-11-26T03:36:52Z,AdrianStockfish,R_Both1,STC,0,10+0.1,1,0,2,rejected,91552,-0.46,1.10,786.1
 6b08897c9f65cf9079e25fea,2026-11-28T21:12:55Z,2026-11-26T19:33:16Z,amebaleon,unify-history-weights,STC,0,10+0.1,1,0,2,passed,299712,0.78,0.61,2573.5
 6b0a98039f65cf9079e26740,2026-11-28T21:43:54Z,2026-11-28T08:59:47Z,Mineta,test/7a41728a/1,STC,0,10+0.1,1,0,2,rejected,88928,-0.46,1.05,763.6
+6b0b4b1f9f65cf9079e27431,2026-11-28T21:57:20Z,2026-11-28T21:43:59Z,fwoodruff,root-confirm-defer,STC,0,10+0.1,1,0,2,failed,128,8.14,25.50,1.1
+6b0a771e9f65cf9079e266e7,2026-11-28T22:28:14Z,2026-11-28T06:39:26Z,luiscortespenguin,lab/learn-confirmed-tt-cutoff,STC,0,10+0.1,1,0,2,stopped,108032,0.04,1.01,927.6
