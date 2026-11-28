@@ -9686,3 +9686,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b09e34d9f65cf9079e265e5,2026-11-28T13:49:33Z,2026-11-27T20:08:45Z,Shreeyans,lmr-ttdepth-nonpv,STC,0,10+0.1,1,0,2,rejected,61728,-0.93,1.34,530.0
 6b0ac4699f65cf9079e2678c,2026-11-28T14:09:55Z,2026-11-28T12:09:13Z,fauzi2,altri1,STC,0,10+0.1,1,0,2,stopped,9536,-1.86,3.37,81.9
 6b078e939f65cf9079e25d18,2026-11-28T14:10:31Z,2026-11-26T01:42:43Z,Kaz,kaz-contcorr02-take6,STC,0,10+0.1,1,0,2,rejected,295584,0.20,0.61,2538.1
+6b08bf7a9f65cf9079e26062,2026-11-28T14:46:53Z,2026-11-26T23:23:38Z,sg,alphaEvalLmr2,STC,0,10+0.1,1,0,2,rejected,129568,-0.18,0.92,1112.6
+6b06da7b9f65cf9079e25afd,2026-11-28T15:12:45Z,2026-11-25T12:54:19Z,AdrianStockfish,noIncrease,STC,0,10+0.1,1,0,2,rejected,199936,0.06,0.75,1716.8
+6b0a60919f65cf9079e266af,2026-11-28T15:35:29Z,2026-11-28T05:03:13Z,AdrianStockfish,corrValue,STC,0,10+0.1,1,0,2,rejected,24096,-3.11,2.15,206.9
