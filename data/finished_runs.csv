@@ -9755,3 +9755,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0c769d9f65cf9079e2780c,2026-11-29T20:12:35Z,2026-11-29T19:01:49Z,CoderProandTester,lmp-tweak-clean,STC,0,10+0.1,1,0,2,stopped,7424,-4.02,3.81,63.7
 6b0c2ca59f65cf9079e27587,2026-11-29T20:13:15Z,2026-11-29T13:46:13Z,Fisherman,TTMoveHistDepth,STC,0,10+0.1,1,0,2,rejected,52224,-1.18,1.46,448.4
 6b0c7bc09f65cf9079e27813,2026-11-29T20:39:19Z,2026-11-29T19:23:44Z,flamerare,fishtest-v6-gate6-cc5e425ce9a2-4c8a91a76504,STC,0,10+0.1,1,0,2,stopped,6176,-2.59,4.25,53.0
+6b0b70919f65cf9079e2747b,2026-11-29T20:58:27Z,2026-11-29T00:23:45Z,xoto,tmdecay1,SPSA,0,10+0.1,1,,,completed,159000,-0.63,0.83,1365.3
+6b088bc59f65cf9079e25fed,2026-11-29T21:13:49Z,2026-11-26T19:43:01Z,shawnxu,test1776,STC,1,10+0.1,1,0,2,rejected,539072,0.33,0.46,4628.8
