@@ -9752,3 +9752,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0be7d09f65cf9079e2752d,2026-11-29T18:22:57Z,2026-11-29T08:52:32Z,rn,depth-cap,STC,0,10+0.1,1,0,2,rejected,60320,-0.96,1.35,517.9
 6b0c662a9f65cf9079e275f5,2026-11-29T19:10:51Z,2026-11-29T17:51:38Z,flamerare,fishtest-v6-gate6-cc5e425ce9a2-37357d5b679d,STC,0,10+0.1,1,0,2,stopped,5792,-3.66,4.34,49.7
 6b0ac8d59f65cf9079e26793,2026-11-29T19:44:20Z,2026-11-28T12:28:05Z,Gruenerapfel,alternative-failhighrecover-v2,LTC,0,60+0.6,1,0.5,2.5,rejected,144240,0.12,0.81,7431.2
+6b0c769d9f65cf9079e2780c,2026-11-29T20:12:35Z,2026-11-29T19:01:49Z,CoderProandTester,lmp-tweak-clean,STC,0,10+0.1,1,0,2,stopped,7424,-4.02,3.81,63.7
+6b0c2ca59f65cf9079e27587,2026-11-29T20:13:15Z,2026-11-29T13:46:13Z,Fisherman,TTMoveHistDepth,STC,0,10+0.1,1,0,2,rejected,52224,-1.18,1.46,448.4
+6b0c7bc09f65cf9079e27813,2026-11-29T20:39:19Z,2026-11-29T19:23:44Z,flamerare,fishtest-v6-gate6-cc5e425ce9a2-4c8a91a76504,STC,0,10+0.1,1,0,2,stopped,6176,-2.59,4.25,53.0
