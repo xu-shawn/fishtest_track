@@ -9758,3 +9758,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0b70919f65cf9079e2747b,2026-11-29T20:58:27Z,2026-11-29T00:23:45Z,xoto,tmdecay1,SPSA,0,10+0.1,1,,,completed,159000,-0.63,0.83,1365.3
 6b088bc59f65cf9079e25fed,2026-11-29T21:13:49Z,2026-11-26T19:43:01Z,shawnxu,test1776,STC,1,10+0.1,1,0,2,rejected,539072,0.33,0.46,4628.8
 6b0798489f65cf9079e25d2a,2026-11-29T22:10:58Z,2026-11-26T02:24:08Z,AdrianStockfish,ttPvSoft,STC,0,10+0.1,1,0,2,rejected,294176,0.19,0.61,2526.0
+6b0c68019f65cf9079e275f9,2026-11-29T22:57:27Z,2026-11-29T17:59:29Z,rn,depth-cap,STC,0,10+0.1,1,0,2,rejected,23328,-3.26,2.19,200.3
+6b09155c9f65cf9079e260bb,2026-11-29T23:17:37Z,2026-11-27T05:30:04Z,feeling4vibes,test/adaptive-probcut-depth,LTC,0,60+0.6,1,0.5,2.5,rejected,205092,0.29,0.69,10566.3
