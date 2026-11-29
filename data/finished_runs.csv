@@ -9717,3 +9717,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0799739f65cf9079e25d2d,2026-11-29T00:03:11Z,2026-11-26T02:29:07Z,AdrianStockfish,all,STC,0,10+0.1,1,0,2,rejected,35872,-1.92,1.75,308.0
 6b0b433a9f65cf9079e2742b,2026-11-29T00:03:23Z,2026-11-28T21:10:18Z,rn,simp-depth12,STC,0,10+0.1,1,-1.75,0.25,rejected,16576,-5.60,2.58,142.3
 6b0b577f9f65cf9079e27444,2026-11-29T00:47:54Z,2026-11-28T22:36:47Z,luiscortespenguin,lab/quiet-discovered-checks-6d8ba951,STC,0,10+0.1,1,0,2,stopped,15360,-0.84,2.69,131.9
+6afe068e2ff81bd6a6344250,2026-11-29T02:23:34Z,2026-11-18T20:11:58Z,Fisherman,CapHist,LTC,0,60+0.6,1,0.5,2.5,passed,457380,0.86,0.46,23564.2
