@@ -9742,3 +9742,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0b52329f65cf9079e27439,2026-11-29T15:09:46Z,2026-11-28T22:14:10Z,Vizvezdenec,ttmrCutNodeI2,STC,0,10+0.1,1,0,2,rejected,78240,-0.62,1.19,671.8
 6b0af2779f65cf9079e26cf1,2026-11-29T15:20:58Z,2026-11-28T15:25:43Z,sg,cram2_i8_array_embed_move_order4,Nodestime,0,100+1,1,0,2,rejected,56024,-1.07,1.41,4810.6
 6b0baebb9f65cf9079e274c4,2026-11-29T15:24:11Z,2026-11-29T04:48:59Z,Fisherman,KingFlankHist,STC,0,10+0.1,1,0,2,rejected,86400,-0.51,1.13,741.9
+6b0870bc9f65cf9079e25fcb,2026-11-29T15:55:02Z,2026-11-26T17:47:40Z,Vizvezdenec,ttmrCutNodeReb1,LTC,0,60+0.6,1,0.5,2.5,rejected,124638,0.03,0.88,6421.3
+6b0446ad9f65cf9079e256ee,2026-11-29T16:18:43Z,2026-11-23T13:59:09Z,Vizvezdenec,rebLTC1,LTC,0,60+0.6,1,0.5,2.5,rejected,225438,0.32,0.65,11614.6
+6b0a5cbd9f65cf9079e266a6,2026-11-29T16:41:58Z,2026-11-28T04:46:53Z,AdrianStockfish,beta3,STC,0,10+0.1,1,0,2,rejected,174784,-0.02,0.79,1500.8
