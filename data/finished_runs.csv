@@ -9713,3 +9713,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b09b2f09f65cf9079e262e6,2026-11-28T23:04:01Z,2026-11-27T16:42:24Z,Vizvezdenec,fishermanRook1,STC,0,10+0.1,1,0,2,rejected,100128,-0.38,1.05,859.8
 6b0ab9119f65cf9079e26775,2026-11-28T23:34:28Z,2026-11-28T11:20:49Z,feeling4vibes,test/check-extensions-near-horizon,STC,0,10+0.1,1,0,2,rejected,67328,-0.82,1.29,578.1
 6b09ecac9f65cf9079e265f5,2026-11-28T23:41:30Z,2026-11-27T20:48:44Z,shawnxu,test1777,STC,1,10+0.1,1,0,2,rejected,145376,-0.11,0.88,1248.3
+6b0909d19f65cf9079e260ab,2026-11-29T00:01:20Z,2026-11-27T04:40:49Z,sg,alphaEvalLmr3,STC,0,10+0.1,1,0,2,rejected,177536,-0.00,0.79,1524.4
+6b0799739f65cf9079e25d2d,2026-11-29T00:03:11Z,2026-11-26T02:29:07Z,AdrianStockfish,all,STC,0,10+0.1,1,0,2,rejected,35872,-1.92,1.75,308.0
+6b0b433a9f65cf9079e2742b,2026-11-29T00:03:23Z,2026-11-28T21:10:18Z,rn,simp-depth12,STC,0,10+0.1,1,-1.75,0.25,rejected,16576,-5.60,2.58,142.3
