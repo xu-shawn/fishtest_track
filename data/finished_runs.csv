@@ -9723,3 +9723,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b07c0b69f65cf9079e25e2c,2026-11-29T04:25:13Z,2026-11-26T05:16:38Z,AdrianStockfish,R_Both4,STC,0,10+0.1,1,0,2,passed,207168,0.91,0.73,1778.9
 6af4e3ed8e7fb2e78bc1d081,2026-11-29T05:22:39Z,2026-11-11T21:53:49Z,Fisherman,MinorKing,STC,0,10+0.1,1,0,2,rejected,632608,0.35,0.42,5432.0
 6b09339e9f65cf9079e26122,2026-11-29T05:41:12Z,2026-11-27T07:39:10Z,fwoodruff,correction-effort,STC,0,10+0.1,1,0,2,passed,180192,0.97,0.78,1547.2
+6b0b69a59f65cf9079e2746e,2026-11-29T05:55:09Z,2026-11-28T23:54:13Z,sg,alphaEvalLmr4,STC,0,10+0.1,1,0,2,rejected,27456,-2.71,2.03,235.8
