@@ -9268,7 +9268,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6aef5b8220cd2dc3f03d242b,2026-11-13T19:17:13Z,2026-11-07T17:10:26Z,sg,history_update_stat_score,STC,0,10+0.1,1,0,2,rejected,195424,0.04,0.75,1678.0
 6af0914289c6931c272dea9e,2026-11-13T19:47:32Z,2026-11-08T15:12:02Z,rjhanson,movepick-hoist-histories,STC,0,10+0.1,1,0,2,passed,292192,0.75,0.59,2509.0
 6af69ddd8e7fb2e78bc1d375,2026-11-13T23:37:40Z,2026-11-13T05:19:25Z,AdrianStockfish,orderCheck,STC,0,10+0.1,1,0,2,rejected,23392,-3.22,2.17,200.9
-6af4e3ed8e7fb2e78bc1d081,2026-11-14T00:07:37Z,2026-11-11T21:53:49Z,Fisherman,MinorKing,STC,0,10+0.1,1,0,2,stopped,30016,-1.54,1.92,257.7
 6af5f7ab8e7fb2e78bc1d26d,2026-11-14T00:14:13Z,2026-11-12T17:30:19Z,sg,nm_refutation,STC,0,10+0.1,1,0,2,rejected,33504,-2.09,1.82,287.7
 6aed8acd20cd2dc3f03d2079,2026-11-14T01:54:48Z,2026-11-06T08:07:41Z,sawmaker,arena/0ebfbdff-stockfish,STC,0,10+0.1,1,0,2,rejected,471648,0.31,0.49,4049.9
 6af2c5d88e7fb2e78bc1cce8,2026-11-14T01:56:35Z,2026-11-10T07:20:56Z,sawmaker,arena/1fb87027-stockfish,STC,0,10+0.1,1,0,2,rejected,114880,-0.27,0.99,986.4
@@ -9722,3 +9721,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0b63ad9f65cf9079e2745c,2026-11-29T02:53:25Z,2026-11-28T23:28:45Z,xoto,tmdecay1,STC,0,10+0.1,1,0,2,rejected,14944,-5.18,2.65,128.3
 6b0b58869f65cf9079e27448,2026-11-29T04:21:07Z,2026-11-28T22:41:10Z,shawnxu,test1779,STC,0,10+0.1,1,0,2,rejected,32704,-2.17,1.84,280.8
 6b07c0b69f65cf9079e25e2c,2026-11-29T04:25:13Z,2026-11-26T05:16:38Z,AdrianStockfish,R_Both4,STC,0,10+0.1,1,0,2,passed,207168,0.91,0.73,1778.9
+6af4e3ed8e7fb2e78bc1d081,2026-11-29T05:22:39Z,2026-11-11T21:53:49Z,Fisherman,MinorKing,STC,0,10+0.1,1,0,2,rejected,632608,0.35,0.42,5432.0
+6b09339e9f65cf9079e26122,2026-11-29T05:41:12Z,2026-11-27T07:39:10Z,fwoodruff,correction-effort,STC,0,10+0.1,1,0,2,passed,180192,0.97,0.78,1547.2
