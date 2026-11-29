@@ -9735,3 +9735,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0b55a59f65cf9079e2743f,2026-11-29T13:20:26Z,2026-11-28T22:28:53Z,luiscortespenguin,lab/singular-refutation-order-stack-6d8ba951,STC,0,10+0.1,1,0,2,stopped,119264,-0.16,0.96,1024.1
 6b0aaa7e9f65cf9079e2675f,2026-11-29T13:33:14Z,2026-11-28T10:18:38Z,xoto,tmred3,STC,0,10+0.1,1,-1.75,0.25,rejected,211072,-0.77,0.71,1812.4
 6b0b2ee79f65cf9079e273e0,2026-11-29T13:33:15Z,2026-11-28T19:43:35Z,Shreeyans,hist-depth-eval-surprise,LTC,0,60+0.6,1,0.5,2.5,passed,136572,1.28,0.84,7036.2
+6b0c37fb9f65cf9079e27599,2026-11-29T14:34:35Z,2026-11-29T14:34:35Z,CoderProandTester,my-development,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b0c38189f65cf9079e2759b,2026-11-29T14:35:04Z,2026-11-29T14:35:04Z,CoderProandTester,my-development,LTC,0,60+0.6,1,0.5,2.5,stopped,0,,,0.0
+6b0c3a0a9f65cf9079e275a4,2026-11-29T14:43:22Z,2026-11-29T14:43:22Z,CoderProandTester,my-development,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
