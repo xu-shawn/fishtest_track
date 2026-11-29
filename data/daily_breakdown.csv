@@ -5648,26 +5648,27 @@ date,kind,name,core_hours,count_hours,mnps_hours
 2026-11-29,arch,x86-64-bmi2,8159.1,797.4,4883.1
 2026-11-29,arch,x86-64-sse41-popcnt,722.0,76.0,190.4
 2026-11-29,arch,x86-64-vnni512,16.0,1.0,12.3
-2026-11-29,author,0x539,4996.1,30.0,
-2026-11-29,author,AdrianStockfish,9809.8,70.0,
-2026-11-29,author,amebaleon,8143.1,19.0,
-2026-11-29,author,Disservin,7938.1,16.0,
-2026-11-29,author,fauzi2,12088.8,57.0,
-2026-11-29,author,feeling4vibes,16818.9,77.0,
-2026-11-29,author,Fisherman,7463.6,32.5,
+2026-11-29,author,0x539,5147.8,30.6,
+2026-11-29,author,AdrianStockfish,10204.3,72.5,
+2026-11-29,author,amebaleon,8471.9,19.6,
+2026-11-29,author,CoderProandTester,55.0,0.6,
+2026-11-29,author,Disservin,8208.1,16.6,
+2026-11-29,author,fauzi2,12539.6,58.9,
+2026-11-29,author,feeling4vibes,17412.6,80.2,
+2026-11-29,author,Fisherman,7531.9,33.1,
 2026-11-29,author,flamerare,1013.0,11.0,
-2026-11-29,author,fwoodruff,21147.1,102.0,
-2026-11-29,author,Gruenerapfel,15873.4,31.0,
-2026-11-29,author,Kaz,8359.0,19.0,
+2026-11-29,author,fwoodruff,21791.3,105.8,
+2026-11-29,author,Gruenerapfel,16250.8,31.6,
+2026-11-29,author,Kaz,8669.4,19.6,
 2026-11-29,author,luiscortespenguin,1432.7,14.0,
-2026-11-29,author,Mineta,583.0,3.0,
-2026-11-29,author,rn,10447.8,57.0,
-2026-11-29,author,sg,6214.3,78.0,
-2026-11-29,author,shawnxu,5841.3,40.0,
+2026-11-29,author,Mineta,743.0,4.3,
+2026-11-29,author,rn,10823.3,59.5,
+2026-11-29,author,sg,6429.3,79.9,
+2026-11-29,author,shawnxu,5951.9,40.6,
 2026-11-29,author,Shreeyans,10179.2,13.0,
-2026-11-29,author,vdv,4045.0,9.0,
-2026-11-29,author,Vizvezdenec,23063.0,112.0,
-2026-11-29,author,xoto,4362.6,45.0,
+2026-11-29,author,vdv,5226.0,10.9,
+2026-11-29,author,Vizvezdenec,23558.7,115.8,
+2026-11-29,author,xoto,4454.9,45.6,
 2026-11-29,compiler,clang++ 15.0.7,57.0,19.0,28.3
 2026-11-29,compiler,clang++ 17.0.0,278.0,37.0,314.4
 2026-11-29,compiler,clang++ 17.0.6,456.0,19.0,394.5
@@ -5767,7 +5768,7 @@ date,kind,name,core_hours,count_hours,mnps_hours
 2026-11-29,contributor,Zirie,300.0,24.0,235.1
 2026-11-29,contributor,zoe,228.0,38.0,98.8
 2026-11-29,hours,arch,19.0,0.0,
-2026-11-29,hours,author,19.0,0.0,
+2026-11-29,hours,author,19.6,0.0,
 2026-11-29,hours,compiler,19.0,0.0,
 2026-11-29,hours,contributor,19.0,0.0,
 2026-11-29,hours,mnps,19.0,0.0,

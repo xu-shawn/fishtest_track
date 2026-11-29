@@ -9750,3 +9750,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0be72f9f65cf9079e2752a,2026-11-29T17:42:43Z,2026-11-29T08:49:51Z,rn,depth-cap,STC,0,10+0.1,1,0,2,rejected,57952,-1.01,1.39,497.6
 6b0c69af9f65cf9079e275fd,2026-11-29T18:06:39Z,2026-11-29T18:06:39Z,CoderProandTester,lmp-tweak-clean,STC,0,10+0.1,1,0,2,failed,0,,,0.0
 6b0be7d09f65cf9079e2752d,2026-11-29T18:22:57Z,2026-11-29T08:52:32Z,rn,depth-cap,STC,0,10+0.1,1,0,2,rejected,60320,-0.96,1.35,517.9
+6b0c662a9f65cf9079e275f5,2026-11-29T19:10:51Z,2026-11-29T17:51:38Z,flamerare,fishtest-v6-gate6-cc5e425ce9a2-37357d5b679d,STC,0,10+0.1,1,0,2,stopped,5792,-3.66,4.34,49.7
