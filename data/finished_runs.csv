@@ -9732,3 +9732,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0b9d3c9f65cf9079e274a4,2026-11-29T12:04:29Z,2026-11-29T03:34:20Z,flamerare,fishtest-v6-policy-gate7-worker,STC,0,10+0.1,1,0,2,rejected,56992,-1.04,1.41,489.4
 6b0b7d9a9f65cf9079e27488,2026-11-29T12:11:16Z,2026-11-29T01:19:22Z,0x539,pawnhist-queen-other,STC,0,10+0.1,1,0,2,rejected,77792,-0.62,1.19,668.0
 6b0856db9f65cf9079e25f27,2026-11-29T12:13:25Z,2026-11-26T15:57:15Z,Gruenerapfel,nmp-verify-root-fp,LTC,0,60+0.6,1,-1.75,0.25,rejected,221646,-0.71,0.66,11419.2
+6b0b55a59f65cf9079e2743f,2026-11-29T13:20:26Z,2026-11-28T22:28:53Z,luiscortespenguin,lab/singular-refutation-order-stack-6d8ba951,STC,0,10+0.1,1,0,2,stopped,119264,-0.16,0.96,1024.1
+6b0aaa7e9f65cf9079e2675f,2026-11-29T13:33:14Z,2026-11-28T10:18:38Z,xoto,tmred3,STC,0,10+0.1,1,-1.75,0.25,rejected,211072,-0.77,0.71,1812.4
+6b0b2ee79f65cf9079e273e0,2026-11-29T13:33:15Z,2026-11-28T19:43:35Z,Shreeyans,hist-depth-eval-surprise,LTC,0,60+0.6,1,0.5,2.5,passed,136572,1.28,0.84,7036.2
