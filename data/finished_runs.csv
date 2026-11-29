@@ -9720,3 +9720,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6afe068e2ff81bd6a6344250,2026-11-29T02:23:34Z,2026-11-18T20:11:58Z,Fisherman,CapHist,LTC,0,60+0.6,1,0.5,2.5,passed,457380,0.86,0.46,23564.2
 6b0b8dd39f65cf9079e27492,2026-11-29T02:28:35Z,2026-11-29T02:28:35Z,flamerare,fishtest-v6-policy-gate7,STC,0,10+0.1,1,0,2,failed,0,,,0.0
 6b0b63ad9f65cf9079e2745c,2026-11-29T02:53:25Z,2026-11-28T23:28:45Z,xoto,tmdecay1,STC,0,10+0.1,1,0,2,rejected,14944,-5.18,2.65,128.3
+6b0b58869f65cf9079e27448,2026-11-29T04:21:07Z,2026-11-28T22:41:10Z,shawnxu,test1779,STC,0,10+0.1,1,0,2,rejected,32704,-2.17,1.84,280.8
+6b07c0b69f65cf9079e25e2c,2026-11-29T04:25:13Z,2026-11-26T05:16:38Z,AdrianStockfish,R_Both4,STC,0,10+0.1,1,0,2,passed,207168,0.91,0.73,1778.9
