@@ -9745,3 +9745,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0870bc9f65cf9079e25fcb,2026-11-29T15:55:02Z,2026-11-26T17:47:40Z,Vizvezdenec,ttmrCutNodeReb1,LTC,0,60+0.6,1,0.5,2.5,rejected,124638,0.03,0.88,6421.3
 6b0446ad9f65cf9079e256ee,2026-11-29T16:18:43Z,2026-11-23T13:59:09Z,Vizvezdenec,rebLTC1,LTC,0,60+0.6,1,0.5,2.5,rejected,225438,0.32,0.65,11614.6
 6b0a5cbd9f65cf9079e266a6,2026-11-29T16:41:58Z,2026-11-28T04:46:53Z,AdrianStockfish,beta3,STC,0,10+0.1,1,0,2,rejected,174784,-0.02,0.79,1500.8
+6b0c4e3c9f65cf9079e275ce,2026-11-29T16:52:49Z,2026-11-29T16:09:32Z,flamerare,fishtest-v6-gate6-6d8ba9517ad9-8beedff306e9,STC,0,10+0.1,1,0,2,stopped,4768,-3.21,4.79,40.9
+6b0a69d89f65cf9079e266bb,2026-11-29T17:37:52Z,2026-11-28T05:42:48Z,shawnxu,test1778,STC,1,10+0.1,1,0,2,passed,285440,0.80,0.63,2451.0
+6b0be72f9f65cf9079e2752a,2026-11-29T17:42:43Z,2026-11-29T08:49:51Z,rn,depth-cap,STC,0,10+0.1,1,0,2,rejected,57952,-1.01,1.39,497.6
