@@ -9821,3 +9821,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0c42f39f65cf9079e275c0,2026-11-30T15:44:28Z,2026-11-29T15:21:23Z,Vizvezdenec,mcutStatsSD4,STC,0,10+0.1,1,0,2,rejected,132480,-0.17,0.92,1137.6
 6b0cbe3c9f65cf9079e27895,2026-11-30T15:45:55Z,2026-11-30T00:07:24Z,feeling4vibes,test/boost-stat-score-in-promotions,STC,0,10+0.1,1,0,2,rejected,92096,-0.46,1.08,790.8
 6b0d35889f65cf9079e27962,2026-11-30T16:28:48Z,2026-11-30T08:36:24Z,shawnxu,test1783,STC,1,10+0.1,1,0,2,passed,127424,1.19,0.95,1094.1
+6b0da9379f65cf9079e27a76,2026-11-30T16:49:59Z,2026-11-30T16:49:59Z,Gruenerapfel,nmp-trustedEval,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
