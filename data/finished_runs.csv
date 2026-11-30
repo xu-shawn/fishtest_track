@@ -9819,3 +9819,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0c57649f65cf9079e275e1,2026-11-30T15:11:04Z,2026-11-29T16:48:36Z,vdv,master,Progtest,1,60+0.6,8,,,completed,60000,24.97,1.16,24729.6
 6b0d3be39f65cf9079e27973,2026-11-30T15:11:49Z,2026-11-30T09:03:31Z,penneponne,c2s/62-research-deep-no-shallower,STC,0,10+0.1,1,0,2,rejected,31648,-2.25,1.88,271.8
 6b0c42f39f65cf9079e275c0,2026-11-30T15:44:28Z,2026-11-29T15:21:23Z,Vizvezdenec,mcutStatsSD4,STC,0,10+0.1,1,0,2,rejected,132480,-0.17,0.92,1137.6
+6b0cbe3c9f65cf9079e27895,2026-11-30T15:45:55Z,2026-11-30T00:07:24Z,feeling4vibes,test/boost-stat-score-in-promotions,STC,0,10+0.1,1,0,2,rejected,92096,-0.46,1.08,790.8
+6b0d35889f65cf9079e27962,2026-11-30T16:28:48Z,2026-11-30T08:36:24Z,shawnxu,test1783,STC,1,10+0.1,1,0,2,passed,127424,1.19,0.95,1094.1
