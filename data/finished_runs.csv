@@ -9793,3 +9793,8 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0d0be49f65cf9079e2790e,2026-11-30T10:21:07Z,2026-11-30T05:38:44Z,Kaz,kaz-contcorr04,SMP,0,5+0.05,8,0,2,rejected,18800,-4.01,2.35,645.7
 6b0d0e359f65cf9079e27913,2026-11-30T10:21:40Z,2026-11-30T05:48:37Z,Kaz,kaz-contcorr04-take2,SMP,0,5+0.05,8,0,2,rejected,18912,-3.99,2.35,649.6
 6b0c8ff09f65cf9079e2785e,2026-11-30T10:24:45Z,2026-11-29T20:49:52Z,CoderProandTester,my-development,STC,0,10+0.1,1,0,2,rejected,108096,-0.31,1.01,928.2
+6b0d506e9f65cf9079e27999,2026-11-30T10:31:10Z,2026-11-30T10:31:10Z,amebaleon,unify-history-weights-nr-stc,STC,0,10+0.1,1,-1.75,0.25,stopped,0,,,0.0
+6b0cba739f65cf9079e2788d,2026-11-30T10:48:35Z,2026-11-29T23:51:15Z,fauzi2,queva1,STC,0,10+0.1,1,0,2,stopped,66688,-0.60,1.29,572.6
+6b0d0cd89f65cf9079e27911,2026-11-30T10:59:29Z,2026-11-30T05:42:48Z,Kaz,kaz-contcorr12,SMP,0,5+0.05,8,0,2,stopped,21960,-1.14,2.17,754.3
+6b0ce6859f65cf9079e278bb,2026-11-30T11:29:51Z,2026-11-30T02:59:17Z,sg,lmr_correction3,STC,0,10+0.1,1,0,2,passed,39968,2.66,1.66,343.2
+6b0cba6d9f65cf9079e2788b,2026-11-30T11:44:43Z,2026-11-29T23:51:09Z,fauzi2,queva,STC,0,10+0.1,1,0,2,stopped,72096,-0.35,1.24,619.1
