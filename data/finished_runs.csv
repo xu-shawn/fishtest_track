@@ -9833,3 +9833,8 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0ca1499f65cf9079e2787a,2026-11-30T19:45:53Z,2026-11-29T22:03:53Z,shawnxu,test1781,LTC,1,60+0.6,1,0.5,2.5,passed,94800,1.55,1.02,4884.1
 6b0d8de39f65cf9079e27a4e,2026-11-30T20:27:08Z,2026-11-30T14:53:23Z,flamerare,v6-gate6-6808f7816c2a-91e18904-a5f7cac8bba1,STC,0,10+0.1,1,0,2,rejected,42688,-1.55,1.62,366.5
 6b0d28ad9f65cf9079e27952,2026-11-30T20:29:17Z,2026-11-30T07:41:33Z,fwoodruff,nmp-structure-history4-dose,STC,0,10+0.1,1,0,2,passed,59904,1.93,1.36,514.4
+6b0d75949f65cf9079e27a23,2026-11-30T21:09:25Z,2026-11-30T13:09:40Z,Benroc,nearnull,LTC,0,60+0.6,1,0.5,2.5,passed,37152,2.86,1.61,1914.1
+6b0de7619f65cf9079e27cf3,2026-11-30T21:15:13Z,2026-11-30T21:15:13Z,jimaster,tune-pawn-entry-mult,SPSA,0,10+0.1,1,,,failed,0,,,0.0
+6b0d1ded9f65cf9079e2793d,2026-11-30T21:20:48Z,2026-11-30T06:55:41Z,Vizvezdenec,mcutStatsSD2,LTC,0,60+0.6,1,0.5,2.5,rejected,50364,-0.92,1.39,2594.8
+6b0db6149f65cf9079e27a9c,2026-11-30T21:21:01Z,2026-11-30T17:44:52Z,luozichen,tm-search-surprise,STC,0,10+0.1,1,0,2,rejected,25120,-2.86,2.03,215.7
+6b0d78639f65cf9079e27a2f,2026-11-30T21:22:23Z,2026-11-30T13:21:39Z,penneponne,c2s/18c-refresh-threat-row-prefetch,STC,0,10+0.1,1,0,2,rejected,42752,-1.46,1.53,367.1
