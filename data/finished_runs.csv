@@ -9842,3 +9842,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0de5039f65cf9079e27cea,2026-11-30T23:31:06Z,2026-11-30T21:05:07Z,flamerare,v6-gate6-6808f7816c2a-100c6162-515aafb367d3,STC,0,10+0.1,1,0,2,stopped,15232,-2.60,2.70,130.8
 6b0e07a29f65cf9079e27d2c,2026-11-30T23:32:50Z,2026-11-30T23:32:50Z,Benroc,nearnull-tune,SPSA,0,60+0.6,1,,,stopped,0,,,0.0
 6b0e0c639f65cf9079e27d35,2026-11-30T23:53:07Z,2026-11-30T23:53:07Z,jimaster,tune-pawn-entry-mult,SPSA,0,10+0.1,1,,,failed,0,,,0.0
+6b0da9fc9f65cf9079e27a7a,2026-12-01T01:19:14Z,2026-11-30T16:53:16Z,Gruenerapfel,move-exclusion,STC,0,10+0.1,1,-1.75,0.25,passed,57088,1.16,1.40,490.2
+6b0c28aa9f65cf9079e27581,2026-12-01T01:35:03Z,2026-11-29T13:29:14Z,AdrianStockfish,R_Both4LTC,LTC,0,60+0.6,1,0.5,2.5,rejected,169392,0.21,0.76,8727.1
