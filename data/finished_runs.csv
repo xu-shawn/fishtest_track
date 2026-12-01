@@ -9845,3 +9845,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0da9fc9f65cf9079e27a7a,2026-12-01T01:19:14Z,2026-11-30T16:53:16Z,Gruenerapfel,move-exclusion,STC,0,10+0.1,1,-1.75,0.25,passed,57088,1.16,1.40,490.2
 6b0c28aa9f65cf9079e27581,2026-12-01T01:35:03Z,2026-11-29T13:29:14Z,AdrianStockfish,R_Both4LTC,LTC,0,60+0.6,1,0.5,2.5,rejected,169392,0.21,0.76,8727.1
 6b0d8f359f65cf9079e27a59,2026-12-01T02:05:30Z,2026-11-30T14:59:01Z,penneponne,c2s/67-se-hist-margin-fade-nonttpv,STC,0,10+0.1,1,0,2,rejected,57664,-1.01,1.38,495.1
+6b0db67b9f65cf9079e27aa2,2026-12-01T02:47:39Z,2026-11-30T17:46:35Z,luozichen,tm-time-lead,STC,0,10+0.1,1,0,2,rejected,65184,-0.81,1.25,559.7
+6b0b42a69f65cf9079e27427,2026-12-01T03:23:13Z,2026-11-28T21:07:50Z,rn,simp-depth2,STC,0,10+0.1,1,-1.75,0.25,passed,512640,-0.20,0.47,4401.9
+6b0d8ee19f65cf9079e27a54,2026-12-01T03:27:52Z,2026-11-30T14:57:37Z,penneponne,c2s/65-se-hist-margin-fade-deep-lower,STC,0,10+0.1,1,0,2,passed,73824,1.68,1.23,633.9
