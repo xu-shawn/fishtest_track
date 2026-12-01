@@ -9855,3 +9855,8 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0d2c7c9f65cf9079e27958,2026-12-01T05:29:45Z,2026-11-30T07:57:48Z,feeling4vibes,test/lower-se-margin-if-exact-ttbound,STC,0,10+0.1,1,0,2,rejected,149984,-0.09,0.86,1287.9
 6b0de8189f65cf9079e27cf5,2026-12-01T05:48:28Z,2026-11-30T21:18:16Z,sg,lmr_correction3a,STC,0,10+0.1,1,0,2,rejected,29504,-2.47,1.95,253.3
 6b0e68129f65cf9079e27f77,2026-12-01T06:24:18Z,2026-12-01T06:24:18Z,Gruenerapfel,move-exclusion,LTC,0,60+0.6,1,0.5,2.5,stopped,0,,,0.0
+6b0e75279f65cf9079e27fa0,2026-12-01T07:20:07Z,2026-12-01T07:20:07Z,rn,simp-depth2,LTC,1,60+0.6,1,-1.75,0.25,stopped,0,,,0.0
+6b0e75f19f65cf9079e27fa8,2026-12-01T07:23:29Z,2026-12-01T07:23:29Z,Gruenerapfel,alternative-failhighrecover-v4,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b0e725c9f65cf9079e27f9e,2026-12-01T07:26:27Z,2026-12-01T07:08:12Z,shawnxu,test1786,LTC,1,60+0.6,1,0.5,2.5,stopped,6,0.00,11.34,0.3
+6b0deb8b9f65cf9079e27cfe,2026-12-01T07:27:31Z,2026-11-30T21:32:59Z,fwoodruff,nmp-proportional,STC,0,10+0.1,1,0,2,stopped,36288,-1.45,1.74,311.6
+6b0dc7e69f65cf9079e27cc1,2026-12-01T07:28:28Z,2026-11-30T19:00:54Z,fwoodruff,tt-stable-reduction,STC,0,10+0.1,1,0,2,stopped,52128,-0.68,1.47,447.6
