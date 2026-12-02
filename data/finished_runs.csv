@@ -9870,7 +9870,9 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0db0f49f65cf9079e27a86,2026-12-01T21:53:29Z,2026-11-30T17:23:00Z,Vizvezdenec,pcTtcaptTM2,STC,0,10+0.1,1,0,2,rejected,71552,-0.72,1.25,614.4
 6b0d77409f65cf9079e27a26,2026-12-01T22:02:09Z,2026-11-30T13:16:48Z,Kaz,kaz-contcorr,SMP,0,5+0.05,8,0,2,rejected,43880,-1.43,1.53,1507.1
 6b0e8b589f65cf9079e27fcb,2026-12-01T22:31:51Z,2026-12-01T08:54:48Z,shawnxu,test1787,STC,1,10+0.1,1,0,2,passed,23552,4.25,2.20,202.2
+6b0f54129f65cf9079e280e1,2026-12-01T23:11:14Z,2026-12-01T23:11:14Z,cletsche,nnue/compact-feature-layout,STC,1,10+0.1,1,-1.75,0.25,stopped,0,,,0.0
 6b0e1f419f65cf9079e27d72,2026-12-01T23:18:42Z,2026-12-01T01:13:37Z,jimaster,tune-pawn-entry-mult,SPSA,0,10+0.1,1,,,stopped,17838,1.85,2.52,153.2
 6b0d25a29f65cf9079e27949,2026-12-01T23:45:48Z,2026-11-30T07:28:34Z,rn,depth-cap,STC,0,10+0.1,1,0,2,rejected,199424,0.05,0.74,1712.4
 6b0d5d969f65cf9079e279cc,2026-12-02T01:25:23Z,2026-11-30T11:27:18Z,Kaz,kaz-contcorr12,SMP,0,5+0.05,8,0,2,rejected,48288,-1.27,1.47,1658.5
+6b0f88859f65cf9079e2810c,2026-12-02T02:55:01Z,2026-12-02T02:55:01Z,bwRobot,portable-move-sorter,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b0efd319f65cf9079e28083,2026-12-02T03:40:53Z,2026-12-01T17:00:33Z,luozichen,tm-eval-level,STC,0,10+0.1,1,0,2,rejected,11712,-6.76,2.99,100.6
