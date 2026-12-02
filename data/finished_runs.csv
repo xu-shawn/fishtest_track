@@ -9863,6 +9863,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0de1129f65cf9079e27ce1,2026-12-01T07:55:53Z,2026-11-30T20:48:18Z,fwoodruff,nmp-prevmove,STC,0,10+0.1,1,0,2,stopped,40832,0.07,1.65,350.6
 6b0d47339f65cf9079e2798a,2026-12-01T08:34:35Z,2026-11-30T09:51:47Z,nitinbhat972,patch0,STC,0,10+0.1,1,0,2,rejected,183840,0.02,0.78,1578.6
 6b0d3a489f65cf9079e27967,2026-12-01T11:37:14Z,2026-11-30T08:56:40Z,xoto,badred1,STC,0,10+0.1,1,0,2,rejected,184736,0.02,0.78,1586.3
+6b09584b9f65cf9079e26151,2026-12-01T12:26:59Z,2026-11-27T10:15:39Z,sg,cram_i8_array_embed_move_order2,Nodestime,0,100+1,1,0,2,stopped,221228,0.20,0.71,18996.1
 6b0e7fcc9f65cf9079e27fbe,2026-12-01T13:14:53Z,2026-12-01T08:05:32Z,fwoodruff,lmr-research-history,STC,0,10+0.1,1,0,2,stopped,3040,-1.03,5.96,26.1
 6b0d3bd79f65cf9079e27971,2026-12-01T13:18:57Z,2026-11-30T09:03:19Z,penneponne,c2s/61-shuffle-se-no-ext,STC,0,10+0.1,1,0,2,rejected,116480,-0.25,0.93,1000.2
 6b0d3df69f65cf9079e2797f,2026-12-01T17:45:40Z,2026-11-30T09:12:22Z,Disservin,net-641,LTC,1,60+0.6,1,0.5,2.5,rejected,177420,0.23,0.74,9140.7
@@ -9876,3 +9877,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0d5d969f65cf9079e279cc,2026-12-02T01:25:23Z,2026-11-30T11:27:18Z,Kaz,kaz-contcorr12,SMP,0,5+0.05,8,0,2,rejected,48288,-1.27,1.47,1658.5
 6b0f88859f65cf9079e2810c,2026-12-02T02:55:01Z,2026-12-02T02:55:01Z,bwRobot,portable-move-sorter,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b0efd319f65cf9079e28083,2026-12-02T03:40:53Z,2026-12-01T17:00:33Z,luozichen,tm-eval-level,STC,0,10+0.1,1,0,2,rejected,11712,-6.76,2.99,100.6
+6b0d66cb9f65cf9079e279fe,2026-12-02T08:22:17Z,2026-11-30T12:06:35Z,sg,cram3_i8_array_embed_move_order,Nodestime,0,100+1,1,0,2,stopped,34204,-0.72,1.82,2937.0
+6b0aad6f9f65cf9079e26768,2026-12-02T08:22:20Z,2026-11-28T10:31:11Z,sg,cram2_i8_array_embed_move_order3,Nodestime,0,100+1,1,0,2,stopped,211296,0.55,0.73,18143.3
+6b09b1659f65cf9079e262df,2026-12-02T08:22:29Z,2026-11-27T16:35:49Z,sg,cram2_i8_array_embed_move_order2,Nodestime,0,100+1,1,0,2,stopped,246376,0.56,0.67,21155.5
