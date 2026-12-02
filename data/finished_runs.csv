@@ -9883,3 +9883,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0e79099f65cf9079e27fb3,2026-12-02T09:02:55Z,2026-12-01T07:36:41Z,fwoodruff,lmr-depth-stability,STC,0,10+0.1,1,0,2,stopped,20224,-1.41,2.33,173.7
 6b0e88f19f65cf9079e27fc8,2026-12-02T09:04:23Z,2026-12-01T08:44:33Z,fwoodruff,eval-complexity-scale-inv,STC,0,10+0.1,1,0,2,stopped,21824,-1.45,2.27,187.4
 6b0d61e59f65cf9079e279e9,2026-12-02T10:37:47Z,2026-11-30T11:45:41Z,fauzi2,revert1a,SMP,0,5+0.05,8,0,2,stopped,124944,0.01,0.91,4291.4
+6b0e38859f65cf9079e27d88,2026-12-02T11:07:07Z,2026-12-01T03:01:25Z,luozichen,tm-search-surprise,STC,0,10+0.1,1,0,2,rejected,51200,-1.16,1.42,439.6
