@@ -9886,3 +9886,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0e38859f65cf9079e27d88,2026-12-02T11:07:07Z,2026-12-01T03:01:25Z,luozichen,tm-search-surprise,STC,0,10+0.1,1,0,2,rejected,51200,-1.16,1.42,439.6
 6b0d542d9f65cf9079e279b6,2026-12-02T12:23:16Z,2026-11-30T10:47:09Z,feeling4vibes,test/adaptive-probcut-depth-2,STC,0,10+0.1,1,0,2,stopped,166144,0.24,0.82,1426.6
 6b0dbbac9f65cf9079e27aae,2026-12-02T13:01:05Z,2026-11-30T18:08:44Z,fwoodruff,correction-rfp-scale-08,LTC,0,60+0.6,1,0.5,2.5,rejected,44904,-1.12,1.47,2313.5
+6b0e23a49f65cf9079e27d78,2026-12-02T13:49:40Z,2026-12-01T01:32:20Z,CoderProandTester,my-development,STC,0,10+0.1,1,0,2,stopped,38080,-0.61,1.71,327.0
