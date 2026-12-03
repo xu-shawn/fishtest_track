@@ -9896,3 +9896,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0e59989f65cf9079e27daa,2026-12-03T00:38:04Z,2026-12-01T05:22:32Z,Kaz,kaz-contcorr12,SMP,0,5+0.05,8,0,2,failed,31304,-1.01,1.86,1075.2
 6b0e23a49f65cf9079e27d78,2026-12-03T01:59:08Z,2026-12-01T01:32:20Z,CoderProandTester,my-development,STC,0,10+0.1,1,0,2,stopped,41824,-0.70,1.63,359.1
 6b0e76d69f65cf9079e27fad,2026-12-03T02:26:07Z,2026-12-01T07:27:18Z,Gruenerapfel,alternative-failhighrecover-v4,STC,0,10+0.1,1,0,2,passed,40416,2.61,1.64,347.0
+6b10e3e99f65cf9079e2826a,2026-12-03T05:03:55Z,2026-12-03T03:37:13Z,bwRobot,portable-move-sorter,STC,0,10+0.1,1,-1.75,0.25,stopped,1856,-5.80,7.49,15.9
+6b0e39689f65cf9079e27d8a,2026-12-03T05:19:21Z,2026-12-01T03:05:12Z,Benroc,lastnull,STC,0,10+0.1,1,0,2,passed,70016,1.74,1.27,601.2
