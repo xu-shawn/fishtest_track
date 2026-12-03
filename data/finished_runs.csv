@@ -9900,3 +9900,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0e39689f65cf9079e27d8a,2026-12-03T05:19:21Z,2026-12-01T03:05:12Z,Benroc,lastnull,STC,0,10+0.1,1,0,2,passed,70016,1.74,1.27,601.2
 6b0af5949f65cf9079e26db7,2026-12-03T09:43:26Z,2026-11-28T15:39:00Z,rn,tt-clamp-decisive-take4a,LTC,0,60+0.6,1,-1.75,0.25,passed,362472,-0.12,0.52,18674.6
 6b0e1edb9f65cf9079e27d70,2026-12-03T11:09:26Z,2026-12-01T01:11:55Z,Benroc,record,STC,0,10+0.1,1,0,2,stopped,96992,0.87,1.07,832.8
+6b0e5e9f9f65cf9079e27daf,2026-12-03T12:23:35Z,2026-12-01T05:43:59Z,AliceRoselia,History_second_order_log,LTC,0,60+0.6,1,0.5,2.5,stopped,41208,-0.85,1.53,2123.0
+6b1006c29f65cf9079e28178,2026-12-03T12:39:59Z,2026-12-02T11:53:38Z,Fisherman,EndOnFirstBadQuiet,STC,0,10+0.1,1,0,2,rejected,27616,-2.74,2.02,237.1
