@@ -9909,3 +9909,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0e12529f65cf9079e27d52,2026-12-03T17:13:33Z,2026-12-01T00:18:26Z,sg,lmr_correction3b,STC,0,10+0.1,1,0,2,rejected,72544,-0.71,1.25,622.9
 6b1082429f65cf9079e2821f,2026-12-03T18:05:26Z,2026-12-02T20:40:34Z,jimaster,spsa-rfp-tt-margin,SPSA,0,10+0.1,1,,,stopped,24432,-0.75,2.11,209.8
 6b0f46c39f65cf9079e280d2,2026-12-03T18:42:03Z,2026-12-01T22:14:27Z,AndyErly,sf4-tt12,STC,0,10+0.1,1,-1.75,0.25,stopped,50784,-0.60,1.38,436.1
+6b107a259f65cf9079e28206,2026-12-03T19:37:26Z,2026-12-02T20:05:57Z,fwoodruff,razoring-return-alpha,STC,0,10+0.1,1,0,2,rejected,15104,-5.29,2.74,129.7
