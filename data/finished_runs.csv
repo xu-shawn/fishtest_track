@@ -9902,3 +9902,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0e1edb9f65cf9079e27d70,2026-12-03T11:09:26Z,2026-12-01T01:11:55Z,Benroc,record,STC,0,10+0.1,1,0,2,stopped,96992,0.87,1.07,832.8
 6b0e5e9f9f65cf9079e27daf,2026-12-03T12:23:35Z,2026-12-01T05:43:59Z,AliceRoselia,History_second_order_log,LTC,0,60+0.6,1,0.5,2.5,stopped,41208,-0.85,1.53,2123.0
 6b1006c29f65cf9079e28178,2026-12-03T12:39:59Z,2026-12-02T11:53:38Z,Fisherman,EndOnFirstBadQuiet,STC,0,10+0.1,1,0,2,rejected,27616,-2.74,2.02,237.1
+6b06c8ea9f65cf9079e25ae4,2026-12-03T14:02:34Z,2026-11-25T11:39:22Z,AdrianStockfish,specLTC,LTC,0,60+0.6,1,0.5,2.5,stopped,223314,0.45,0.65,11505.1
