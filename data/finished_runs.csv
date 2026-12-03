@@ -9913,3 +9913,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0f4b019f65cf9079e280d9,2026-12-03T20:26:00Z,2026-12-01T22:32:33Z,shawnxu,test1787,LTC,1,60+0.6,1,0.5,2.5,passed,119628,1.37,0.91,6163.2
 6b11497a9f65cf9079e282c1,2026-12-03T20:43:15Z,2026-12-03T10:50:34Z,xoto,bmcgraded1,STC,0,10+0.1,1,0,2,rejected,7424,-10.95,3.78,63.7
 6b0e59989f65cf9079e27daa,2026-12-03T21:04:02Z,2026-12-01T05:22:32Z,Kaz,kaz-contcorr12,SMP,0,5+0.05,8,0,2,rejected,47072,-1.35,1.52,1616.8
+6b0e62059f65cf9079e27db4,2026-12-03T23:19:19Z,2026-12-01T05:58:29Z,luozichen,tm-score-volatility,STC,0,10+0.1,1,0,2,rejected,79584,-0.58,1.15,683.4
+6b10f8d89f65cf9079e2827c,2026-12-03T23:28:57Z,2026-12-03T05:06:32Z,bwRobot,portable-move-sorter,STC,0,10+0.1,1,0,2,stopped,21408,0.23,2.20,183.8
