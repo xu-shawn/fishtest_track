@@ -9898,3 +9898,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0e76d69f65cf9079e27fad,2026-12-03T02:26:07Z,2026-12-01T07:27:18Z,Gruenerapfel,alternative-failhighrecover-v4,STC,0,10+0.1,1,0,2,passed,40416,2.61,1.64,347.0
 6b10e3e99f65cf9079e2826a,2026-12-03T05:03:55Z,2026-12-03T03:37:13Z,bwRobot,portable-move-sorter,STC,0,10+0.1,1,-1.75,0.25,stopped,1856,-5.80,7.49,15.9
 6b0e39689f65cf9079e27d8a,2026-12-03T05:19:21Z,2026-12-01T03:05:12Z,Benroc,lastnull,STC,0,10+0.1,1,0,2,passed,70016,1.74,1.27,601.2
+6b0af5949f65cf9079e26db7,2026-12-03T09:43:26Z,2026-11-28T15:39:00Z,rn,tt-clamp-decisive-take4a,LTC,0,60+0.6,1,-1.75,0.25,passed,362472,-0.12,0.52,18674.6
