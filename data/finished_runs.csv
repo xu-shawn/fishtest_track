@@ -9887,7 +9887,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0e38859f65cf9079e27d88,2026-12-02T11:07:07Z,2026-12-01T03:01:25Z,luozichen,tm-search-surprise,STC,0,10+0.1,1,0,2,rejected,51200,-1.16,1.42,439.6
 6b0d542d9f65cf9079e279b6,2026-12-02T12:23:16Z,2026-11-30T10:47:09Z,feeling4vibes,test/adaptive-probcut-depth-2,STC,0,10+0.1,1,0,2,stopped,166144,0.24,0.82,1426.6
 6b0dbbac9f65cf9079e27aae,2026-12-02T13:01:05Z,2026-11-30T18:08:44Z,fwoodruff,correction-rfp-scale-08,LTC,0,60+0.6,1,0.5,2.5,rejected,44904,-1.12,1.47,2313.5
-6b0e23a49f65cf9079e27d78,2026-12-02T13:49:40Z,2026-12-01T01:32:20Z,CoderProandTester,my-development,STC,0,10+0.1,1,0,2,stopped,38080,-0.61,1.71,327.0
 6b103edb9f65cf9079e281b8,2026-12-02T15:52:59Z,2026-12-02T15:52:59Z,CoderProandTester,my-development,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b0d77419f65cf9079e27a28,2026-12-02T16:55:17Z,2026-11-30T13:16:49Z,Kaz,kaz-contcorr,SMP,0,20+0.2,8,0.5,2.5,rejected,37084,-1.43,1.54,5094.8
 6b0f1ab69f65cf9079e2809e,2026-12-02T17:33:13Z,2026-12-01T19:06:30Z,martinn,lmr-child-corr,STC,0,10+0.1,1,0,2,rejected,26272,-2.82,2.06,225.6
@@ -9895,3 +9894,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0eb5669f65cf9079e28000,2026-12-02T19:30:14Z,2026-12-01T11:54:14Z,shawnxu,test1788,STC,1,10+0.1,1,0,2,passed,91168,1.43,1.10,782.8
 6b0d53cf9f65cf9079e279b1,2026-12-02T20:05:43Z,2026-11-30T10:45:35Z,fauzi2,simpver1,LTC,0,60+0.6,1,-1.75,0.25,passed,104328,0.43,0.96,5375.0
 6b0e59989f65cf9079e27daa,2026-12-03T00:38:04Z,2026-12-01T05:22:32Z,Kaz,kaz-contcorr12,SMP,0,5+0.05,8,0,2,failed,31304,-1.01,1.86,1075.2
+6b0e23a49f65cf9079e27d78,2026-12-03T01:59:08Z,2026-12-01T01:32:20Z,CoderProandTester,my-development,STC,0,10+0.1,1,0,2,stopped,41824,-0.70,1.63,359.1
+6b0e76d69f65cf9079e27fad,2026-12-03T02:26:07Z,2026-12-01T07:27:18Z,Gruenerapfel,alternative-failhighrecover-v4,STC,0,10+0.1,1,0,2,passed,40416,2.61,1.64,347.0
