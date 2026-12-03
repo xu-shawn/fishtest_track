@@ -9899,6 +9899,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b10e3e99f65cf9079e2826a,2026-12-03T05:03:55Z,2026-12-03T03:37:13Z,bwRobot,portable-move-sorter,STC,0,10+0.1,1,-1.75,0.25,stopped,1856,-5.80,7.49,15.9
 6b0e39689f65cf9079e27d8a,2026-12-03T05:19:21Z,2026-12-01T03:05:12Z,Benroc,lastnull,STC,0,10+0.1,1,0,2,passed,70016,1.74,1.27,601.2
 6b0af5949f65cf9079e26db7,2026-12-03T09:43:26Z,2026-11-28T15:39:00Z,rn,tt-clamp-decisive-take4a,LTC,0,60+0.6,1,-1.75,0.25,passed,362472,-0.12,0.52,18674.6
+6b0f5f7f9f65cf9079e280ee,2026-12-03T10:39:42Z,2026-12-01T23:59:59Z,xoto,bmcgraded1,SPSA,0,10+0.1,1,,,stopped,39450,0.46,1.58,338.7
 6b0e1edb9f65cf9079e27d70,2026-12-03T11:09:26Z,2026-12-01T01:11:55Z,Benroc,record,STC,0,10+0.1,1,0,2,stopped,96992,0.87,1.07,832.8
 6b0e5e9f9f65cf9079e27daf,2026-12-03T12:23:35Z,2026-12-01T05:43:59Z,AliceRoselia,History_second_order_log,LTC,0,60+0.6,1,0.5,2.5,stopped,41208,-0.85,1.53,2123.0
 6b1006c29f65cf9079e28178,2026-12-03T12:39:59Z,2026-12-02T11:53:38Z,Fisherman,EndOnFirstBadQuiet,STC,0,10+0.1,1,0,2,rejected,27616,-2.74,2.02,237.1
@@ -9910,3 +9911,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1082429f65cf9079e2821f,2026-12-03T18:05:26Z,2026-12-02T20:40:34Z,jimaster,spsa-rfp-tt-margin,SPSA,0,10+0.1,1,,,stopped,24432,-0.75,2.11,209.8
 6b0f46c39f65cf9079e280d2,2026-12-03T18:42:03Z,2026-12-01T22:14:27Z,AndyErly,sf4-tt12,STC,0,10+0.1,1,-1.75,0.25,stopped,50784,-0.60,1.38,436.1
 6b107a259f65cf9079e28206,2026-12-03T19:37:26Z,2026-12-02T20:05:57Z,fwoodruff,razoring-return-alpha,STC,0,10+0.1,1,0,2,rejected,15104,-5.29,2.74,129.7
+6b0f4b019f65cf9079e280d9,2026-12-03T20:26:00Z,2026-12-01T22:32:33Z,shawnxu,test1787,LTC,1,60+0.6,1,0.5,2.5,passed,119628,1.37,0.91,6163.2
+6b11497a9f65cf9079e282c1,2026-12-03T20:43:15Z,2026-12-03T10:50:34Z,xoto,bmcgraded1,STC,0,10+0.1,1,0,2,rejected,7424,-10.95,3.78,63.7
