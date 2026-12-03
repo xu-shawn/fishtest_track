@@ -9893,7 +9893,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0e039c9f65cf9079e27d18,2026-12-02T19:19:09Z,2026-11-30T23:15:40Z,shawnxu,test1784,STC,1,10+0.1,1,0,2,passed,178688,0.98,0.79,1534.3
 6b0eb5669f65cf9079e28000,2026-12-02T19:30:14Z,2026-12-01T11:54:14Z,shawnxu,test1788,STC,1,10+0.1,1,0,2,passed,91168,1.43,1.10,782.8
 6b0d53cf9f65cf9079e279b1,2026-12-02T20:05:43Z,2026-11-30T10:45:35Z,fauzi2,simpver1,LTC,0,60+0.6,1,-1.75,0.25,passed,104328,0.43,0.96,5375.0
-6b0e59989f65cf9079e27daa,2026-12-03T00:38:04Z,2026-12-01T05:22:32Z,Kaz,kaz-contcorr12,SMP,0,5+0.05,8,0,2,failed,31304,-1.01,1.86,1075.2
 6b0e23a49f65cf9079e27d78,2026-12-03T01:59:08Z,2026-12-01T01:32:20Z,CoderProandTester,my-development,STC,0,10+0.1,1,0,2,stopped,41824,-0.70,1.63,359.1
 6b0e76d69f65cf9079e27fad,2026-12-03T02:26:07Z,2026-12-01T07:27:18Z,Gruenerapfel,alternative-failhighrecover-v4,STC,0,10+0.1,1,0,2,passed,40416,2.61,1.64,347.0
 6b10e3e99f65cf9079e2826a,2026-12-03T05:03:55Z,2026-12-03T03:37:13Z,bwRobot,portable-move-sorter,STC,0,10+0.1,1,-1.75,0.25,stopped,1856,-5.80,7.49,15.9
@@ -9913,3 +9912,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b107a259f65cf9079e28206,2026-12-03T19:37:26Z,2026-12-02T20:05:57Z,fwoodruff,razoring-return-alpha,STC,0,10+0.1,1,0,2,rejected,15104,-5.29,2.74,129.7
 6b0f4b019f65cf9079e280d9,2026-12-03T20:26:00Z,2026-12-01T22:32:33Z,shawnxu,test1787,LTC,1,60+0.6,1,0.5,2.5,passed,119628,1.37,0.91,6163.2
 6b11497a9f65cf9079e282c1,2026-12-03T20:43:15Z,2026-12-03T10:50:34Z,xoto,bmcgraded1,STC,0,10+0.1,1,0,2,rejected,7424,-10.95,3.78,63.7
+6b0e59989f65cf9079e27daa,2026-12-03T21:04:02Z,2026-12-01T05:22:32Z,Kaz,kaz-contcorr12,SMP,0,5+0.05,8,0,2,rejected,47072,-1.35,1.52,1616.8
