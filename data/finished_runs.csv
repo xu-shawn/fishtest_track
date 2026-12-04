@@ -9919,3 +9919,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b12243a9f65cf9079e283a5,2026-12-04T02:23:54Z,2026-12-04T02:23:54Z,penneponne,c2s/68-mainhist-attacked-to,LTC,0,60+0.6,1,0.5,2.5,stopped,0,,,0.0
 6b0e54fe9f65cf9079e27da5,2026-12-04T03:45:43Z,2026-12-01T05:02:54Z,bwRobot,capture-history-key,STC,0,10+0.1,1,-1.75,0.25,passed,84192,0.66,1.15,722.9
 6b0d5fff9f65cf9079e279d5,2026-12-04T05:17:34Z,2026-11-30T11:37:35Z,sg,lmr_correction3,LTC,0,60+0.6,1,0.5,2.5,rejected,78204,-0.35,1.11,4029.1
+6b1010b19f65cf9079e28181,2026-12-04T09:09:50Z,2026-12-02T12:36:01Z,fwoodruff,rfp-tt-upper-m50,STC,0,10+0.1,1,0,2,stopped,34688,-0.35,1.79,297.9
