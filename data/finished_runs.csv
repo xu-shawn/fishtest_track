@@ -9930,4 +9930,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b11d77a9f65cf9079e28356,2026-12-04T22:03:55Z,2026-12-03T20:56:26Z,Gruenerapfel,claude/stockfish-positional-search-history-aadd90,STC,0,10+0.1,1,0,2,stopped,19296,-2.03,2.39,165.7
 6b1072509f65cf9079e281fd,2026-12-04T22:07:48Z,2026-12-02T19:32:32Z,shawnxu,test1788,LTC,1,60+0.6,1,0.5,2.5,rejected,167808,0.20,0.76,8645.5
 6b0df2a49f65cf9079e27d06,2026-12-04T22:28:03Z,2026-11-30T22:03:16Z,Vizvezdenec,pcTtcaptTM4,STC,0,10+0.1,1,0,2,rejected,108064,-0.32,1.01,927.9
+6b133e859f65cf9079e284bf,2026-12-04T22:28:21Z,2026-12-04T22:28:21Z,jimaster,tune-pawn-entry-mult,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b0f46c39f65cf9079e280d2,2026-12-04T23:40:41Z,2026-12-01T22:14:27Z,AndyErly,sf4-tt12,STC,0,10+0.1,1,-1.75,0.25,failed,63392,-0.51,1.24,544.3
