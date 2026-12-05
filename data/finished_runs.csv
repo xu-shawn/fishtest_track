@@ -9940,3 +9940,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b108fd69f65cf9079e2822d,2026-12-05T11:46:23Z,2026-12-02T21:38:30Z,Fisherman,EndOnFirstBadQuiet,STC,0,10+0.1,1,0,2,passed,90976,1.43,1.10,781.2
 6b0dfe469f65cf9079e27d11,2026-12-05T14:25:59Z,2026-11-30T22:52:54Z,xoto,tmpc2,STC,0,10+0.1,1,0,2,rejected,212128,0.08,0.71,1821.5
 6b11b20d9f65cf9079e2831e,2026-12-05T15:13:15Z,2026-12-03T18:16:45Z,jimaster,spsa_correct_static_eval_test,SPSA,0,10+0.1,1,,,completed,60000,0.60,1.36,515.2
+6b0db3379f65cf9079e27a8b,2026-12-05T19:48:59Z,2026-11-30T17:32:39Z,Vizvezdenec,hsrCapture2,STC,0,10+0.1,1,0,2,rejected,184480,0.02,0.78,1584.1
+6b1185a99f65cf9079e282f8,2026-12-05T20:30:33Z,2026-12-03T15:07:21Z,0x539,qsearch-capthist,STC,0,10+0.1,1,0,2,passed,86656,1.49,1.13,744.1
