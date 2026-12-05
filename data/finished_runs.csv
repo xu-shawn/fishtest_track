@@ -9917,6 +9917,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b12243a9f65cf9079e283a5,2026-12-04T02:23:54Z,2026-12-04T02:23:54Z,penneponne,c2s/68-mainhist-attacked-to,LTC,0,60+0.6,1,0.5,2.5,stopped,0,,,0.0
 6b0e54fe9f65cf9079e27da5,2026-12-04T03:45:43Z,2026-12-01T05:02:54Z,bwRobot,capture-history-key,STC,0,10+0.1,1,-1.75,0.25,passed,84192,0.66,1.15,722.9
 6b0d5fff9f65cf9079e279d5,2026-12-04T05:17:34Z,2026-11-30T11:37:35Z,sg,lmr_correction3,LTC,0,60+0.6,1,0.5,2.5,rejected,78204,-0.35,1.11,4029.1
+6b0fdf9c9f65cf9079e28165,2026-12-04T07:02:08Z,2026-12-02T09:06:36Z,fwoodruff,lmr-research-history-x2,STC,0,10+0.1,1,0,2,stopped,16672,-4.04,2.57,143.2
 6b1010b19f65cf9079e28181,2026-12-04T09:09:50Z,2026-12-02T12:36:01Z,fwoodruff,rfp-tt-upper-m50,STC,0,10+0.1,1,0,2,stopped,34688,-0.35,1.79,297.9
 6b103a649f65cf9079e281b4,2026-12-04T10:17:41Z,2026-12-02T15:33:56Z,Kaz,kaz-contcorr13,SMP,0,5+0.05,8,0,2,rejected,34680,-1.99,1.76,1191.1
 6b0f58f49f65cf9079e280e6,2026-12-04T10:26:54Z,2026-12-01T23:32:04Z,jimaster,tune-pawn-entry-mult,SPSA,0,10+0.1,1,,,completed,60000,-0.83,1.36,515.2
@@ -9926,6 +9927,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b10d04a9f65cf9079e2825a,2026-12-04T19:53:13Z,2026-12-03T02:13:30Z,CoderProandTester,testing,STC,0,10+0.1,1,0,2,rejected,44288,-1.45,1.57,380.3
 6b0ec31b9f65cf9079e28015,2026-12-04T21:45:36Z,2026-12-01T12:52:43Z,AdrianStockfish,razorBoost1,STC,0,10+0.1,1,0,2,rejected,95648,-0.41,1.08,821.3
 6b11b5969f65cf9079e28326,2026-12-04T21:52:35Z,2026-12-03T18:31:50Z,jimaster,spsa-rfp-tt-margin,SPSA,0,10+0.1,1,,,stopped,24952,-0.45,1.93,214.3
+6b11d77a9f65cf9079e28356,2026-12-04T22:03:55Z,2026-12-03T20:56:26Z,Gruenerapfel,claude/stockfish-positional-search-history-aadd90,STC,0,10+0.1,1,0,2,stopped,19296,-2.03,2.39,165.7
 6b1072509f65cf9079e281fd,2026-12-04T22:07:48Z,2026-12-02T19:32:32Z,shawnxu,test1788,LTC,1,60+0.6,1,0.5,2.5,rejected,167808,0.20,0.76,8645.5
 6b0df2a49f65cf9079e27d06,2026-12-04T22:28:03Z,2026-11-30T22:03:16Z,Vizvezdenec,pcTtcaptTM4,STC,0,10+0.1,1,0,2,rejected,108064,-0.32,1.01,927.9
 6b0f46c39f65cf9079e280d2,2026-12-04T23:40:41Z,2026-12-01T22:14:27Z,AndyErly,sf4-tt12,STC,0,10+0.1,1,-1.75,0.25,failed,63392,-0.51,1.24,544.3
