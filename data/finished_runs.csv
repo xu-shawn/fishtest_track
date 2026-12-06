@@ -9948,3 +9948,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b106b099f65cf9079e281f4,2026-12-06T00:33:15Z,2026-12-02T19:01:29Z,sg,lmr_correction6,STC,0,10+0.1,1,0,2,rejected,75584,-0.65,1.21,649.0
 6b0fd5299f65cf9079e28155,2026-12-06T03:22:19Z,2026-12-02T08:22:01Z,sg,lmr_correction5a,STC,0,10+0.1,1,0,2,rejected,88608,-0.49,1.11,760.8
 6b0e131c9f65cf9079e27d5c,2026-12-06T04:04:53Z,2026-12-01T00:21:48Z,Dubslow,razor-verif-2c,STC,0,10+0.1,1,0,2,passed,219360,0.89,0.71,1883.6
+6b129ec49f65cf9079e28408,2026-12-06T04:50:01Z,2026-12-04T11:06:44Z,flamerare,v6-gate6-96b1f64ec4b4-100c6162-afde619a42ea,STC,0,10+0.1,1,0,2,rejected,65600,-0.84,1.30,563.3
