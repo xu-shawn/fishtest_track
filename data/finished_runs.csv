@@ -9955,3 +9955,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b105adf9f65cf9079e281dd,2026-12-06T13:30:14Z,2026-12-02T17:52:31Z,fwoodruff,nmp-running-rate,STC,0,10+0.1,1,0,2,stopped,89728,-0.16,1.11,770.5
 6b1265419f65cf9079e283da,2026-12-06T13:33:31Z,2026-12-04T07:01:21Z,fwoodruff,lmr-surprise-reduction,STC,0,10+0.1,1,0,2,stopped,47744,-0.16,1.52,410.0
 6b12204a9f65cf9079e283a3,2026-12-06T14:51:23Z,2026-12-04T02:07:06Z,tsoj,se-node-count-v2,STC,0,10+0.1,1,0,2,passed,95552,1.39,1.08,820.5
+6b10f9189f65cf9079e2827e,2026-12-06T16:01:12Z,2026-12-03T05:07:36Z,bwRobot,portable-move-sorter,STC,0,10+0.1,1,-1.75,0.25,stopped,107744,-0.59,0.95,925.2
+6b1287989f65cf9079e283f1,2026-12-06T16:13:17Z,2026-12-04T09:27:52Z,fwoodruff,rfp-quiet-ttmove-probe,STC,0,10+0.1,1,0,2,stopped,54464,-0.12,1.43,467.7
+6b1313959f65cf9079e28499,2026-12-06T16:14:47Z,2026-12-04T19:25:09Z,fwoodruff,rfp-capture-available,STC,0,10+0.1,1,0,2,stopped,42656,0.17,1.61,366.3
