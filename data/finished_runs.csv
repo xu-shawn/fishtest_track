@@ -9958,3 +9958,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b10f9189f65cf9079e2827e,2026-12-06T16:01:12Z,2026-12-03T05:07:36Z,bwRobot,portable-move-sorter,STC,0,10+0.1,1,-1.75,0.25,stopped,107744,-0.59,0.95,925.2
 6b1287989f65cf9079e283f1,2026-12-06T16:13:17Z,2026-12-04T09:27:52Z,fwoodruff,rfp-quiet-ttmove-probe,STC,0,10+0.1,1,0,2,stopped,54464,-0.12,1.43,467.7
 6b1313959f65cf9079e28499,2026-12-06T16:14:47Z,2026-12-04T19:25:09Z,fwoodruff,rfp-capture-available,STC,0,10+0.1,1,0,2,stopped,42656,0.17,1.61,366.3
+6b1484b380f3ba5e49ec6a99,2026-12-06T16:58:46Z,2026-12-05T21:40:03Z,CoderProandTester,testing,STC,0,10+0.1,1,0,2,stopped,25664,-1.52,2.06,220.4
