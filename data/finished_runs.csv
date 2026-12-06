@@ -9951,3 +9951,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0e1edb9f65cf9079e27d70,2026-12-06T08:16:57Z,2026-12-01T01:11:55Z,Benroc,record,STC,0,10+0.1,1,0,2,passed,213760,0.90,0.72,1835.5
 6b13fc3d92b8ea963e38f877,2026-12-06T11:14:04Z,2026-12-05T11:57:49Z,jimaster,tune-pawn-entry-mult,STC,0,10+0.1,1,0,2,stopped,32608,-1.43,1.85,280.0
 6b108a789f65cf9079e28224,2026-12-06T11:32:54Z,2026-12-02T21:15:36Z,sg,cut_to_allnode,STC,0,10+0.1,1,0,2,rejected,68480,-0.79,1.27,588.0
+6b145ee080f3ba5e49ec6a64,2026-12-06T13:18:03Z,2026-12-05T18:58:40Z,flamerare,v6-gate6-96b1f64ec4b4-100c6162-dba190b10ec6,STC,0,10+0.1,1,0,2,stopped,23136,-0.83,2.19,198.7
+6b105adf9f65cf9079e281dd,2026-12-06T13:30:14Z,2026-12-02T17:52:31Z,fwoodruff,nmp-running-rate,STC,0,10+0.1,1,0,2,stopped,89728,-0.16,1.11,770.5
+6b1265419f65cf9079e283da,2026-12-06T13:33:31Z,2026-12-04T07:01:21Z,fwoodruff,lmr-surprise-reduction,STC,0,10+0.1,1,0,2,stopped,47744,-0.16,1.52,410.0
