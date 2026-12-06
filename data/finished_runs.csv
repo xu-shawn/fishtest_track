@@ -9899,7 +9899,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0e39689f65cf9079e27d8a,2026-12-03T05:19:21Z,2026-12-01T03:05:12Z,Benroc,lastnull,STC,0,10+0.1,1,0,2,passed,70016,1.74,1.27,601.2
 6b0af5949f65cf9079e26db7,2026-12-03T09:43:26Z,2026-11-28T15:39:00Z,rn,tt-clamp-decisive-take4a,LTC,0,60+0.6,1,-1.75,0.25,passed,362472,-0.12,0.52,18674.6
 6b0f5f7f9f65cf9079e280ee,2026-12-03T10:39:42Z,2026-12-01T23:59:59Z,xoto,bmcgraded1,SPSA,0,10+0.1,1,,,stopped,39450,0.46,1.58,338.7
-6b0e1edb9f65cf9079e27d70,2026-12-03T11:09:26Z,2026-12-01T01:11:55Z,Benroc,record,STC,0,10+0.1,1,0,2,stopped,96992,0.87,1.07,832.8
 6b0e5e9f9f65cf9079e27daf,2026-12-03T12:23:35Z,2026-12-01T05:43:59Z,AliceRoselia,History_second_order_log,LTC,0,60+0.6,1,0.5,2.5,stopped,41208,-0.85,1.53,2123.0
 6b1006c29f65cf9079e28178,2026-12-03T12:39:59Z,2026-12-02T11:53:38Z,Fisherman,EndOnFirstBadQuiet,STC,0,10+0.1,1,0,2,rejected,27616,-2.74,2.02,237.1
 6b06c8ea9f65cf9079e25ae4,2026-12-03T14:02:34Z,2026-11-25T11:39:22Z,AdrianStockfish,specLTC,LTC,0,60+0.6,1,0.5,2.5,stopped,223314,0.45,0.65,11505.1
@@ -9932,7 +9931,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1072509f65cf9079e281fd,2026-12-04T22:07:48Z,2026-12-02T19:32:32Z,shawnxu,test1788,LTC,1,60+0.6,1,0.5,2.5,rejected,167808,0.20,0.76,8645.5
 6b0df2a49f65cf9079e27d06,2026-12-04T22:28:03Z,2026-11-30T22:03:16Z,Vizvezdenec,pcTtcaptTM4,STC,0,10+0.1,1,0,2,rejected,108064,-0.32,1.01,927.9
 6b133e859f65cf9079e284bf,2026-12-04T22:28:21Z,2026-12-04T22:28:21Z,jimaster,tune-pawn-entry-mult,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
-6b0f46c39f65cf9079e280d2,2026-12-04T23:40:41Z,2026-12-01T22:14:27Z,AndyErly,sf4-tt12,STC,0,10+0.1,1,-1.75,0.25,failed,63392,-0.51,1.24,544.3
 6b0db3d09f65cf9079e27a91,2026-12-05T07:59:14Z,2026-11-30T17:35:12Z,Vizvezdenec,hsrCapture3,STC,0,10+0.1,1,0,2,rejected,168800,-0.03,0.81,1449.4
 6b12c1819f65cf9079e28437,2026-12-05T08:55:25Z,2026-12-04T13:34:57Z,feeling4vibes,test/split-capt-hist-by-see-bucket,STC,0,10+0.1,1,0,2,rejected,23168,-3.31,2.19,198.9
 6b13f70c92b8ea963e38f85d,2026-12-05T11:35:40Z,2026-12-05T11:35:40Z,jimaster,tune-pawn-entry-mult,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
@@ -9949,3 +9947,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0fd5299f65cf9079e28155,2026-12-06T03:22:19Z,2026-12-02T08:22:01Z,sg,lmr_correction5a,STC,0,10+0.1,1,0,2,rejected,88608,-0.49,1.11,760.8
 6b0e131c9f65cf9079e27d5c,2026-12-06T04:04:53Z,2026-12-01T00:21:48Z,Dubslow,razor-verif-2c,STC,0,10+0.1,1,0,2,passed,219360,0.89,0.71,1883.6
 6b129ec49f65cf9079e28408,2026-12-06T04:50:01Z,2026-12-04T11:06:44Z,flamerare,v6-gate6-96b1f64ec4b4-100c6162-afde619a42ea,STC,0,10+0.1,1,0,2,rejected,65600,-0.84,1.30,563.3
+6b0f46c39f65cf9079e280d2,2026-12-06T08:12:08Z,2026-12-01T22:14:27Z,AndyErly,sf4-tt12,STC,0,10+0.1,1,-1.75,0.25,rejected,130848,-0.97,0.87,1123.5
+6b0e1edb9f65cf9079e27d70,2026-12-06T08:16:57Z,2026-12-01T01:11:55Z,Benroc,record,STC,0,10+0.1,1,0,2,passed,213760,0.90,0.72,1835.5

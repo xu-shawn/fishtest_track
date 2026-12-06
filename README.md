@@ -1,6 +1,6 @@
 # Fishtest status
 
-<sub>Updated Sun 06 Dec 2026, 07:45 UTC</sub>
+<sub>Updated Sun 06 Dec 2026, 08:45 UTC</sub>
 
 ## Trends
 
@@ -9,85 +9,85 @@
 #### Cores by test type
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/types-dark.svg">
-  <img alt="Stacked area of cores used by each test type (STC, LTC, VLTC, VVLTC, SMP, progtest, nodestime, SPSA) over the last 14 days." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/types-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/types-dark.svg">
+  <img alt="Stacked area of cores used by each test type (STC, LTC, VLTC, VVLTC, SMP, progtest, nodestime, SPSA) over the last 14 days." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/types-light.svg" width="100%">
 </picture>
 
 #### Tests by type
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/type-counts-dark.svg">
-  <img alt="Stacked area of running tests by test type over the last 14 days." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/type-counts-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/type-counts-dark.svg">
+  <img alt="Stacked area of running tests by test type over the last 14 days." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/type-counts-light.svg" width="100%">
 </picture>
 
 #### Net tests and search tests
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/net-search-trend-dark.svg">
-  <img alt="Stacked bands of running search tests and net tests over the last 14 days." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/net-search-trend-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/net-search-trend-dark.svg">
+  <img alt="Stacked bands of running search tests and net tests over the last 14 days." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/net-search-trend-light.svg" width="100%">
 </picture>
 
 #### Gainer and simplification bounds
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/bounds-trend-dark.svg">
-  <img alt="Stacked bands of running tests with gainer bounds, simplification bounds and no SPRT bounds over the last 14 days." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/bounds-trend-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/bounds-trend-dark.svg">
+  <img alt="Stacked bands of running tests with gainer bounds, simplification bounds and no SPRT bounds over the last 14 days." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/bounds-trend-light.svg" width="100%">
 </picture>
 
 #### Cores by test
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/tests-trend-dark.svg">
-  <img alt="Stacked bands of cores per test over the last 14 days, one band per test, colored by test type." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/tests-trend-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/tests-trend-dark.svg">
+  <img alt="Stacked bands of cores per test over the last 14 days, one band per test, colored by test type." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/tests-trend-light.svg" width="100%">
 </picture>
 
 #### Cores by author
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/authors-trend-dark.svg">
-  <img alt="Stacked bands of cores per author over the last 14 days, the top 8 authors labelled." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/authors-trend-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/authors-trend-dark.svg">
+  <img alt="Stacked bands of cores per author over the last 14 days, the top 8 authors labelled." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/authors-trend-light.svg" width="100%">
 </picture>
 
 #### Tests per author
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/author-tests-trend-dark.svg">
-  <img alt="Stacked bands of running tests per author over the last 14 days, the top 8 authors labelled." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/author-tests-trend-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/author-tests-trend-dark.svg">
+  <img alt="Stacked bands of running tests per author over the last 14 days, the top 8 authors labelled." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/author-tests-trend-light.svg" width="100%">
 </picture>
 
 #### Cores contributed by user
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/contributors-trend-dark.svg">
-  <img alt="Stacked bands of cores contributed per user over the last 14 days, the top 8 labelled." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/contributors-trend-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/contributors-trend-dark.svg">
+  <img alt="Stacked bands of cores contributed per user over the last 14 days, the top 8 labelled." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/contributors-trend-light.svg" width="100%">
 </picture>
 
 #### MNps contributed by user
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/contributors-mnps-trend-dark.svg">
-  <img alt="Stacked bands of the speed, in million nodes per second, each user&#x27;s workers contributed over the last 14 days, the top 8 labelled." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/contributors-mnps-trend-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/contributors-mnps-trend-dark.svg">
+  <img alt="Stacked bands of the speed, in million nodes per second, each user&#x27;s workers contributed over the last 14 days, the top 8 labelled." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/contributors-mnps-trend-light.svg" width="100%">
 </picture>
 
 #### Tests, authors, contributors and throughput
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/activity-dark.svg">
-  <img alt="Line charts of tests running, authors, cores, workers, contributors, nodes per second, games per minute and pending hours over the last 14 days." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/activity-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/activity-dark.svg">
+  <img alt="Line charts of tests running, authors, cores, workers, contributors, nodes per second, games per minute and pending hours over the last 14 days." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/activity-light.svg" width="100%">
 </picture>
 
 #### Tests finished per hour
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/throughput-dark.svg">
-  <img alt="Faint columns of tests finished in each hour over the last 14 days, with a line for the trailing 24-hour average." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/throughput-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/throughput-dark.svg">
+  <img alt="Faint columns of tests finished in each hour over the last 14 days, with a line for the trailing 24-hour average." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/throughput-light.svg" width="100%">
 </picture>
 
 #### LLR distribution of running tests
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/llr-dark.svg">
-  <img alt="Heatmap of where the LLRs of running SPRT tests sit between -2.94 (reject) and +2.94 (pass), one column per hour, with the median as a line." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/llr-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/llr-dark.svg">
+  <img alt="Heatmap of where the LLRs of running SPRT tests sit between -2.94 (reject) and +2.94 (pass), one column per hour, with the median as a line." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/llr-light.svg" width="100%">
 </picture>
 
 ### Last 30 days
@@ -95,24 +95,24 @@
 #### Finished tests per day
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/finished-dark.svg">
-  <img alt="Stacked columns of tests finished per day, split into gainers passed, simplifications passed, rejected and other." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/finished-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/finished-dark.svg">
+  <img alt="Stacked columns of tests finished per day, split into gainers passed, simplifications passed, rejected and other." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/finished-light.svg" width="100%">
 </picture>
 
-Last 7 days: **226 tests** finished, 18.8M games. **42 passed** (28 STC, 11 LTC, 1 VLTC, 2 SMP), 103 rejected, 70 stopped, 6 completed (SPSA or fixed games), 5 failed. SPRT pass rate 29.0%: 24.4% for gainers (131), 71.4% for simplifications (14); 72.2% for net tests (18), 22.8% for search tests (127).
+Last 7 days: **225 tests** finished, 18.8M games. **43 passed** (29 STC, 11 LTC, 1 VLTC, 2 SMP), 103 rejected, 69 stopped, 6 completed (SPSA or fixed games), 4 failed. SPRT pass rate 29.5%: 25.2% for gainers (131), 66.7% for simplifications (15); 72.2% for net tests (18), 23.4% for search tests (128).
 
 #### Cores by architecture
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/monthly-arch-dark.svg">
-  <img alt="Stacked bands of the average cores per day by worker architecture over the last 30 days." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/monthly-arch-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/monthly-arch-dark.svg">
+  <img alt="Stacked bands of the average cores per day by worker architecture over the last 30 days." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/monthly-arch-light.svg" width="100%">
 </picture>
 
 #### Cores by compiler
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/monthly-compiler-dark.svg">
-  <img alt="Stacked bands of the average cores per day by compiler and major version over the last 30 days." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/monthly-compiler-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/monthly-compiler-dark.svg">
+  <img alt="Stacked bands of the average cores per day by compiler and major version over the last 30 days." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/monthly-compiler-light.svg" width="100%">
 </picture>
 
 ### Last year
@@ -120,64 +120,64 @@ Last 7 days: **226 tests** finished, 18.8M games. **42 passed** (28 STC, 11 LTC,
 #### Finished tests per week
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/weekly-finished-dark.svg">
-  <img alt="Stacked columns of tests finished per week over the last year, split into gainers passed, simplifications passed, rejected and other." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/weekly-finished-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/weekly-finished-dark.svg">
+  <img alt="Stacked columns of tests finished per week over the last year, split into gainers passed, simplifications passed, rejected and other." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/weekly-finished-light.svg" width="100%">
 </picture>
 
 #### Runtime of finished tests
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/runtime-trend-dark.svg">
-  <img alt="Heatmap of how long the tests finished each week ran, from submission to finish on a log scale from 15 minutes to 6 weeks, with the weekly median as a line." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/runtime-trend-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/runtime-trend-dark.svg">
+  <img alt="Heatmap of how long the tests finished each week ran, from submission to finish on a log scale from 15 minutes to 6 weeks, with the weekly median as a line." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/runtime-trend-light.svg" width="100%">
 </picture>
 
 #### Average cores per week by test type
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/weekly-types-dark.svg">
-  <img alt="Stacked columns of the average cores each test type used per week, measured from the hourly snapshots." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/weekly-types-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/weekly-types-dark.svg">
+  <img alt="Stacked columns of the average cores each test type used per week, measured from the hourly snapshots." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/weekly-types-light.svg" width="100%">
 </picture>
 
 #### Cores by architecture
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/yearly-arch-dark.svg">
-  <img alt="Stacked bands of the average cores per week by worker architecture over the last year." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/yearly-arch-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/yearly-arch-dark.svg">
+  <img alt="Stacked bands of the average cores per week by worker architecture over the last year." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/yearly-arch-light.svg" width="100%">
 </picture>
 
 #### Cores by compiler
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/yearly-compiler-dark.svg">
-  <img alt="Stacked bands of the average cores per week by compiler and major version over the last year." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/yearly-compiler-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/yearly-compiler-dark.svg">
+  <img alt="Stacked bands of the average cores per week by compiler and major version over the last year." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/yearly-compiler-light.svg" width="100%">
 </picture>
 
 #### Gainer bounds
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/weekly-gainers-dark.svg">
-  <img alt="Stacked columns of tests with gainer bounds (such as [0, 2] and [0.5, 2.5]) finished per week." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/weekly-gainers-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/weekly-gainers-dark.svg">
+  <img alt="Stacked columns of tests with gainer bounds (such as [0, 2] and [0.5, 2.5]) finished per week." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/weekly-gainers-light.svg" width="100%">
 </picture>
 
 #### Simplification bounds
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/weekly-simplifications-dark.svg">
-  <img alt="Stacked columns of tests with simplification bounds (such as [-1.75, 0.25]) finished per week." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/weekly-simplifications-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/weekly-simplifications-dark.svg">
+  <img alt="Stacked columns of tests with simplification bounds (such as [-1.75, 0.25]) finished per week." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/weekly-simplifications-light.svg" width="100%">
 </picture>
 
 #### Net tests
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/weekly-net-dark.svg">
-  <img alt="Stacked columns of tests of new networks finished per week." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/weekly-net-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/weekly-net-dark.svg">
+  <img alt="Stacked columns of tests of new networks finished per week." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/weekly-net-light.svg" width="100%">
 </picture>
 
 #### Search tests
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/weekly-search-dark.svg">
-  <img alt="Stacked columns of tests of code changes (not new networks) finished per week." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/weekly-search-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/weekly-search-dark.svg">
+  <img alt="Stacked columns of tests of code changes (not new networks) finished per week." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/weekly-search-light.svg" width="100%">
 </picture>
 
 ### Since 19 Oct 2026, daily averages
@@ -185,95 +185,95 @@ Last 7 days: **226 tests** finished, 18.8M games. **42 passed** (28 STC, 11 LTC,
 #### Cores by test type
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/long-types-dark.svg">
-  <img alt="Stacked area of the daily average cores used by each test type." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/long-types-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/long-types-dark.svg">
+  <img alt="Stacked area of the daily average cores used by each test type." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/long-types-light.svg" width="100%">
 </picture>
 
 #### Cores by author
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/long-authors-dark.svg">
-  <img alt="Stacked bands of the daily average cores per author, the top 8 labelled." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/long-authors-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/long-authors-dark.svg">
+  <img alt="Stacked bands of the daily average cores per author, the top 8 labelled." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/long-authors-light.svg" width="100%">
 </picture>
 
 #### Tests per author
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/long-author-tests-dark.svg">
-  <img alt="Stacked bands of the daily average running tests per author, the top 8 labelled." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/long-author-tests-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/long-author-tests-dark.svg">
+  <img alt="Stacked bands of the daily average running tests per author, the top 8 labelled." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/long-author-tests-light.svg" width="100%">
 </picture>
 
 #### Cores contributed by user
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/long-contributors-dark.svg">
-  <img alt="Stacked bands of the daily average cores contributed per user, the top 8 labelled." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/long-contributors-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/long-contributors-dark.svg">
+  <img alt="Stacked bands of the daily average cores contributed per user, the top 8 labelled." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/long-contributors-light.svg" width="100%">
 </picture>
 
 #### MNps contributed by user
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/long-contributors-mnps-dark.svg">
-  <img alt="Stacked bands of the daily average speed, in million nodes per second, contributed per user, the top 8 labelled." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/long-contributors-mnps-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/long-contributors-mnps-dark.svg">
+  <img alt="Stacked bands of the daily average speed, in million nodes per second, contributed per user, the top 8 labelled." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/long-contributors-mnps-light.svg" width="100%">
 </picture>
 
 #### Tests, authors, contributors and throughput
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/long-activity-dark.svg">
-  <img alt="Line charts of the daily averages of tests, authors, cores, workers, contributors, nodes per second, games per minute and pending hours." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/long-activity-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/long-activity-dark.svg">
+  <img alt="Line charts of the daily averages of tests, authors, cores, workers, contributors, nodes per second, games per minute and pending hours." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/long-activity-light.svg" width="100%">
 </picture>
 
 ## Right now
 
-**71 tests** from **24 authors** are running on **1,671 cores** (218 workers from 67 contributors). About 134 hours of work is queued.
+**70 tests** from **24 authors** are running on **1,612 cores** (202 workers from 66 contributors). About 140 hours of work is queued.
 
 | | Now | 24 h avg | 7 d avg | 30 d avg |
 |:--|--:|--:|--:|--:|
-| Tests running | 71 | 64 | 56 | 56 |
+| Tests running | 70 | 64 | 56 | 56 |
 | Authors with running tests | 24 | 23 | 21 | 20 |
-| Cores | 1,671 | 1,660 | 3,798 | 3,161 |
-| Workers | 218 | 200 | 325 | 290 |
-| Contributors with workers | 67 | 68 | 66 | 65 |
+| Cores | 1,612 | 1,657 | 3,758 | 3,161 |
+| Workers | 202 | 200 | 323 | 290 |
+| Contributors with workers | 66 | 68 | 66 | 65 |
 | Net tests running | 6 | 3 | 4 | 4 |
-| Cores on net tests | 161 | 96 | 826 | 527 |
-| Nodes per second | 1.02G | 1.00G | 1.89G | 1.62G |
-| Games per minute | 1,567 | 1,449 | 2,113 | 2,039 |
-| Pending hours | 134 h | 125 h | 109 h | 95 h |
+| Cores on net tests | 169 | 99 | 823 | 527 |
+| Nodes per second | 950M | 1000M | 1.88G | 1.62G |
+| Games per minute | 1,396 | 1,443 | 2,099 | 2,038 |
+| Pending hours | 140 h | 126 h | 109 h | 95 h |
 
 ### Cores by test
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/tests-dark.svg">
-  <img alt="Horizontal bars of cores per running test, largest first, colored by test type." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/tests-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/tests-dark.svg">
+  <img alt="Horizontal bars of cores per running test, largest first, colored by test type." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/tests-light.svg" width="100%">
 </picture>
 
 ### Runtime of running tests
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/runtime-dark.svg">
-  <img alt="Columns of running tests by how long ago they were submitted, from under an hour to over two weeks, stacked by test type." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/runtime-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/runtime-dark.svg">
+  <img alt="Columns of running tests by how long ago they were submitted, from under an hour to over two weeks, stacked by test type." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/runtime-light.svg" width="100%">
 </picture>
 
 ### Cores by author
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/authors-dark.svg">
-  <img alt="Horizontal bars of cores per author, largest first, split by test type." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/authors-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/authors-dark.svg">
+  <img alt="Horizontal bars of cores per author, largest first, split by test type." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/authors-light.svg" width="100%">
 </picture>
 
 ### Cores contributed by user
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/contributors-dark.svg">
-  <img alt="Horizontal bars of cores contributed per user, largest first, split by the type of test their workers play." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/contributors-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/contributors-dark.svg">
+  <img alt="Horizontal bars of cores contributed per user, largest first, split by the type of test their workers play." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/contributors-light.svg" width="100%">
 </picture>
 
 ### MNps contributed by user
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/contributors-mnps-dark.svg">
-  <img alt="Horizontal bars of the speed, in million nodes per second, each user&#x27;s workers contribute, largest first, split by the type of test they play." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/1d8596d2a34c731fac0fcfa24b9399514c41f438/contributors-mnps-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/contributors-mnps-dark.svg">
+  <img alt="Horizontal bars of the speed, in million nodes per second, each user&#x27;s workers contribute, largest first, split by the type of test they play." src="https://raw.githubusercontent.com/xu-shawn/fishtest_track/b5a002dcf4faa5768665e44904d177970ba42df3/contributors-mnps-light.svg" width="100%">
 </picture>
 
 ## Last 30 days in detail
@@ -282,6 +282,7 @@ Last 7 days: **226 tests** finished, 18.8M games. **42 passed** (28 STC, 11 LTC,
 
 | Finished | Author | Test | TC | Bounds | Elo |
 |:--|:--|:--|:--|:--|--:|
+| Dec 6 | [Benroc](https://tests.stockfishchess.org/tests/user/Benroc) | [`record`](https://tests.stockfishchess.org/tests/view/6b0e1edb9f65cf9079e27d70) | 10+0.1 | [0,2] | +0.90 ±0.72 |
 | Dec 6 | [Dubslow](https://tests.stockfishchess.org/tests/user/Dubslow) | [`razor-verif-2c`](https://tests.stockfishchess.org/tests/view/6b0e131c9f65cf9079e27d5c) | 10+0.1 | [0,2] | +0.89 ±0.71 |
 | Dec 5 | [sg](https://tests.stockfishchess.org/tests/user/sg) | [`blending_node_type`](https://tests.stockfishchess.org/tests/view/6b112c479f65cf9079e282b2) | 10+0.1 | [0,2] | +1.88 ±1.33 |
 | Dec 5 | [0x539](https://tests.stockfishchess.org/tests/user/0x539) | [`qsearch-capthist`](https://tests.stockfishchess.org/tests/view/6b1185a99f65cf9079e282f8) | 10+0.1 | [0,2] | +1.49 ±1.13 |
@@ -293,7 +294,6 @@ Last 7 days: **226 tests** finished, 18.8M games. **42 passed** (28 STC, 11 LTC,
 | Dec 3 | [Gruenerapfel](https://tests.stockfishchess.org/tests/user/Gruenerapfel) | [`codex/stack-more-layers…`](https://tests.stockfishchess.org/tests/view/6b0f1e479f65cf9079e280a2) | 10+0.1 | [0,2] | +1.76 ±1.28 |
 | Dec 3 | [rn](https://tests.stockfishchess.org/tests/user/rn) | [`tt-clamp-decisive-take4a`](https://tests.stockfishchess.org/tests/view/6b0af5949f65cf9079e26db7) | 60+0.6 | [-1.75,0.25] | -0.12 ±0.52 |
 | Dec 3 | [Benroc](https://tests.stockfishchess.org/tests/user/Benroc) | [`lastnull`](https://tests.stockfishchess.org/tests/view/6b0e39689f65cf9079e27d8a) | 10+0.1 | [0,2] | +1.74 ±1.27 |
-| Dec 3 | [Gruenerapfel](https://tests.stockfishchess.org/tests/user/Gruenerapfel) | [`alternative-failhighrec…`](https://tests.stockfishchess.org/tests/view/6b0e76d69f65cf9079e27fad) | 10+0.1 | [0,2] | +2.61 ±1.64 |
 
 ### Most active authors
 
@@ -315,12 +315,12 @@ Last 7 days: **226 tests** finished, 18.8M games. **42 passed** (28 STC, 11 LTC,
 | Contributor | Core-hours | Share | Cores now | MNps now | Workers now |
 |:--|--:|--:|--:|--:|--:|
 | [vdv](https://tests.stockfishchess.org/tests/user/vdv) | 1,012,328 | 45.8% | 0 | 0.0 | 0 |
-| [ChessDBCN](https://tests.stockfishchess.org/tests/user/ChessDBCN) | 317,451 | 14.4% | 472 | 204 | 59 |
-| [Wencey](https://tests.stockfishchess.org/tests/user/Wencey) | 103,853 | 4.7% | 150 | 50 | 4 |
-| [niklasf](https://tests.stockfishchess.org/tests/user/niklasf) | 86,996 | 3.9% | 63 | 28 | 1 |
-| [MediumBerry5575](https://tests.stockfishchess.org/tests/user/MediumBerry5575) | 73,529 | 3.3% | 188 | 148 | 47 |
-| [okrout](https://tests.stockfishchess.org/tests/user/okrout) | 58,678 | 2.7% | 94 | 70 | 7 |
-| [wizzouk](https://tests.stockfishchess.org/tests/user/wizzouk) | 45,998 | 2.1% | 74 | 37 | 3 |
+| [ChessDBCN](https://tests.stockfishchess.org/tests/user/ChessDBCN) | 317,923 | 14.4% | 472 | 203 | 59 |
+| [Wencey](https://tests.stockfishchess.org/tests/user/Wencey) | 104,003 | 4.7% | 150 | 47 | 4 |
+| [niklasf](https://tests.stockfishchess.org/tests/user/niklasf) | 87,059 | 3.9% | 63 | 29 | 1 |
+| [MediumBerry5575](https://tests.stockfishchess.org/tests/user/MediumBerry5575) | 73,657 | 3.3% | 128 | 101 | 32 |
+| [okrout](https://tests.stockfishchess.org/tests/user/okrout) | 58,772 | 2.7% | 94 | 69 | 7 |
+| [wizzouk](https://tests.stockfishchess.org/tests/user/wizzouk) | 46,072 | 2.1% | 74 | 38 | 3 |
 | [beginnerchess10002551](https://tests.stockfishchess.org/tests/user/beginnerchess10002551) | 32,628 | 1.5% | 0 | 0.0 | 0 |
-| [fogleman](https://tests.stockfishchess.org/tests/user/fogleman) | 31,345 | 1.4% | 53 | 46 | 5 |
-| [CypressChess](https://tests.stockfishchess.org/tests/user/CypressChess) | 27,783 | 1.3% | 40 | 18 | 5 |
+| [fogleman](https://tests.stockfishchess.org/tests/user/fogleman) | 31,398 | 1.4% | 53 | 37 | 5 |
+| [CypressChess](https://tests.stockfishchess.org/tests/user/CypressChess) | 27,823 | 1.3% | 40 | 16 | 5 |
