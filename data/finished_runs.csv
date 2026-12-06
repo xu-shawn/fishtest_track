@@ -9954,3 +9954,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b145ee080f3ba5e49ec6a64,2026-12-06T13:18:03Z,2026-12-05T18:58:40Z,flamerare,v6-gate6-96b1f64ec4b4-100c6162-dba190b10ec6,STC,0,10+0.1,1,0,2,stopped,23136,-0.83,2.19,198.7
 6b105adf9f65cf9079e281dd,2026-12-06T13:30:14Z,2026-12-02T17:52:31Z,fwoodruff,nmp-running-rate,STC,0,10+0.1,1,0,2,stopped,89728,-0.16,1.11,770.5
 6b1265419f65cf9079e283da,2026-12-06T13:33:31Z,2026-12-04T07:01:21Z,fwoodruff,lmr-surprise-reduction,STC,0,10+0.1,1,0,2,stopped,47744,-0.16,1.52,410.0
+6b12204a9f65cf9079e283a3,2026-12-06T14:51:23Z,2026-12-04T02:07:06Z,tsoj,se-node-count-v2,STC,0,10+0.1,1,0,2,passed,95552,1.39,1.08,820.5
