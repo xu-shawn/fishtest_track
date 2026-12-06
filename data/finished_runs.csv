@@ -9962,4 +9962,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1313959f65cf9079e28499,2026-12-06T16:14:47Z,2026-12-04T19:25:09Z,fwoodruff,rfp-capture-available,STC,0,10+0.1,1,0,2,stopped,42656,0.17,1.61,366.3
 6b1484b380f3ba5e49ec6a99,2026-12-06T16:58:46Z,2026-12-05T21:40:03Z,CoderProandTester,testing,STC,0,10+0.1,1,0,2,stopped,25664,-1.52,2.06,220.4
 6b13cdd39f65cf9079e28560,2026-12-06T17:59:39Z,2026-12-05T08:39:47Z,Vizvezdenec,movepickerTwks3,STC,0,10+0.1,1,0,2,stopped,28992,-2.19,1.96,248.9
-6b158c8880f3ba5e49ec6c4e,2026-12-06T18:08:34Z,2026-12-06T16:25:44Z,CoderProandTester,new,STC,0,10+0.1,1,0,2,stopped,1856,-24.19,7.64,15.9
+6b0db3649f65cf9079e27a8f,2026-12-06T20:52:18Z,2026-11-30T17:33:24Z,fauzi2,allnb,SPSA,0,60+0.6,1,,,stopped,81610,-0.79,1.10,4204.5
+6b158c8880f3ba5e49ec6c4e,2026-12-06T21:07:01Z,2026-12-06T16:25:44Z,CoderProandTester,new,STC,0,10+0.1,1,0,2,rejected,3392,-25.76,5.74,29.1
+6b13645f9f65cf9079e284d5,2026-12-06T21:17:37Z,2026-12-05T01:09:51Z,bwRobot,capture-history-key,LTC,0,60+0.6,1,-1.75,0.25,passed,37230,1.85,1.61,1918.1
