@@ -6643,128 +6643,129 @@ date,kind,name,core_hours,count_hours,mnps_hours
 2026-12-05,hours,compiler,24.0,0.0,
 2026-12-05,hours,contributor,24.0,0.0,
 2026-12-05,hours,mnps,24.0,0.0,
-2026-12-06,arch,apple-silicon,30.0,5.0,37.3
-2026-12-06,arch,armv8,8.0,1.0,4.0
-2026-12-06,arch,armv8-dotprod,35.0,9.0,14.7
-2026-12-06,arch,loongarch64-lasx,38.0,2.0,14.2
-2026-12-06,arch,x86-64-avx2,235.0,16.0,147.4
-2026-12-06,arch,x86-64-avx512,543.0,65.0,252.1
-2026-12-06,arch,x86-64-avx512icl,196.0,49.0,212.2
-2026-12-06,arch,x86-64-avxvnni,136.0,14.0,87.1
-2026-12-06,arch,x86-64-bmi2,470.0,51.0,261.3
-2026-12-06,arch,x86-64-sse41-popcnt,33.0,6.0,8.9
-2026-12-06,author,0x539,52.0,1.0,
-2026-12-06,author,AdrianStockfish,18.0,1.0,
-2026-12-06,author,AndyErly,73.0,2.0,
-2026-12-06,author,Benroc,115.0,3.0,
-2026-12-06,author,bwRobot,103.0,3.0,
-2026-12-06,author,CoderProandTester,14.0,1.0,
-2026-12-06,author,Dubslow,58.0,2.0,
-2026-12-06,author,fauzi2,139.0,2.0,
-2026-12-06,author,feeling4vibes,123.0,4.0,
-2026-12-06,author,Fisherman,71.0,2.0,
-2026-12-06,author,flamerare,36.0,2.0,
-2026-12-06,author,fwoodruff,70.0,6.0,
-2026-12-06,author,Gruenerapfel,198.0,6.0,
-2026-12-06,author,jimaster,30.0,2.0,
-2026-12-06,author,Kaz,56.0,1.0,
-2026-12-06,author,Mineta,75.0,4.0,
-2026-12-06,author,penneponne,111.0,5.0,
-2026-12-06,author,rn,49.0,2.0,
-2026-12-06,author,sanityeclipse000,30.0,1.0,
-2026-12-06,author,sg,81.0,5.0,
-2026-12-06,author,shawnxu,79.0,1.0,
-2026-12-06,author,tsoj,20.0,1.0,
-2026-12-06,author,Vizvezdenec,97.0,5.0,
-2026-12-06,author,xoto,26.0,2.0,
-2026-12-06,compiler,clang++ 17.0.0,15.0,2.0,16.9
-2026-12-06,compiler,clang++ 17.0.6,24.0,1.0,21.8
-2026-12-06,compiler,clang++ 18.1.3,4.0,2.0,1.8
-2026-12-06,compiler,clang++ 21.0.0,15.0,3.0,20.4
-2026-12-06,compiler,clang++ 23.1.6,7.0,1.0,4.5
-2026-12-06,compiler,clang++ 23.1.7,11.0,1.0,4.8
-2026-12-06,compiler,g++ 10.2.1,56.0,2.0,20.2
-2026-12-06,compiler,g++ 10.5.0,4.0,1.0,2.1
-2026-12-06,compiler,g++ 11.4.0,8.0,1.0,3.6
-2026-12-06,compiler,g++ 11.5.0,1.0,1.0,1.2
-2026-12-06,compiler,g++ 12.2.0,37.0,3.0,19.9
-2026-12-06,compiler,g++ 13.3.0,656.0,86.0,351.5
-2026-12-06,compiler,g++ 13.3.1,16.0,1.0,9.6
-2026-12-06,compiler,g++ 14.2.0,172.0,7.0,70.4
-2026-12-06,compiler,g++ 15.1.0,11.0,1.0,10.6
-2026-12-06,compiler,g++ 15.2.0,337.0,72.0,244.6
-2026-12-06,compiler,g++ 16.1.0,48.0,4.0,17.7
-2026-12-06,compiler,g++ 16.2.0,102.0,13.0,79.0
-2026-12-06,compiler,g++ 16.2.1,197.0,15.0,134.0
-2026-12-06,compiler,g++ 17.0.0,3.0,1.0,4.6
-2026-12-06,contributor,0x539,20.0,1.0,4.8
-2026-12-06,contributor,AdrianStockfish,4.0,1.0,2.1
-2026-12-06,contributor,ali-al-zhrani,1.0,1.0,0.5
-2026-12-06,contributor,amicic,6.0,1.0,3.7
-2026-12-06,contributor,AngelBePro,4.0,1.0,0.6
-2026-12-06,contributor,Antihistamine,17.0,4.0,16.0
-2026-12-06,contributor,ARC1,12.0,1.0,4.6
-2026-12-06,contributor,ArildGrindheim,1.0,1.0,2.2
-2026-12-06,contributor,Calis007,14.0,1.0,10.8
-2026-12-06,contributor,ChessDBCN,472.0,59.0,201.4
-2026-12-06,contributor,chunter18,18.0,2.0,10.6
-2026-12-06,contributor,cpayne1303,5.0,1.0,2.4
-2026-12-06,contributor,CypressChess,40.0,5.0,19.4
-2026-12-06,contributor,DMBK,8.0,1.0,5.7
-2026-12-06,contributor,Drewsel,3.0,1.0,1.2
-2026-12-06,contributor,enizor,11.0,1.0,8.4
-2026-12-06,contributor,Epic29,8.0,1.0,9.9
-2026-12-06,contributor,EWouters,21.0,3.0,13.9
-2026-12-06,contributor,fogleman,53.0,5.0,41.0
-2026-12-06,contributor,Goatminola,6.0,1.0,7.9
-2026-12-06,contributor,goyosFishTest,2.0,1.0,1.0
-2026-12-06,contributor,gvreuls,16.0,1.0,9.6
-2026-12-06,contributor,hzj,8.0,1.0,6.2
-2026-12-06,contributor,InverseInductor,4.0,1.0,4.6
-2026-12-06,contributor,javran,8.0,1.0,8.2
-2026-12-06,contributor,JonstonChan,4.0,2.0,1.8
-2026-12-06,contributor,Kataiser,8.0,2.0,12.2
-2026-12-06,contributor,kirabrassdaze,8.0,1.0,1.2
-2026-12-06,contributor,Lavis,2.0,1.0,1.6
-2026-12-06,contributor,leszek,15.0,1.0,4.5
-2026-12-06,contributor,lifefun,24.0,13.0,46.8
-2026-12-06,contributor,MarcusTullius,20.0,1.0,19.4
-2026-12-06,contributor,markkulix,2.0,1.0,2.6
-2026-12-06,contributor,maximmasiutin,10.0,2.0,2.6
-2026-12-06,contributor,mecevdimitar,15.0,1.0,3.3
-2026-12-06,contributor,MediumBerry5575,192.0,48.0,160.9
-2026-12-06,contributor,megaman7de,10.0,1.0,6.5
-2026-12-06,contributor,mgd,14.0,1.0,9.5
-2026-12-06,contributor,minhquanta,1.0,1.0,1.2
-2026-12-06,contributor,niklasf,63.0,1.0,29.0
-2026-12-06,contributor,OCISHI,2.0,1.0,0.9
-2026-12-06,contributor,okrout,94.0,7.0,69.2
-2026-12-06,contributor,PluckyPizzicato,7.0,1.0,9.7
-2026-12-06,contributor,qgluca,4.0,1.0,6.6
-2026-12-06,contributor,RickGroszkiewicz,1.0,1.0,0.7
-2026-12-06,contributor,rieger,1.0,1.0,0.4
-2026-12-06,contributor,robal,11.0,1.0,10.6
-2026-12-06,contributor,sebastronomy,27.0,2.0,26.2
-2026-12-06,contributor,Serpensin,3.0,1.0,1.4
-2026-12-06,contributor,Spprtr,7.0,1.0,6.8
-2026-12-06,contributor,Squidroot,2.0,1.0,0.7
-2026-12-06,contributor,sylvek,13.0,3.0,9.9
-2026-12-06,contributor,tastedcheese,3.0,1.0,0.5
-2026-12-06,contributor,technologov,72.0,3.0,29.4
-2026-12-06,contributor,tolkki963,16.0,2.0,7.3
-2026-12-06,contributor,Torom,24.0,1.0,22.6
-2026-12-06,contributor,Vejlby,4.0,1.0,3.8
-2026-12-06,contributor,Wencey,150.0,4.0,55.1
-2026-12-06,contributor,wizzouk,74.0,3.0,37.5
-2026-12-06,contributor,wmcmo,7.0,1.0,7.1
-2026-12-06,contributor,WoodMan777,8.0,1.0,10.9
-2026-12-06,contributor,xuhdev,2.0,1.0,2.1
-2026-12-06,contributor,zarthus,2.0,1.0,1.3
-2026-12-06,contributor,zeryl,13.0,1.0,8.1
-2026-12-06,contributor,Zirie,15.0,1.0,6.1
-2026-12-06,contributor,zoe,12.0,2.0,5.0
-2026-12-06,hours,arch,1.0,0.0,
-2026-12-06,hours,author,1.0,0.0,
-2026-12-06,hours,compiler,1.0,0.0,
-2026-12-06,hours,contributor,1.0,0.0,
-2026-12-06,hours,mnps,1.0,0.0,
+2026-12-06,arch,apple-silicon,60.0,10.0,73.9
+2026-12-06,arch,armv8,16.0,2.0,7.9
+2026-12-06,arch,armv8-dotprod,70.0,18.0,30.4
+2026-12-06,arch,loongarch64-lasx,76.0,4.0,28.0
+2026-12-06,arch,x86-64-avx2,470.0,32.0,292.5
+2026-12-06,arch,x86-64-avx512,1086.0,130.0,509.4
+2026-12-06,arch,x86-64-avx512icl,348.0,87.0,380.8
+2026-12-06,arch,x86-64-avxvnni,272.0,28.0,188.9
+2026-12-06,arch,x86-64-bmi2,894.0,97.0,503.8
+2026-12-06,arch,x86-64-sse41-popcnt,66.0,12.0,17.8
+2026-12-06,author,0x539,118.0,2.0,
+2026-12-06,author,AdrianStockfish,34.0,2.0,
+2026-12-06,author,AndyErly,146.0,4.0,
+2026-12-06,author,Benroc,205.0,6.0,
+2026-12-06,author,bwRobot,208.0,6.0,
+2026-12-06,author,CoderProandTester,26.0,2.0,
+2026-12-06,author,Dubslow,117.0,4.0,
+2026-12-06,author,fauzi2,252.0,4.0,
+2026-12-06,author,feeling4vibes,234.0,8.0,
+2026-12-06,author,Fisherman,140.0,4.0,
+2026-12-06,author,flamerare,64.0,4.0,
+2026-12-06,author,fwoodruff,123.0,12.0,
+2026-12-06,author,Gruenerapfel,355.0,12.0,
+2026-12-06,author,jimaster,61.0,5.0,
+2026-12-06,author,Kaz,120.0,2.0,
+2026-12-06,author,Mineta,147.0,8.0,
+2026-12-06,author,penneponne,210.0,10.0,
+2026-12-06,author,rn,96.0,4.0,
+2026-12-06,author,sanityeclipse000,54.0,2.0,
+2026-12-06,author,sg,175.0,11.0,
+2026-12-06,author,shawnxu,174.0,2.0,
+2026-12-06,author,tsoj,51.0,2.0,
+2026-12-06,author,Vizvezdenec,192.0,10.0,
+2026-12-06,author,xoto,60.0,4.0,
+2026-12-06,compiler,clang++ 17.0.0,30.0,4.0,34.0
+2026-12-06,compiler,clang++ 17.0.6,48.0,2.0,43.4
+2026-12-06,compiler,clang++ 18.1.3,8.0,4.0,3.6
+2026-12-06,compiler,clang++ 21.0.0,30.0,6.0,39.9
+2026-12-06,compiler,clang++ 23.1.6,14.0,2.0,9.5
+2026-12-06,compiler,clang++ 23.1.7,22.0,2.0,9.6
+2026-12-06,compiler,g++ 10.2.1,84.0,3.0,30.3
+2026-12-06,compiler,g++ 10.5.0,8.0,2.0,4.1
+2026-12-06,compiler,g++ 11.4.0,16.0,2.0,6.4
+2026-12-06,compiler,g++ 11.5.0,2.0,2.0,2.3
+2026-12-06,compiler,g++ 12.2.0,74.0,6.0,39.0
+2026-12-06,compiler,g++ 13.3.0,1312.0,172.0,707.4
+2026-12-06,compiler,g++ 13.3.1,32.0,2.0,19.7
+2026-12-06,compiler,g++ 14.2.0,344.0,14.0,139.7
+2026-12-06,compiler,g++ 15.1.0,22.0,2.0,22.7
+2026-12-06,compiler,g++ 15.2.0,610.0,128.0,431.9
+2026-12-06,compiler,g++ 16.1.0,96.0,8.0,37.4
+2026-12-06,compiler,g++ 16.2.0,206.0,27.0,174.8
+2026-12-06,compiler,g++ 16.2.1,394.0,30.0,267.9
+2026-12-06,compiler,g++ 17.0.0,6.0,2.0,9.7
+2026-12-06,contributor,0x539,40.0,2.0,9.6
+2026-12-06,contributor,AdrianStockfish,8.0,2.0,4.2
+2026-12-06,contributor,ali-al-zhrani,2.0,2.0,1.1
+2026-12-06,contributor,amicic,12.0,2.0,7.2
+2026-12-06,contributor,AngelBePro,8.0,2.0,1.2
+2026-12-06,contributor,Antihistamine,34.0,8.0,32.1
+2026-12-06,contributor,ARC1,24.0,2.0,9.0
+2026-12-06,contributor,ArildGrindheim,2.0,2.0,4.5
+2026-12-06,contributor,Calis007,28.0,2.0,20.9
+2026-12-06,contributor,ChessDBCN,944.0,118.0,405.6
+2026-12-06,contributor,chunter18,36.0,4.0,21.8
+2026-12-06,contributor,cpayne1303,10.0,2.0,5.0
+2026-12-06,contributor,CypressChess,80.0,10.0,39.3
+2026-12-06,contributor,DMBK,16.0,2.0,12.3
+2026-12-06,contributor,Drewsel,6.0,2.0,2.3
+2026-12-06,contributor,enizor,22.0,2.0,16.8
+2026-12-06,contributor,Epic29,16.0,2.0,19.9
+2026-12-06,contributor,EWouters,42.0,6.0,28.8
+2026-12-06,contributor,fogleman,106.0,10.0,78.0
+2026-12-06,contributor,Goatminola,12.0,2.0,16.0
+2026-12-06,contributor,goyosFishTest,4.0,2.0,2.0
+2026-12-06,contributor,gvreuls,32.0,2.0,19.7
+2026-12-06,contributor,hzj,16.0,2.0,12.3
+2026-12-06,contributor,InverseInductor,8.0,2.0,9.7
+2026-12-06,contributor,javran,16.0,2.0,16.3
+2026-12-06,contributor,JonstonChan,8.0,4.0,3.6
+2026-12-06,contributor,Kataiser,16.0,4.0,24.1
+2026-12-06,contributor,kirabrassdaze,16.0,2.0,2.4
+2026-12-06,contributor,Lavis,4.0,2.0,3.2
+2026-12-06,contributor,leszek,30.0,2.0,9.3
+2026-12-06,contributor,lifefun,48.0,26.0,94.8
+2026-12-06,contributor,MarcusTullius,40.0,2.0,39.0
+2026-12-06,contributor,markkulix,4.0,2.0,5.3
+2026-12-06,contributor,maximmasiutin,20.0,4.0,5.1
+2026-12-06,contributor,mecevdimitar,30.0,2.0,8.5
+2026-12-06,contributor,MediumBerry5575,320.0,80.0,266.0
+2026-12-06,contributor,megaman7de,20.0,2.0,13.2
+2026-12-06,contributor,mgd,28.0,2.0,19.3
+2026-12-06,contributor,minhquanta,2.0,2.0,2.3
+2026-12-06,contributor,niklasf,126.0,2.0,56.7
+2026-12-06,contributor,OCISHI,4.0,2.0,1.8
+2026-12-06,contributor,okrout,188.0,14.0,139.5
+2026-12-06,contributor,PluckyPizzicato,14.0,2.0,18.0
+2026-12-06,contributor,qgluca,8.0,2.0,13.2
+2026-12-06,contributor,RickGroszkiewicz,2.0,2.0,1.4
+2026-12-06,contributor,rieger,2.0,2.0,0.8
+2026-12-06,contributor,robal,22.0,2.0,22.7
+2026-12-06,contributor,sebastronomy,54.0,4.0,52.0
+2026-12-06,contributor,Serpensin,6.0,2.0,2.8
+2026-12-06,contributor,Spprtr,14.0,2.0,13.5
+2026-12-06,contributor,Squidroot,4.0,2.0,1.4
+2026-12-06,contributor,sylvek,26.0,6.0,19.3
+2026-12-06,contributor,tastedcheese,6.0,2.0,1.0
+2026-12-06,contributor,technologov,116.0,5.0,48.6
+2026-12-06,contributor,tolkki963,32.0,4.0,14.7
+2026-12-06,contributor,Torom,48.0,2.0,43.5
+2026-12-06,contributor,Vejlby,8.0,2.0,6.3
+2026-12-06,contributor,Wencey,300.0,8.0,109.2
+2026-12-06,contributor,wizzouk,148.0,6.0,76.3
+2026-12-06,contributor,wmcmo,14.0,2.0,14.5
+2026-12-06,contributor,WoodMan777,16.0,2.0,21.9
+2026-12-06,contributor,xliaiyawa,2.0,1.0,1.6
+2026-12-06,contributor,xuhdev,4.0,2.0,4.2
+2026-12-06,contributor,zarthus,4.0,2.0,2.6
+2026-12-06,contributor,zeryl,26.0,2.0,16.0
+2026-12-06,contributor,Zirie,30.0,2.0,28.6
+2026-12-06,contributor,zoe,24.0,4.0,10.0
+2026-12-06,hours,arch,2.0,0.0,
+2026-12-06,hours,author,2.0,0.0,
+2026-12-06,hours,compiler,2.0,0.0,
+2026-12-06,hours,contributor,2.0,0.0,
+2026-12-06,hours,mnps,2.0,0.0,
