@@ -9950,7 +9950,9 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0f46c39f65cf9079e280d2,2026-12-06T08:12:08Z,2026-12-01T22:14:27Z,AndyErly,sf4-tt12,STC,0,10+0.1,1,-1.75,0.25,rejected,130848,-0.97,0.87,1123.5
 6b0e1edb9f65cf9079e27d70,2026-12-06T08:16:57Z,2026-12-01T01:11:55Z,Benroc,record,STC,0,10+0.1,1,0,2,passed,213760,0.90,0.72,1835.5
 6b13fc3d92b8ea963e38f877,2026-12-06T11:14:04Z,2026-12-05T11:57:49Z,jimaster,tune-pawn-entry-mult,STC,0,10+0.1,1,0,2,stopped,32608,-1.43,1.85,280.0
+6b0f34069f65cf9079e280c1,2026-12-06T11:22:50Z,2026-12-01T20:54:30Z,feeling4vibes,test/less-lmr-when-giving-checks-2,STC,0,10+0.1,1,0,2,stopped,91360,-0.08,1.10,784.5
 6b108a789f65cf9079e28224,2026-12-06T11:32:54Z,2026-12-02T21:15:36Z,sg,cut_to_allnode,STC,0,10+0.1,1,0,2,rejected,68480,-0.79,1.27,588.0
+6b14bfec80f3ba5e49ec6b2a,2026-12-06T11:58:28Z,2026-12-06T01:52:44Z,feeling4vibes,test/split-capt-hist-by-defended-to-2,STC,0,10+0.1,1,0,2,stopped,10880,-3.86,3.17,93.4
 6b145ee080f3ba5e49ec6a64,2026-12-06T13:18:03Z,2026-12-05T18:58:40Z,flamerare,v6-gate6-96b1f64ec4b4-100c6162-dba190b10ec6,STC,0,10+0.1,1,0,2,stopped,23136,-0.83,2.19,198.7
 6b105adf9f65cf9079e281dd,2026-12-06T13:30:14Z,2026-12-02T17:52:31Z,fwoodruff,nmp-running-rate,STC,0,10+0.1,1,0,2,stopped,89728,-0.16,1.11,770.5
 6b1265419f65cf9079e283da,2026-12-06T13:33:31Z,2026-12-04T07:01:21Z,fwoodruff,lmr-surprise-reduction,STC,0,10+0.1,1,0,2,stopped,47744,-0.16,1.52,410.0
@@ -9959,3 +9961,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1287989f65cf9079e283f1,2026-12-06T16:13:17Z,2026-12-04T09:27:52Z,fwoodruff,rfp-quiet-ttmove-probe,STC,0,10+0.1,1,0,2,stopped,54464,-0.12,1.43,467.7
 6b1313959f65cf9079e28499,2026-12-06T16:14:47Z,2026-12-04T19:25:09Z,fwoodruff,rfp-capture-available,STC,0,10+0.1,1,0,2,stopped,42656,0.17,1.61,366.3
 6b1484b380f3ba5e49ec6a99,2026-12-06T16:58:46Z,2026-12-05T21:40:03Z,CoderProandTester,testing,STC,0,10+0.1,1,0,2,stopped,25664,-1.52,2.06,220.4
+6b13cdd39f65cf9079e28560,2026-12-06T17:59:39Z,2026-12-05T08:39:47Z,Vizvezdenec,movepickerTwks3,STC,0,10+0.1,1,0,2,stopped,28992,-2.19,1.96,248.9
+6b158c8880f3ba5e49ec6c4e,2026-12-06T18:08:34Z,2026-12-06T16:25:44Z,CoderProandTester,new,STC,0,10+0.1,1,0,2,stopped,1856,-24.19,7.64,15.9
