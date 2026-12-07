@@ -9971,3 +9971,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b114c389f65cf9079e282c5,2026-12-07T02:54:40Z,2026-12-03T11:02:16Z,Benroc,lastnull,LTC,0,60+0.6,1,0.5,2.5,stopped,77190,-0.27,1.12,3976.8
 6b13344e9f65cf9079e284ab,2026-12-07T05:24:09Z,2026-12-04T21:44:46Z,Gruenerapfel,codex/stack-more-layers-w16-d6,STC,1,10+0.1,1,0,2,rejected,118368,-0.25,0.98,1016.4
 6b0e63c49f65cf9079e27f6b,2026-12-07T07:23:06Z,2026-12-01T06:05:56Z,Vizvezdenec,mcutStatsSDS1,VVLTC,0,60+0.6,8,0,2,stopped,11146,-0.22,2.65,4593.9
+6b14301380f3ba5e49ec6a43,2026-12-07T07:53:46Z,2026-12-05T15:38:59Z,Benroc,nearnull-depth,STC,0,10+0.1,1,0,2,passed,49920,2.23,1.49,428.6
+6b14d2f380f3ba5e49ec6b5e,2026-12-07T08:34:26Z,2026-12-06T03:13:55Z,AdrianStockfish,oops,STC,0,10+0.1,1,0,2,rejected,38784,-1.76,1.69,333.0
