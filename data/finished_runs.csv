@@ -9966,3 +9966,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b158c8880f3ba5e49ec6c4e,2026-12-06T21:07:01Z,2026-12-06T16:25:44Z,CoderProandTester,new,STC,0,10+0.1,1,0,2,rejected,3392,-25.76,5.74,29.1
 6b13645f9f65cf9079e284d5,2026-12-06T21:17:37Z,2026-12-05T01:09:51Z,bwRobot,capture-history-key,LTC,0,60+0.6,1,-1.75,0.25,passed,37230,1.85,1.61,1918.1
 6b14f09680f3ba5e49ec6b8c,2026-12-06T23:31:20Z,2026-12-06T05:20:22Z,shawnxu,test1790,STC,1,10+0.1,1,0,2,rejected,18880,-4.12,2.44,162.1
+6b12d5539f65cf9079e2844d,2026-12-07T02:23:47Z,2026-12-04T14:59:31Z,Kaz,kaz-contcorr12,SMP,0,5+0.05,8,0,2,rejected,76432,-0.65,1.18,2625.2
