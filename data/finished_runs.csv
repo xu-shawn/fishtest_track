@@ -9978,3 +9978,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b10d3579f65cf9079e2825f,2026-12-07T10:46:54Z,2026-12-03T02:26:31Z,Gruenerapfel,alternative-failhighrecover-v4,LTC,0,60+0.6,1,0.5,2.5,stopped,58236,0.10,1.28,3000.3
 6b1699b280f3ba5e49ec7da1,2026-12-07T11:34:10Z,2026-12-07T11:34:10Z,Gruenerapfel,codex/fail-high-retry,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b15f73480f3ba5e49ec71de,2026-12-07T11:56:11Z,2026-12-07T00:00:52Z,fauzi2,allnb7,STC,0,10+0.1,1,0,2,stopped,6240,-4.12,4.26,53.6
+6b15d02b80f3ba5e49ec6e3a,2026-12-07T13:24:06Z,2026-12-06T21:14:19Z,fauzi2,allnb4,STC,0,10+0.1,1,0,2,stopped,15616,-1.47,2.65,134.1
+6b15f73a80f3ba5e49ec71e1,2026-12-07T13:28:45Z,2026-12-07T00:00:58Z,fauzi2,allnb8,STC,0,10+0.1,1,0,2,stopped,12160,-1.71,3.03,104.4
