@@ -9988,3 +9988,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b14d89b80f3ba5e49ec6b64,2026-12-07T20:48:33Z,2026-12-06T03:38:03Z,sg,blending_node_type2,STC,0,10+0.1,1,0,2,passed,36896,2.83,1.72,316.8
 6b1245849f65cf9079e283b7,2026-12-07T21:35:28Z,2026-12-04T04:45:56Z,bwRobot,portable-move-sorter,STC,0,10+0.1,1,0,2,passed,174304,0.95,0.77,1496.7
 6b172be8eae84bb378a28925,2026-12-07T21:58:00Z,2026-12-07T21:58:00Z,jimaster,LMR-re-search-if-near-alpha-test,SPSA,0,10+0.1,1,,,stopped,0,,,0.0
+6b173ca6eae84bb378a28939,2026-12-07T23:09:26Z,2026-12-07T23:09:26Z,flamerare,v7-eight-lazy-gate5-86e304458321-4b89b17c5e56-1052736b,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b14fbfe80f3ba5e49ec6ba7,2026-12-07T23:22:08Z,2026-12-06T06:09:02Z,flamerare,v6-gate5-96b1f64ec4b4-100c6162-01e73475eaf6,STC,0,10+0.1,1,0,2,stopped,53408,-1.01,1.43,458.6
+6b0daa1c9f65cf9079e27a7c,2026-12-07T23:33:14Z,2026-11-30T16:53:48Z,Gruenerapfel,nmp-trustedEval,STC,0,10+0.1,1,-1.75,0.25,passed,325952,-0.10,0.58,2798.8
