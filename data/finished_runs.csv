@@ -9965,6 +9965,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0db3649f65cf9079e27a8f,2026-12-06T20:52:18Z,2026-11-30T17:33:24Z,fauzi2,allnb,SPSA,0,60+0.6,1,,,stopped,81610,-0.79,1.10,4204.5
 6b158c8880f3ba5e49ec6c4e,2026-12-06T21:07:01Z,2026-12-06T16:25:44Z,CoderProandTester,new,STC,0,10+0.1,1,0,2,rejected,3392,-25.76,5.74,29.1
 6b13645f9f65cf9079e284d5,2026-12-06T21:17:37Z,2026-12-05T01:09:51Z,bwRobot,capture-history-key,LTC,0,60+0.6,1,-1.75,0.25,passed,37230,1.85,1.61,1918.1
+6b0c84099f65cf9079e2781c,2026-12-06T21:23:03Z,2026-11-29T19:59:05Z,fwoodruff,nmp-structure-history2,STC,0,10+0.1,1,0,2,stopped,133024,0.62,0.91,1142.2
 6b14f09680f3ba5e49ec6b8c,2026-12-06T23:31:20Z,2026-12-06T05:20:22Z,shawnxu,test1790,STC,1,10+0.1,1,0,2,rejected,18880,-4.12,2.44,162.1
 6b12d5539f65cf9079e2844d,2026-12-07T02:23:47Z,2026-12-04T14:59:31Z,Kaz,kaz-contcorr12,SMP,0,5+0.05,8,0,2,rejected,76432,-0.65,1.18,2625.2
 6b114c389f65cf9079e282c5,2026-12-07T02:54:40Z,2026-12-03T11:02:16Z,Benroc,lastnull,LTC,0,60+0.6,1,0.5,2.5,stopped,77190,-0.27,1.12,3976.8
@@ -9984,3 +9985,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b16ca5b80f3ba5e49ec7de5,2026-12-07T15:01:47Z,2026-12-07T15:01:47Z,flamerare,v7-eight-lazy-gate5-d0fa9f447fc7-4b89b17c5e56-705c6460,STC,1,10+0.1,1,0,2,stopped,0,,,0.0
 6b13e50c9f65cf9079e28577,2026-12-07T17:24:10Z,2026-12-05T10:18:52Z,sg,history_penalty_update,STC,0,10+0.1,1,0,2,rejected,53888,-1.13,1.44,462.7
 6b13f91e92b8ea963e38f861,2026-12-07T19:55:45Z,2026-12-05T11:44:30Z,AdrianStockfish,iia,STC,0,10+0.1,1,0,2,rejected,82336,-0.57,1.16,707.0
+6b14d89b80f3ba5e49ec6b64,2026-12-07T20:48:33Z,2026-12-06T03:38:03Z,sg,blending_node_type2,STC,0,10+0.1,1,0,2,passed,36896,2.83,1.72,316.8
+6b1245849f65cf9079e283b7,2026-12-07T21:35:28Z,2026-12-04T04:45:56Z,bwRobot,portable-move-sorter,STC,0,10+0.1,1,0,2,passed,174304,0.95,0.77,1496.7
+6b172be8eae84bb378a28925,2026-12-07T21:58:00Z,2026-12-07T21:58:00Z,jimaster,LMR-re-search-if-near-alpha-test,SPSA,0,10+0.1,1,,,stopped,0,,,0.0
