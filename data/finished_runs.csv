@@ -10001,3 +10001,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b15f71c80f3ba5e49ec71d8,2026-12-08T10:41:45Z,2026-12-07T00:00:28Z,fauzi2,allnb5,STC,0,10+0.1,1,0,2,stopped,25280,-1.51,2.09,217.1
 6b1740d8eae84bb378a2893e,2026-12-08T10:42:43Z,2026-12-07T23:27:20Z,jimaster,LMR-re-search-if-near-alpha-test,STC,0,10+0.1,1,0,2,rejected,5568,-15.42,4.52,47.8
 6b15e16680f3ba5e49ec6fc8,2026-12-08T10:51:53Z,2026-12-06T22:27:50Z,CoderProandTester,tt/qsearch,STC,0,10+0.1,1,0,2,rejected,33408,-2.12,1.83,286.9
+6b0edee19f65cf9079e28059,2026-12-08T12:47:44Z,2026-12-01T14:51:13Z,fauzi2,nball,SPSA,0,60+0.6,8,,,stopped,29870,0.37,1.61,12311.2
