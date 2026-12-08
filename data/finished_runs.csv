@@ -10007,3 +10007,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b15d00d80f3ba5e49ec6e35,2026-12-08T16:36:20Z,2026-12-06T21:13:49Z,fauzi2,allnb2,STC,0,10+0.1,1,0,2,stopped,36224,-0.85,1.76,311.0
 6b17bdd7eae84bb378a289d4,2026-12-08T17:25:47Z,2026-12-08T08:20:39Z,sg,cutnode_reduction2,STC,0,10+0.1,1,0,2,rejected,6208,-13.66,4.22,53.3
 6b14f09280f3ba5e49ec6b8a,2026-12-08T19:41:15Z,2026-12-06T05:20:18Z,shawnxu,test1789,STC,1,10+0.1,1,0,2,rejected,87776,-0.50,1.14,753.7
+6b174239eae84bb378a28950,2026-12-08T21:45:57Z,2026-12-07T23:33:13Z,flamerare,v7-eight-lazy-gate5-86e304458321-4b89b17c5e56-5af3ccbf,STC,0,10+0.1,1,0,2,rejected,15584,-5.06,2.67,133.8
+6b13b4e29f65cf9079e28547,2026-12-08T21:56:02Z,2026-12-05T06:53:22Z,Fisherman,EndOnFirstBadQuiet,LTC,0,60+0.6,1,0.5,2.5,rejected,72246,-0.44,1.15,3722.1
+6b158fd480f3ba5e49ec6c54,2026-12-08T22:32:10Z,2026-12-06T16:39:48Z,fwoodruff,capture-history-incheck,STC,0,10+0.1,1,0,2,stopped,49824,-0.87,1.48,427.8
