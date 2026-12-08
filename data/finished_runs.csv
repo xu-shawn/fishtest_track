@@ -10004,3 +10004,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0edee19f65cf9079e28059,2026-12-08T12:47:44Z,2026-12-01T14:51:13Z,fauzi2,nball,SPSA,0,60+0.6,8,,,stopped,29870,0.37,1.61,12311.2
 6b180760eae84bb378a28a18,2026-12-08T14:06:21Z,2026-12-08T13:34:24Z,feeling4vibes,exp/ema-correction-history,STC,0,10+0.1,1,0,2,stopped,416,-27.62,15.96,3.6
 6b0fd4129f65cf9079e28153,2026-12-08T15:29:06Z,2026-12-02T08:17:22Z,rn,depth-cap,STC,0,10+0.1,1,0,2,rejected,237344,0.12,0.68,2038.0
+6b15d00d80f3ba5e49ec6e35,2026-12-08T16:36:20Z,2026-12-06T21:13:49Z,fauzi2,allnb2,STC,0,10+0.1,1,0,2,stopped,36224,-0.85,1.76,311.0
