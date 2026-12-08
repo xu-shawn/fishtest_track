@@ -9983,6 +9983,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b15f73a80f3ba5e49ec71e1,2026-12-07T13:28:45Z,2026-12-07T00:00:58Z,fauzi2,allnb8,STC,0,10+0.1,1,0,2,stopped,12160,-1.71,3.03,104.4
 6b16ca5b80f3ba5e49ec7de5,2026-12-07T15:01:47Z,2026-12-07T15:01:47Z,flamerare,v7-eight-lazy-gate5-d0fa9f447fc7-4b89b17c5e56-705c6460,STC,1,10+0.1,1,0,2,stopped,0,,,0.0
 6b13e50c9f65cf9079e28577,2026-12-07T17:24:10Z,2026-12-05T10:18:52Z,sg,history_penalty_update,STC,0,10+0.1,1,0,2,rejected,53888,-1.13,1.44,462.7
+6b16fbcfeae84bb378a28902,2026-12-07T18:32:47Z,2026-12-07T18:32:47Z,hamzakelany412max,simplify-corrvaladj,STC,0,10+0.1,1,-1.75,0.25,stopped,0,,,0.0
 6b13f91e92b8ea963e38f861,2026-12-07T19:55:45Z,2026-12-05T11:44:30Z,AdrianStockfish,iia,STC,0,10+0.1,1,0,2,rejected,82336,-0.57,1.16,707.0
 6b14d89b80f3ba5e49ec6b64,2026-12-07T20:48:33Z,2026-12-06T03:38:03Z,sg,blending_node_type2,STC,0,10+0.1,1,0,2,passed,36896,2.83,1.72,316.8
 6b1245849f65cf9079e283b7,2026-12-07T21:35:28Z,2026-12-04T04:45:56Z,bwRobot,portable-move-sorter,STC,0,10+0.1,1,0,2,passed,174304,0.95,0.77,1496.7
