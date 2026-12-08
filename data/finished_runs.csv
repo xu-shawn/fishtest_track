@@ -9993,3 +9993,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b12d7549f65cf9079e28462,2026-12-08T00:18:18Z,2026-12-04T15:08:04Z,AndyErly,history12,SMP,0,5+0.05,8,0,2,rejected,99696,-0.37,1.03,3424.2
 6b15e16680f3ba5e49ec6fc8,2026-12-08T00:28:02Z,2026-12-06T22:27:50Z,CoderProandTester,tt/qsearch,STC,0,10+0.1,1,0,2,stopped,22016,-1.83,2.24,189.0
 6b1589f580f3ba5e49ec6c4b,2026-12-08T00:36:22Z,2026-12-06T16:14:45Z,fwoodruff,rfp-capture-centred,STC,0,10+0.1,1,0,2,rejected,25664,-2.88,2.08,220.4
+6b119b3a9f65cf9079e2830f,2026-12-08T00:46:38Z,2026-12-03T16:39:22Z,Gruenerapfel,codex/stack-more-layers-w16,LTC,1,60+0.6,1,0.5,2.5,rejected,61158,-0.65,1.27,3150.9
