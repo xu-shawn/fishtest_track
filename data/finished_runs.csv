@@ -10016,3 +10016,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b15ed9b80f3ba5e49ec70ee,2026-12-09T03:55:46Z,2026-12-06T23:19:55Z,Dubslow,codex/stack-more-layers-w16-d6,Nodestime,1,100+1,1,0,2,rejected,16544,-4.87,2.65,1420.6
 6b180448eae84bb378a28a10,2026-12-09T06:04:46Z,2026-12-08T13:21:12Z,jmuzhen,20261208_lmr_value_gap,STC,0,10+0.1,1,0,2,stopped,17440,-1.93,2.52,149.8
 6b0e121f9f65cf9079e27d4f,2026-12-09T06:29:49Z,2026-12-01T00:17:35Z,Dubslow,razor-verif-2a,STC,0,10+0.1,1,0,2,rejected,360512,0.25,0.55,3095.6
+6b1687f580f3ba5e49ec7d7e,2026-12-09T07:12:16Z,2026-12-07T10:18:29Z,rn,tt-clamp-decisive-take4a-final,SMP,0,5+0.05,8,-1.75,0.25,passed,42768,1.65,1.60,1468.9
+6b162f2580f3ba5e49ec7a64,2026-12-09T07:37:32Z,2026-12-07T03:59:33Z,Fisherman,MoveCountEval,STC,0,10+0.1,1,0,2,rejected,50624,-1.19,1.41,434.7
