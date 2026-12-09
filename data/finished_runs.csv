@@ -10026,3 +10026,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b18b705a05bfe603c64d4ec,2026-12-09T13:44:22Z,2026-12-09T02:03:49Z,jmuzhen,20261209_evh_tune,SPSA,0,30+0.3,1,,,stopped,6388,0.92,4.00,164.6
 6b195daeda4dd97e45caa6f6,2026-12-09T13:54:54Z,2026-12-09T13:54:54Z,rn,depth-cap,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b195a74da4dd97e45caa6f0,2026-12-09T14:18:43Z,2026-12-09T13:41:08Z,AdrianStockfish,ikBall1,STC,0,10+0.1,1,0,2,failed,384,8.14,17.09,3.3
+6b14cbde80f3ba5e49ec6b5a,2026-12-09T17:16:25Z,2026-12-06T02:43:42Z,Fisherman,EndOnFirstBadQuiet,STC,0,10+0.1,1,0,2,rejected,106016,-0.33,1.02,910.3
