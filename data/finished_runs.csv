@@ -10020,3 +10020,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b162f2580f3ba5e49ec7a64,2026-12-09T07:37:32Z,2026-12-07T03:59:33Z,Fisherman,MoveCountEval,STC,0,10+0.1,1,0,2,rejected,50624,-1.19,1.41,434.7
 6b17b3dbeae84bb378a289ce,2026-12-09T08:16:26Z,2026-12-08T07:38:03Z,flamerare,v7-eight-lazy-gate5-24d689f35fcc-4b89b17c5e56-5af3ccbf,STC,0,10+0.1,1,0,2,rejected,26048,-2.81,2.05,223.7
 6b188f84a05bfe603c64d4b0,2026-12-09T08:49:36Z,2026-12-08T23:15:16Z,fwoodruff,rfp-capture-graded,STC,0,10+0.1,1,0,2,stopped,8640,-3.62,3.62,74.2
+6b1374c99f65cf9079e28507,2026-12-09T10:38:28Z,2026-12-05T02:19:53Z,penneponne,c2s/66b-se-hist-margin-cap4,STC,0,10+0.1,1,0,2,passed,111072,1.27,1.00,953.7
