@@ -10014,3 +10014,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b16fc7deae84bb378a28904,2026-12-09T02:34:04Z,2026-12-07T18:35:41Z,hamzakelany412max,simplify-futility-term,STC,0,10+0.1,1,-1.75,0.25,rejected,35968,-2.77,1.75,308.8
 6b155c8c80f3ba5e49ec6c24,2026-12-09T03:08:06Z,2026-12-06T13:01:00Z,feeling4vibes,test/lower-corplexity-on-high-eval,STC,0,10+0.1,1,0,2,rejected,61248,-0.92,1.35,525.9
 6b15ed9b80f3ba5e49ec70ee,2026-12-09T03:55:46Z,2026-12-06T23:19:55Z,Dubslow,codex/stack-more-layers-w16-d6,Nodestime,1,100+1,1,0,2,rejected,16544,-4.87,2.65,1420.6
+6b180448eae84bb378a28a10,2026-12-09T06:04:46Z,2026-12-08T13:21:12Z,jmuzhen,20261208_lmr_value_gap,STC,0,10+0.1,1,0,2,stopped,17440,-1.93,2.52,149.8
+6b0e121f9f65cf9079e27d4f,2026-12-09T06:29:49Z,2026-12-01T00:17:35Z,Dubslow,razor-verif-2a,STC,0,10+0.1,1,0,2,rejected,360512,0.25,0.55,3095.6
