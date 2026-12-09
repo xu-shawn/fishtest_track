@@ -10029,3 +10029,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b14cbde80f3ba5e49ec6b5a,2026-12-09T17:16:25Z,2026-12-06T02:43:42Z,Fisherman,EndOnFirstBadQuiet,STC,0,10+0.1,1,0,2,rejected,106016,-0.33,1.02,910.3
 6b155e2f80f3ba5e49ec6c26,2026-12-09T17:55:02Z,2026-12-06T13:07:59Z,flamerare,v6-gate5-96b1f64ec4b4-100c6162-9bfa8f5d67c3,STC,0,10+0.1,1,0,2,rejected,102080,-0.38,1.04,876.5
 6b168b1880f3ba5e49ec7d83,2026-12-09T18:02:33Z,2026-12-07T10:31:52Z,AdrianStockfish,razor1,STC,0,10+0.1,1,0,2,rejected,70016,-0.75,1.26,601.2
+6b15d01e80f3ba5e49ec6e37,2026-12-09T18:47:06Z,2026-12-06T21:14:06Z,fauzi2,allnb3,STC,0,10+0.1,1,0,2,stopped,68480,-0.42,1.27,588.0
+6b18be57a05bfe603c64d4f3,2026-12-09T19:36:36Z,2026-12-09T02:35:03Z,shawnxu,test1791,STC,1,10+0.1,1,0,2,passed,122176,1.21,0.96,1049.1
