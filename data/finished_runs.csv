@@ -10023,3 +10023,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1374c99f65cf9079e28507,2026-12-09T10:38:28Z,2026-12-05T02:19:53Z,penneponne,c2s/66b-se-hist-margin-cap4,STC,0,10+0.1,1,0,2,passed,111072,1.27,1.00,953.7
 6b15cf7c80f3ba5e49ec6e2d,2026-12-09T11:46:17Z,2026-12-06T21:11:24Z,fauzi2,allnb1,STC,0,10+0.1,1,0,2,stopped,63456,-0.52,1.32,544.9
 6b188767a05bfe603c64d493,2026-12-09T12:31:34Z,2026-12-08T22:40:39Z,fwoodruff,tactical-history-31,STC,0,10+0.1,1,0,2,stopped,11072,-2.57,3.17,95.1
+6b18b705a05bfe603c64d4ec,2026-12-09T13:44:22Z,2026-12-09T02:03:49Z,jmuzhen,20261209_evh_tune,SPSA,0,30+0.3,1,,,stopped,6388,0.92,4.00,164.6
