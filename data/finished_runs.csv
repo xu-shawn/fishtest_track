@@ -10051,3 +10051,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1adc1c34056ca0b2341f3f,2026-12-10T17:06:36Z,2026-12-10T17:06:36Z,petelgeuse,master,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b1adff234056ca0b2341f48,2026-12-10T17:22:58Z,2026-12-10T17:22:58Z,petelgeuse,lfnn,STC,0,10+0.1,1,0,2,failed,0,,,0.0
 6b143aa180f3ba5e49ec6a4b,2026-12-10T17:57:06Z,2026-12-05T16:24:01Z,feeling4vibes,test/near-probcut-2,STC,0,10+0.1,1,0,2,stopped,119520,0.12,0.97,1026.3
+6b19aa79da4dd97e45caa762,2026-12-10T18:43:24Z,2026-12-09T19:22:33Z,JackYuanWhiteBox,speedup-prefetch-psq-rows,STC,0,10+0.1,1,0,2,stopped,22560,0.02,2.11,193.7
+6b14827880f3ba5e49ec6a96,2026-12-10T18:55:40Z,2026-12-05T21:30:32Z,xoto,bmcgraded1,STC,0,10+0.1,1,0,2,stopped,183328,0.35,0.75,1574.2
+6b0f60429f65cf9079e280f1,2026-12-10T19:04:40Z,2026-12-02T00:03:14Z,sanityeclipse000,simp-iir-followpv,STC,0,10+0.1,1,-1.75,0.25,passed,406336,-0.15,0.51,3489.1
