@@ -10048,3 +10048,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b14c4f080f3ba5e49ec6b4e,2026-12-10T14:04:47Z,2026-12-06T02:14:08Z,Benroc,record-take-2,STC,0,10+0.1,1,0,2,rejected,133024,-0.16,0.91,1142.2
 6b1a9fbf953cfe15404a361a,2026-12-10T14:37:07Z,2026-12-10T12:49:03Z,jmuzhen,20261210_ech_1,STC,0,10+0.1,1,0,2,stopped,2048,-12.39,7.41,17.6
 6b15a7be80f3ba5e49ec6c6e,2026-12-10T14:39:33Z,2026-12-06T18:21:50Z,jimaster,corrhist-material-scale-tune,SPSA,0,10+0.1,1,,,completed,80000,-0.90,1.18,686.9
+6b1adc1c34056ca0b2341f3f,2026-12-10T17:06:36Z,2026-12-10T17:06:36Z,petelgeuse,master,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b1adff234056ca0b2341f48,2026-12-10T17:22:58Z,2026-12-10T17:22:58Z,petelgeuse,lfnn,STC,0,10+0.1,1,0,2,failed,0,,,0.0
