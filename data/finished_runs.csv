@@ -10054,3 +10054,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b19aa79da4dd97e45caa762,2026-12-10T18:43:24Z,2026-12-09T19:22:33Z,JackYuanWhiteBox,speedup-prefetch-psq-rows,STC,0,10+0.1,1,0,2,stopped,22560,0.02,2.11,193.7
 6b14827880f3ba5e49ec6a96,2026-12-10T18:55:40Z,2026-12-05T21:30:32Z,xoto,bmcgraded1,STC,0,10+0.1,1,0,2,stopped,183328,0.35,0.75,1574.2
 6b0f60429f65cf9079e280f1,2026-12-10T19:04:40Z,2026-12-02T00:03:14Z,sanityeclipse000,simp-iir-followpv,STC,0,10+0.1,1,-1.75,0.25,passed,406336,-0.15,0.51,3489.1
+6b13cd949f65cf9079e2855e,2026-12-10T20:09:20Z,2026-12-05T08:38:44Z,Vizvezdenec,movepickerTwks2,STC,0,10+0.1,1,0,2,rejected,131360,-0.17,0.92,1127.9
+6b14863a80f3ba5e49ec6a9c,2026-12-10T20:19:41Z,2026-12-05T21:46:34Z,jimaster,spsa_correct_static_eval_test,STC,0,10+0.1,1,0,2,rejected,175584,-0.01,0.79,1507.7
