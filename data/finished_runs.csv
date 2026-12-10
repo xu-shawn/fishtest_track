@@ -10058,3 +10058,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b14863a80f3ba5e49ec6a9c,2026-12-10T20:19:41Z,2026-12-05T21:46:34Z,jimaster,spsa_correct_static_eval_test,STC,0,10+0.1,1,0,2,rejected,175584,-0.01,0.79,1507.7
 6b1499eb80f3ba5e49ec6ab4,2026-12-10T21:26:36Z,2026-12-05T23:10:35Z,0x539,qsearch-capthist,LTC,0,60+0.6,1,0.5,2.5,rejected,107088,-0.07,0.95,5517.2
 6b1ab1c9953cfe15404a362e,2026-12-10T21:50:49Z,2026-12-10T14:06:01Z,CoderProandTester,search-tt-fail-low-shortcut,STC,0,10+0.1,1,0,2,stopped,8416,-1.44,3.64,72.3
+6b1afc5334056ca0b2341f84,2026-12-10T23:38:24Z,2026-12-10T19:24:03Z,Gruenerapfel,bottleneck-1-signsplit,STC,1,10+0.1,1,0,2,stopped,2528,-6.87,6.63,21.7
