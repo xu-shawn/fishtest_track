@@ -10050,3 +10050,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b15a7be80f3ba5e49ec6c6e,2026-12-10T14:39:33Z,2026-12-06T18:21:50Z,jimaster,corrhist-material-scale-tune,SPSA,0,10+0.1,1,,,completed,80000,-0.90,1.18,686.9
 6b1adc1c34056ca0b2341f3f,2026-12-10T17:06:36Z,2026-12-10T17:06:36Z,petelgeuse,master,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b1adff234056ca0b2341f48,2026-12-10T17:22:58Z,2026-12-10T17:22:58Z,petelgeuse,lfnn,STC,0,10+0.1,1,0,2,failed,0,,,0.0
+6b143aa180f3ba5e49ec6a4b,2026-12-10T17:57:06Z,2026-12-05T16:24:01Z,feeling4vibes,test/near-probcut-2,STC,0,10+0.1,1,0,2,stopped,119520,0.12,0.97,1026.3
