@@ -10041,3 +10041,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b195a56da4dd97e45caa6ee,2026-12-10T02:47:15Z,2026-12-09T13:40:38Z,jmuzhen,20261209_evh_directional,STC,0,10+0.1,1,0,2,stopped,9760,-4.31,3.36,83.8
 6b1931299bf28bcffa123b27,2026-12-10T08:16:56Z,2026-12-09T10:44:57Z,flamerare,v6-lazy-gate5-61b31c526dd5-feb944e2d7a5-820e1179,STC,0,10+0.1,1,0,2,stopped,21120,-2.17,2.29,181.4
 6b198952da4dd97e45caa732,2026-12-10T08:17:20Z,2026-12-09T17:01:06Z,jimaster,LMR-re-search-if-near-alpha-test,STC,0,10+0.1,1,0,2,rejected,14592,-5.52,2.76,125.3
+6b1a2266da4dd97e45caa821,2026-12-10T09:24:46Z,2026-12-10T03:54:14Z,jmuzhen,20261210_evh_directional_2,STC,0,10+0.1,1,0,2,stopped,3296,-6.96,5.92,28.3
