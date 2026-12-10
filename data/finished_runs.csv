@@ -10044,3 +10044,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b198952da4dd97e45caa732,2026-12-10T08:17:20Z,2026-12-09T17:01:06Z,jimaster,LMR-re-search-if-near-alpha-test,STC,0,10+0.1,1,0,2,rejected,14592,-5.52,2.76,125.3
 6b1a2266da4dd97e45caa821,2026-12-10T09:24:46Z,2026-12-10T03:54:14Z,jmuzhen,20261210_evh_directional_2,STC,0,10+0.1,1,0,2,stopped,3296,-6.96,5.92,28.3
 6b196a81da4dd97e45caa70b,2026-12-10T12:29:05Z,2026-12-09T14:49:37Z,flamerare,v6-lazy-gate6-f74968e7a7c7-feb944e2d7a5-820e1179,STC,0,10+0.1,1,0,2,stopped,20192,-1.96,2.33,173.4
+6b17ff8feae84bb378a28a0c,2026-12-10T13:44:07Z,2026-12-08T13:01:03Z,fauzi2,nball1,VVLTC,0,60+0.6,8,0,2,stopped,10186,-2.01,2.81,4198.3
+6b14c4f080f3ba5e49ec6b4e,2026-12-10T14:04:47Z,2026-12-06T02:14:08Z,Benroc,record-take-2,STC,0,10+0.1,1,0,2,rejected,133024,-0.16,0.91,1142.2
+6b1a9fbf953cfe15404a361a,2026-12-10T14:37:07Z,2026-12-10T12:49:03Z,jmuzhen,20261210_ech_1,STC,0,10+0.1,1,0,2,stopped,2048,-12.39,7.41,17.6
+6b15a7be80f3ba5e49ec6c6e,2026-12-10T14:39:33Z,2026-12-06T18:21:50Z,jimaster,corrhist-material-scale-tune,SPSA,0,10+0.1,1,,,completed,80000,-0.90,1.18,686.9
