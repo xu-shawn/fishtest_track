@@ -10039,3 +10039,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b14b50080f3ba5e49ec6ac0,2026-12-10T01:51:50Z,2026-12-06T01:06:08Z,sg,history_penalty_update2,STC,0,10+0.1,1,0,2,rejected,94976,-0.42,1.08,815.5
 6b195a45da4dd97e45caa6ec,2026-12-10T02:44:17Z,2026-12-09T13:40:21Z,jmuzhen,20261209_evh_retarget,STC,0,10+0.1,1,0,2,stopped,12032,-2.22,3.06,103.3
 6b195a56da4dd97e45caa6ee,2026-12-10T02:47:15Z,2026-12-09T13:40:38Z,jmuzhen,20261209_evh_directional,STC,0,10+0.1,1,0,2,stopped,9760,-4.31,3.36,83.8
+6b1931299bf28bcffa123b27,2026-12-10T08:16:56Z,2026-12-09T10:44:57Z,flamerare,v6-lazy-gate5-61b31c526dd5-feb944e2d7a5-820e1179,STC,0,10+0.1,1,0,2,stopped,21120,-2.17,2.29,181.4
+6b198952da4dd97e45caa732,2026-12-10T08:17:20Z,2026-12-09T17:01:06Z,jimaster,LMR-re-search-if-near-alpha-test,STC,0,10+0.1,1,0,2,rejected,14592,-5.52,2.76,125.3
