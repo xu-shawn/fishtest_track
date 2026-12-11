@@ -10075,3 +10075,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1aacf3953cfe15404a3624,2026-12-11T11:23:01Z,2026-12-10T13:45:23Z,flamerare,v6-lazy-gate5-dab42b66121e-feb944e2d7a5-820e1179,STC,0,10+0.1,1,0,2,stopped,23616,-2.22,2.16,202.8
 6b175f33eae84bb378a2897e,2026-12-11T13:50:52Z,2026-12-08T01:36:51Z,CoderProandTester,deepen,STC,0,10+0.1,1,0,2,stopped,54016,-0.23,1.42,463.8
 6b18a675a05bfe603c64d4d9,2026-12-11T13:52:43Z,2026-12-09T00:53:09Z,CoderProandTester,search-futility-weak-ttmove,STC,0,10+0.1,1,0,2,stopped,47040,-0.23,1.54,403.9
+6b0e66589f65cf9079e27f74,2026-12-11T15:43:25Z,2026-12-01T06:16:56Z,penneponne,c2s/65-se-hist-margin-fade-deep-lower,LTC,0,60+0.6,1,0.5,2.5,rejected,208284,0.30,0.68,10730.8
