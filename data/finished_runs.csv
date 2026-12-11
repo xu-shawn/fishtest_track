@@ -10059,3 +10059,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1499eb80f3ba5e49ec6ab4,2026-12-10T21:26:36Z,2026-12-05T23:10:35Z,0x539,qsearch-capthist,LTC,0,60+0.6,1,0.5,2.5,rejected,107088,-0.07,0.95,5517.2
 6b1ab1c9953cfe15404a362e,2026-12-10T21:50:49Z,2026-12-10T14:06:01Z,CoderProandTester,search-tt-fail-low-shortcut,STC,0,10+0.1,1,0,2,stopped,8416,-1.44,3.64,72.3
 6b1afc5334056ca0b2341f84,2026-12-10T23:38:24Z,2026-12-10T19:24:03Z,Gruenerapfel,bottleneck-1-signsplit,STC,1,10+0.1,1,0,2,stopped,2528,-6.87,6.63,21.7
+6b194c28da4dd97e45caa6dc,2026-12-10T23:53:33Z,2026-12-09T12:40:08Z,fwoodruff,futility-lmr-surprise-x2,STC,0,10+0.1,1,0,2,stopped,32256,-0.83,1.86,277.0
+6b16db54eae84bb378a288e6,2026-12-11T00:03:02Z,2026-12-07T16:14:12Z,hamzakelany412max,nmp-endgame2,STC,0,10+0.1,1,0,2,rejected,104992,-0.33,0.98,901.5
+6b1ae7b834056ca0b2341f5d,2026-12-11T00:10:05Z,2026-12-10T17:56:08Z,petelgeuse,master,STC,0,10+0.1,1,0,2,stopped,3680,-6.04,5.45,31.6
+6b1b426f34056ca0b2341fc5,2026-12-11T00:23:11Z,2026-12-11T00:23:11Z,lucas03,skip-excluded-negative-correction,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
