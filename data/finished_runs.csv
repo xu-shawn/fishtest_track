@@ -10078,3 +10078,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b0e66589f65cf9079e27f74,2026-12-11T15:43:25Z,2026-12-01T06:16:56Z,penneponne,c2s/65-se-hist-margin-fade-deep-lower,LTC,0,60+0.6,1,0.5,2.5,rejected,208284,0.30,0.68,10730.8
 6b11dabe9f65cf9079e2835a,2026-12-11T16:40:12Z,2026-12-03T21:10:22Z,xoto,bmcgraded1,STC,0,10+0.1,1,0,2,stopped,44160,-0.87,1.52,379.2
 6b19e016da4dd97e45caa7e5,2026-12-11T16:45:09Z,2026-12-09T23:11:18Z,JackYuanWhiteBox,threat-indexed-main-history,STC,0,10+0.1,1,0,2,passed,40672,2.61,1.65,349.2
+6b19e010da4dd97e45caa7e2,2026-12-11T18:18:31Z,2026-12-09T23:11:12Z,JackYuanWhiteBox,stale-tt-value-fix,STC,0,10+0.1,1,0,2,stopped,47584,0.98,1.52,408.6
+6b19e00ada4dd97e45caa7e0,2026-12-11T18:18:36Z,2026-12-09T23:11:06Z,JackYuanWhiteBox,nearnull-depth-scale,STC,0,10+0.1,1,0,2,stopped,43296,0.81,1.59,371.8
