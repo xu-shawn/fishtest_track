@@ -10068,3 +10068,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1529a080f3ba5e49ec6bd6,2026-12-11T01:25:58Z,2026-12-06T09:23:44Z,Vizvezdenec,movepickerTwks5,STC,0,10+0.1,1,-1.75,0.25,passed,106528,0.45,1.02,914.7
 6b17348feae84bb378a2892f,2026-12-11T02:23:53Z,2026-12-07T22:34:55Z,sg,blending_node_type3,STC,0,10+0.1,1,0,2,rejected,65920,-0.82,1.30,566.0
 6b1b347d34056ca0b2341fb1,2026-12-11T02:29:52Z,2026-12-10T23:23:41Z,sanityeclipse000,simp-iir-followpv-ltc,STC,0,10+0.1,1,-1.75,0.25,stopped,1312,4.50,9.18,11.3
+6b14df3680f3ba5e49ec6b6a,2026-12-11T06:04:59Z,2026-12-06T04:06:14Z,Dubslow,razor-verif-2c,LTC,0,60+0.6,1,0.5,2.5,rejected,97392,-0.15,0.99,5017.6
