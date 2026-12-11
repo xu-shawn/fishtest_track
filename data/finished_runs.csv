@@ -10083,3 +10083,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1b2e7d34056ca0b2341fad,2026-12-11T21:15:46Z,2026-12-10T22:58:05Z,CoderProandTester,search-threat-extension,STC,0,10+0.1,1,0,2,stopped,23104,-2.12,2.18,198.4
 6b1aaeeb953cfe15404a3627,2026-12-11T21:50:50Z,2026-12-10T13:53:47Z,fauzi2,tesbe,STC,0,10+0.1,1,0,2,stopped,37920,-1.63,1.71,325.6
 6b198d31da4dd97e45caa739,2026-12-11T21:58:59Z,2026-12-09T17:17:37Z,jimaster,nearnull-margin-correction,SPSA,0,10+0.1,1,,,completed,60000,-0.19,1.37,515.2
+6b12b53b9f65cf9079e28416,2026-12-11T22:57:50Z,2026-12-04T12:42:35Z,fwoodruff,nmp-parent-history,STC,0,10+0.1,1,0,2,stopped,185472,0.33,0.77,1592.6
