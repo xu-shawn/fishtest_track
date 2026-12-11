@@ -10070,3 +10070,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1b347d34056ca0b2341fb1,2026-12-11T02:29:52Z,2026-12-10T23:23:41Z,sanityeclipse000,simp-iir-followpv-ltc,STC,0,10+0.1,1,-1.75,0.25,stopped,1312,4.50,9.18,11.3
 6b14df3680f3ba5e49ec6b6a,2026-12-11T06:04:59Z,2026-12-06T04:06:14Z,Dubslow,razor-verif-2c,LTC,0,60+0.6,1,0.5,2.5,rejected,97392,-0.15,0.99,5017.6
 6b19c279da4dd97e45caa779,2026-12-11T08:30:34Z,2026-12-09T21:04:57Z,shawnxu,test1791,LTC,1,60+0.6,1,0.5,2.5,rejected,98586,-0.14,1.00,5079.2
+6b1aaeec953cfe15404a3629,2026-12-11T10:29:13Z,2026-12-10T13:53:48Z,fauzi2,tesbe1,STC,0,10+0.1,1,0,2,stopped,16416,-2.92,2.59,141.0
+6b1893c5a05bfe603c64d4c6,2026-12-11T10:34:46Z,2026-12-08T23:33:25Z,Fisherman,PR7382,STC,0,10+0.1,1,0,2,rejected,66624,-0.75,1.20,572.1
