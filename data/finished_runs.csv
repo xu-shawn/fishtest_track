@@ -10097,3 +10097,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1c9beb9d928429d7ec56ba,2026-12-12T05:51:58Z,2026-12-12T00:57:15Z,shawnxu,test1792,STC,1,10+0.1,1,0,2,passed,26912,3.77,2.06,231.1
 6b1af06934056ca0b2341f65,2026-12-12T10:25:17Z,2026-12-10T18:33:13Z,jimaster,corrhist-material-scale-tune,STC,0,10+0.1,1,0,2,rejected,49600,-1.26,1.50,425.9
 6b1d22a89d928429d7ec573e,2026-12-12T10:32:08Z,2026-12-12T10:32:08Z,lucas03,pawn-opponent-nonpawn,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b1c87039d928429d7ec56a9,2026-12-12T11:08:44Z,2026-12-11T23:28:03Z,flamerare,v11-gate9-d353bd12045e-feb944e2d7a5-ac4dba12,STC,0,10+0.1,1,0,2,stopped,14592,-3.31,2.75,125.3
+6b1d23e19d928429d7ec5743,2026-12-12T11:30:34Z,2026-12-12T10:37:21Z,lucas03,pawn-opponent-nonpawn,STC,0,10+0.1,1,0,2,stopped,1696,-9.02,8.01,14.6
