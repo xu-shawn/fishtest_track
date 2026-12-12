@@ -10080,6 +10080,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b19e016da4dd97e45caa7e5,2026-12-11T16:45:09Z,2026-12-09T23:11:18Z,JackYuanWhiteBox,threat-indexed-main-history,STC,0,10+0.1,1,0,2,passed,40672,2.61,1.65,349.2
 6b19e010da4dd97e45caa7e2,2026-12-11T18:18:31Z,2026-12-09T23:11:12Z,JackYuanWhiteBox,stale-tt-value-fix,STC,0,10+0.1,1,0,2,stopped,47584,0.98,1.52,408.6
 6b19e00ada4dd97e45caa7e0,2026-12-11T18:18:36Z,2026-12-09T23:11:06Z,JackYuanWhiteBox,nearnull-depth-scale,STC,0,10+0.1,1,0,2,stopped,43296,0.81,1.59,371.8
+6b1c4b699d928429d7ec5651,2026-12-11T19:13:45Z,2026-12-11T19:13:45Z,JackYuanWhiteBox,tm-only-move-probe-and-phase-pace,LTC,0,60+0.6,1,0.5,2.5,stopped,0,,,0.0
 6b1b2e7d34056ca0b2341fad,2026-12-11T21:15:46Z,2026-12-10T22:58:05Z,CoderProandTester,search-threat-extension,STC,0,10+0.1,1,0,2,stopped,23104,-2.12,2.18,198.4
 6b1aaeeb953cfe15404a3627,2026-12-11T21:50:50Z,2026-12-10T13:53:47Z,fauzi2,tesbe,STC,0,10+0.1,1,0,2,stopped,37920,-1.63,1.71,325.6
 6b198d31da4dd97e45caa739,2026-12-11T21:58:59Z,2026-12-09T17:17:37Z,jimaster,nearnull-margin-correction,SPSA,0,10+0.1,1,,,completed,60000,-0.19,1.37,515.2
@@ -10088,3 +10089,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b11f1429f65cf9079e2836d,2026-12-12T00:05:14Z,2026-12-03T22:46:26Z,Gruenerapfel,claude/stockfish-ttmovehistory-765f8c,STC,0,10+0.1,1,0,2,rejected,225472,0.10,0.70,1936.1
 6b1c83f19d928429d7ec56a4,2026-12-12T00:31:47Z,2026-12-11T23:14:57Z,flamerare,v11-gate9-bf34ff58951d-feb944e2d7a5-ac4dba12,STC,0,10+0.1,1,0,2,stopped,704,-14.81,11.61,6.0
 6b0fd3cc9f65cf9079e28151,2026-12-12T00:56:33Z,2026-12-02T08:16:12Z,rn,depth-cap,STC,0,10+0.1,1,0,2,rejected,432960,0.28,0.51,3717.7
+6b1c4b439d928429d7ec564d,2026-12-12T02:39:24Z,2026-12-11T19:13:07Z,JackYuanWhiteBox,conthist-shared-within-thread-pairs,SMP,0,5+0.05,8,0,2,stopped,5984,-13.13,4.59,205.5
