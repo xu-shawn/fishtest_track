@@ -10103,3 +10103,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b19cf21da4dd97e45caa795,2026-12-12T13:33:17Z,2026-12-09T21:58:57Z,Gruenerapfel,ttmh-ply-shift,STC,0,10+0.1,1,0,2,rejected,55488,-1.07,1.42,476.5
 6b1d5a7b9d928429d7ec5777,2026-12-12T14:30:19Z,2026-12-12T14:30:19Z,0x539,mp-sort,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b1d56649d928429d7ec5773,2026-12-12T15:19:26Z,2026-12-12T14:12:52Z,flamerare,v12-quiet-18b5933622ff-5266764b104b-83161a07,STC,0,10+0.1,1,0,2,failed,1696,1.23,8.09,14.6
+6b1cc8629d928429d7ec56d5,2026-12-12T16:14:03Z,2026-12-12T04:06:58Z,Fisherman,RegSpills,STC,0,10+0.1,1,0,2,stopped,5024,-4.56,4.46,43.1
