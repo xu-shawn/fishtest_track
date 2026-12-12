@@ -10093,3 +10093,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b175d50eae84bb378a2897c,2026-12-12T02:51:52Z,2026-12-08T01:28:48Z,fwoodruff,futility-threat-wide,STC,0,10+0.1,1,0,2,passed,75904,1.63,1.21,651.8
 6b195e16da4dd97e45caa6f9,2026-12-12T03:16:14Z,2026-12-09T13:56:38Z,rn,depth-cap,STC,0,10+0.1,1,0,2,rejected,81312,-0.58,1.16,698.2
 6b15295180f3ba5e49ec6bd4,2026-12-12T03:31:43Z,2026-12-06T09:22:25Z,Vizvezdenec,movepickerTwks4,STC,0,10+0.1,1,0,2,rejected,140384,-0.13,0.89,1205.4
+6b18b41ca05bfe603c64d4e5,2026-12-12T05:24:34Z,2026-12-09T01:51:24Z,Dubslow,razor-verif-2d,STC,0,10+0.1,1,0,2,rejected,99968,-0.38,1.06,858.4
