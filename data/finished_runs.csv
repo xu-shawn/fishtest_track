@@ -10106,3 +10106,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1cc8629d928429d7ec56d5,2026-12-12T16:14:03Z,2026-12-12T04:06:58Z,Fisherman,RegSpills,STC,0,10+0.1,1,0,2,stopped,5024,-4.56,4.46,43.1
 6b19984dda4dd97e45caa74b,2026-12-12T16:48:38Z,2026-12-09T18:05:01Z,fwoodruff,lmr-hinge-x3,STC,0,10+0.1,1,0,2,passed,65504,1.81,1.30,562.5
 6b1c4b559d928429d7ec564f,2026-12-12T17:40:06Z,2026-12-11T19:13:25Z,JackYuanWhiteBox,idc-skip-catchup-iterations,STC,0,10+0.1,1,0,2,stopped,21696,-1.89,2.21,186.3
+6b1d99b39d928429d7ec57e2,2026-12-12T19:00:03Z,2026-12-12T19:00:03Z,flamerare,v12-quiet-2c85be392384-5266764b104b-c60ec0b9,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b1d9be29d928429d7ec57e5,2026-12-12T19:09:22Z,2026-12-12T19:09:22Z,flamerare,v12-quiet-634d9195848e-5266764b104b-c60ec0b9,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b105d6b9f65cf9079e281e4,2026-12-12T19:39:42Z,2026-12-02T18:03:23Z,Mineta,test/96b1f64e/1,STC,0,10+0.1,1,0,2,passed,384224,0.72,0.54,3299.2
