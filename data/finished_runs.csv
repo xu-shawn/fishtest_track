@@ -10084,5 +10084,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1aaeeb953cfe15404a3627,2026-12-11T21:50:50Z,2026-12-10T13:53:47Z,fauzi2,tesbe,STC,0,10+0.1,1,0,2,stopped,37920,-1.63,1.71,325.6
 6b198d31da4dd97e45caa739,2026-12-11T21:58:59Z,2026-12-09T17:17:37Z,jimaster,nearnull-margin-correction,SPSA,0,10+0.1,1,,,completed,60000,-0.19,1.37,515.2
 6b12b53b9f65cf9079e28416,2026-12-11T22:57:50Z,2026-12-04T12:42:35Z,fwoodruff,nmp-parent-history,STC,0,10+0.1,1,0,2,stopped,185472,0.33,0.77,1592.6
+6b1c84079d928429d7ec56a7,2026-12-11T23:15:19Z,2026-12-11T23:15:19Z,CoderProandTester,captures,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b11f1429f65cf9079e2836d,2026-12-12T00:05:14Z,2026-12-03T22:46:26Z,Gruenerapfel,claude/stockfish-ttmovehistory-765f8c,STC,0,10+0.1,1,0,2,rejected,225472,0.10,0.70,1936.1
 6b1c83f19d928429d7ec56a4,2026-12-12T00:31:47Z,2026-12-11T23:14:57Z,flamerare,v11-gate9-bf34ff58951d-feb944e2d7a5-ac4dba12,STC,0,10+0.1,1,0,2,stopped,704,-14.81,11.61,6.0
+6b0fd3cc9f65cf9079e28151,2026-12-12T00:56:33Z,2026-12-02T08:16:12Z,rn,depth-cap,STC,0,10+0.1,1,0,2,rejected,432960,0.28,0.51,3717.7
