@@ -10090,3 +10090,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1c83f19d928429d7ec56a4,2026-12-12T00:31:47Z,2026-12-11T23:14:57Z,flamerare,v11-gate9-bf34ff58951d-feb944e2d7a5-ac4dba12,STC,0,10+0.1,1,0,2,stopped,704,-14.81,11.61,6.0
 6b0fd3cc9f65cf9079e28151,2026-12-12T00:56:33Z,2026-12-02T08:16:12Z,rn,depth-cap,STC,0,10+0.1,1,0,2,rejected,432960,0.28,0.51,3717.7
 6b1c4b439d928429d7ec564d,2026-12-12T02:39:24Z,2026-12-11T19:13:07Z,JackYuanWhiteBox,conthist-shared-within-thread-pairs,SMP,0,5+0.05,8,0,2,stopped,5984,-13.13,4.59,205.5
+6b175d50eae84bb378a2897c,2026-12-12T02:51:52Z,2026-12-08T01:28:48Z,fwoodruff,futility-threat-wide,STC,0,10+0.1,1,0,2,passed,75904,1.63,1.21,651.8
+6b195e16da4dd97e45caa6f9,2026-12-12T03:16:14Z,2026-12-09T13:56:38Z,rn,depth-cap,STC,0,10+0.1,1,0,2,rejected,81312,-0.58,1.16,698.2
+6b15295180f3ba5e49ec6bd4,2026-12-12T03:31:43Z,2026-12-06T09:22:25Z,Vizvezdenec,movepickerTwks4,STC,0,10+0.1,1,0,2,rejected,140384,-0.13,0.89,1205.4
