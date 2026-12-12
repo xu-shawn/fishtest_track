@@ -10101,3 +10101,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1d23e19d928429d7ec5743,2026-12-12T11:30:34Z,2026-12-12T10:37:21Z,lucas03,pawn-opponent-nonpawn,STC,0,10+0.1,1,0,2,stopped,1696,-9.02,8.01,14.6
 6b1bf19834056ca0b234205b,2026-12-12T13:22:04Z,2026-12-11T12:50:32Z,fwoodruff,nmp-static-null-lmr-d8,STC,0,10+0.1,1,0,2,stopped,22272,-1.33,2.24,191.2
 6b19cf21da4dd97e45caa795,2026-12-12T13:33:17Z,2026-12-09T21:58:57Z,Gruenerapfel,ttmh-ply-shift,STC,0,10+0.1,1,0,2,rejected,55488,-1.07,1.42,476.5
+6b1d5a7b9d928429d7ec5777,2026-12-12T14:30:19Z,2026-12-12T14:30:19Z,0x539,mp-sort,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
