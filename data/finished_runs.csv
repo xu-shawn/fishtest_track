@@ -10109,3 +10109,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1d99b39d928429d7ec57e2,2026-12-12T19:00:03Z,2026-12-12T19:00:03Z,flamerare,v12-quiet-2c85be392384-5266764b104b-c60ec0b9,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b1d9be29d928429d7ec57e5,2026-12-12T19:09:22Z,2026-12-12T19:09:22Z,flamerare,v12-quiet-634d9195848e-5266764b104b-c60ec0b9,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b105d6b9f65cf9079e281e4,2026-12-12T19:39:42Z,2026-12-02T18:03:23Z,Mineta,test/96b1f64e/1,STC,0,10+0.1,1,0,2,passed,384224,0.72,0.54,3299.2
+6b1d79109d928429d7ec57ab,2026-12-12T19:50:18Z,2026-12-12T16:40:48Z,jimaster,sprt-hist-sign-guard,STC,0,10+0.1,1,0,2,stopped,3232,-3.12,5.90,27.8
+6b1d79dc9d928429d7ec57ad,2026-12-12T19:50:20Z,2026-12-12T16:44:12Z,jimaster,sprt-lmr-nmp-fail-low,STC,0,10+0.1,1,0,2,stopped,2688,1.16,6.38,23.1
+6b1d18029d928429d7ec5728,2026-12-12T20:30:50Z,2026-12-12T09:46:42Z,Vizvezdenec,depthRedMA1,STC,0,10+0.1,1,0,2,rejected,11264,-7.37,3.12,96.7
