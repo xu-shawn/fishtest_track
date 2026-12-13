@@ -10118,3 +10118,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1c6e659d928429d7ec5687,2026-12-12T22:52:18Z,2026-12-11T21:43:01Z,CoderProandTester,movepick-promotion-ordering,STC,0,10+0.1,1,0,2,stopped,19648,-1.52,2.37,168.7
 6b1b12a334056ca0b2341f91,2026-12-12T22:53:45Z,2026-12-10T20:59:15Z,jimaster,spsa-rfp-tt-margin,SPSA,0,10+0.1,1,,,completed,60000,-0.75,1.36,515.2
 6b1cf7809d928429d7ec571a,2026-12-12T22:57:09Z,2026-12-12T07:28:00Z,shawnxu,test1792,LTC,1,60+0.6,1,0.5,2.5,passed,45072,2.49,1.47,2322.1
+6b1d4d3f9d928429d7ec576b,2026-12-13T00:30:56Z,2026-12-12T13:33:51Z,lucas03,verify-repetition-on-demand,STC,0,10+0.1,1,0,2,stopped,10848,-4.10,3.02,93.1
+6b1c3ca99d928429d7ec563b,2026-12-13T00:51:29Z,2026-12-11T18:10:49Z,JackYuanWhiteBox,threat-indexed-main-history,LTC,0,60+0.6,1,0.5,2.5,stopped,20166,-0.41,2.18,1039.0
+6b19cfa1da4dd97e45caa79b,2026-12-13T01:01:38Z,2026-12-09T22:01:05Z,Gruenerapfel,ttmh-rollback-v2,STC,0,10+0.1,1,0,2,rejected,72000,-0.74,1.24,618.2
+6b10e82a9f65cf9079e2826e,2026-12-13T01:27:25Z,2026-12-03T03:55:22Z,Mineta,test/96b1f64e/2,STC,0,10+0.1,1,0,2,rejected,363552,0.25,0.55,3121.7
