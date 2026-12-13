@@ -10105,7 +10105,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1d56649d928429d7ec5773,2026-12-12T15:19:26Z,2026-12-12T14:12:52Z,flamerare,v12-quiet-18b5933622ff-5266764b104b-83161a07,STC,0,10+0.1,1,0,2,failed,1696,1.23,8.09,14.6
 6b19984dda4dd97e45caa74b,2026-12-12T16:48:38Z,2026-12-09T18:05:01Z,fwoodruff,lmr-hinge-x3,STC,0,10+0.1,1,0,2,passed,65504,1.81,1.30,562.5
 6b1c4b559d928429d7ec564f,2026-12-12T17:40:06Z,2026-12-11T19:13:25Z,JackYuanWhiteBox,idc-skip-catchup-iterations,STC,0,10+0.1,1,0,2,stopped,21696,-1.89,2.21,186.3
-6b1d9be29d928429d7ec57e5,2026-12-12T19:09:22Z,2026-12-12T19:09:22Z,flamerare,v12-quiet-634d9195848e-5266764b104b-c60ec0b9,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b105d6b9f65cf9079e281e4,2026-12-12T19:39:42Z,2026-12-02T18:03:23Z,Mineta,test/96b1f64e/1,STC,0,10+0.1,1,0,2,passed,384224,0.72,0.54,3299.2
 6b1d79109d928429d7ec57ab,2026-12-12T19:50:18Z,2026-12-12T16:40:48Z,jimaster,sprt-hist-sign-guard,STC,0,10+0.1,1,0,2,stopped,3232,-3.12,5.90,27.8
 6b1d79dc9d928429d7ec57ad,2026-12-12T19:50:20Z,2026-12-12T16:44:12Z,jimaster,sprt-lmr-nmp-fail-low,STC,0,10+0.1,1,0,2,stopped,2688,1.16,6.38,23.1
@@ -10142,3 +10141,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1cafbe9d928429d7ec56c9,2026-12-13T14:19:51Z,2026-12-12T02:21:50Z,CoderProandTester,captures,STC,0,10+0.1,1,0,2,stopped,40448,-0.88,1.65,347.3
 6b19608cda4dd97e45caa6fe,2026-12-13T14:47:30Z,2026-12-09T14:07:08Z,AdrianStockfish,iiaSpec,LTC,0,60+0.6,1,0.5,2.5,stopped,44352,-0.24,1.47,2285.0
 6b1ec480f73cf8495f939060,2026-12-13T16:23:27Z,2026-12-13T16:14:56Z,Disservin,parallel-strategy-search,SMP,0,5+0.05,8,0,2,stopped,208,-50.46,21.53,7.1
+6b1ee102f73cf8495f93907f,2026-12-13T18:16:34Z,2026-12-13T18:16:34Z,Gruenerapfel,fail-high-aspiration-rebased,LTC,0,60+0.6,1,0.5,2.5,stopped,0,,,0.0
+6b1ee167f73cf8495f939084,2026-12-13T18:18:15Z,2026-12-13T18:18:15Z,Gruenerapfel,fail-high-aspiration-rebased,LTC,0,60+0.6,1,0.5,2.5,failed,0,,,0.0
+6b1d9be29d928429d7ec57e5,2026-12-13T18:19:29Z,2026-12-12T19:09:22Z,flamerare,v12-quiet-634d9195848e-5266764b104b-c60ec0b9,STC,0,10+0.1,1,0,2,rejected,24544,-3.04,2.13,210.8
