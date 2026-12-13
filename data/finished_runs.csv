@@ -10122,3 +10122,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1c3ca99d928429d7ec563b,2026-12-13T00:51:29Z,2026-12-11T18:10:49Z,JackYuanWhiteBox,threat-indexed-main-history,LTC,0,60+0.6,1,0.5,2.5,stopped,20166,-0.41,2.18,1039.0
 6b19cfa1da4dd97e45caa79b,2026-12-13T01:01:38Z,2026-12-09T22:01:05Z,Gruenerapfel,ttmh-rollback-v2,STC,0,10+0.1,1,0,2,rejected,72000,-0.74,1.24,618.2
 6b10e82a9f65cf9079e2826e,2026-12-13T01:27:25Z,2026-12-03T03:55:22Z,Mineta,test/96b1f64e/2,STC,0,10+0.1,1,0,2,rejected,363552,0.25,0.55,3121.7
+6b1968edda4dd97e45caa709,2026-12-13T01:55:35Z,2026-12-09T14:42:53Z,jmuzhen,20261209_evh_directional_tune,SPSA,0,10+0.1,1,,,completed,100000,0.44,1.05,858.7
+6b1374b49f65cf9079e28505,2026-12-13T02:39:54Z,2026-12-05T02:19:32Z,penneponne,c2s/65b-se-hist-margin-fade14-deep-lower,STC,0,10+0.1,1,0,2,rejected,236896,0.12,0.68,2034.1
+6b1ca8489d928429d7ec56c1,2026-12-13T02:43:32Z,2026-12-12T01:50:00Z,JackYuanWhiteBox,tm-only-move-probe-and-phase-pace,STC,0,10+0.1,1,0,2,stopped,21216,-1.85,2.29,182.2
