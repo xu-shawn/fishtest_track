@@ -10135,3 +10135,8 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1d99b39d928429d7ec57e2,2026-12-13T12:48:12Z,2026-12-12T19:00:03Z,flamerare,v12-quiet-2c85be392384-5266764b104b-c60ec0b9,STC,0,10+0.1,1,0,2,rejected,25728,-2.90,2.07,220.9
 6b1995dbda4dd97e45caa745,2026-12-13T13:02:12Z,2026-12-09T17:54:35Z,fwoodruff,nmp-parent-history-v2,STC,0,10+0.1,1,0,2,stopped,81248,-0.02,1.17,697.6
 6b1e99499d928429d7ec5902,2026-12-13T13:10:33Z,2026-12-13T13:10:33Z,AdrianStockfish,moreSee,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b1e9a239d928429d7ec5905,2026-12-13T13:14:11Z,2026-12-13T13:14:11Z,AdrianStockfish,moreMovesloopSEE,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b160d0f80f3ba5e49ec7536,2026-12-13T13:46:37Z,2026-12-07T01:34:07Z,CoderProandTester,hindsight/reduction,STC,0,10+0.1,1,0,2,passed,166912,1.01,0.81,1433.2
+6b1ccec09d928429d7ec56f1,2026-12-13T14:15:15Z,2026-12-12T04:34:08Z,Fisherman,FourWayUnroll,STC,0,10+0.1,1,0,2,rejected,37504,-1.75,1.65,322.0
+6b1ea44a9d928429d7ec590b,2026-12-13T14:16:25Z,2026-12-13T13:57:30Z,Disservin,parallel-strategy-search,SMP,0,5+0.05,8,0,2,stopped,136,-164.56,20.72,4.7
+6b1cafbe9d928429d7ec56c9,2026-12-13T14:19:51Z,2026-12-12T02:21:50Z,CoderProandTester,captures,STC,0,10+0.1,1,0,2,stopped,40448,-0.88,1.65,347.3
