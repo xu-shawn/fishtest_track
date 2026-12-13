@@ -10103,7 +10103,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b19cf21da4dd97e45caa795,2026-12-12T13:33:17Z,2026-12-09T21:58:57Z,Gruenerapfel,ttmh-ply-shift,STC,0,10+0.1,1,0,2,rejected,55488,-1.07,1.42,476.5
 6b1d5a7b9d928429d7ec5777,2026-12-12T14:30:19Z,2026-12-12T14:30:19Z,0x539,mp-sort,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b1d56649d928429d7ec5773,2026-12-12T15:19:26Z,2026-12-12T14:12:52Z,flamerare,v12-quiet-18b5933622ff-5266764b104b-83161a07,STC,0,10+0.1,1,0,2,failed,1696,1.23,8.09,14.6
-6b1cc8629d928429d7ec56d5,2026-12-12T16:14:03Z,2026-12-12T04:06:58Z,Fisherman,RegSpills,STC,0,10+0.1,1,0,2,stopped,5024,-4.56,4.46,43.1
 6b19984dda4dd97e45caa74b,2026-12-12T16:48:38Z,2026-12-09T18:05:01Z,fwoodruff,lmr-hinge-x3,STC,0,10+0.1,1,0,2,passed,65504,1.81,1.30,562.5
 6b1c4b559d928429d7ec564f,2026-12-12T17:40:06Z,2026-12-11T19:13:25Z,JackYuanWhiteBox,idc-skip-catchup-iterations,STC,0,10+0.1,1,0,2,stopped,21696,-1.89,2.21,186.3
 6b1d99b39d928429d7ec57e2,2026-12-12T19:00:03Z,2026-12-12T19:00:03Z,flamerare,v12-quiet-2c85be392384-5266764b104b-c60ec0b9,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
@@ -10127,3 +10126,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1ca8489d928429d7ec56c1,2026-12-13T02:43:32Z,2026-12-12T01:50:00Z,JackYuanWhiteBox,tm-only-move-probe-and-phase-pace,STC,0,10+0.1,1,0,2,stopped,21216,-1.85,2.29,182.2
 6b1b9ea834056ca0b234201b,2026-12-13T03:19:15Z,2026-12-11T06:56:40Z,0x539,i16,STC,0,10+0.1,1,0,2,rejected,45984,-1.38,1.54,394.8
 6b1885c3a05bfe603c64d48d,2026-12-13T06:34:14Z,2026-12-08T22:33:39Z,feeling4vibes,test/more-hindsight-reduction-if-opp-much-worse,STC,0,10+0.1,1,0,2,passed,109504,1.28,1.01,940.3
+6b1cc8629d928429d7ec56d5,2026-12-13T07:35:35Z,2026-12-12T04:06:58Z,Fisherman,RegSpills,STC,0,10+0.1,1,0,2,stopped,12000,-0.78,2.92,103.0
