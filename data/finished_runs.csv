@@ -10130,3 +10130,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b157a8980f3ba5e49ec6c3b,2026-12-13T08:16:06Z,2026-12-06T15:08:57Z,tsoj,se-node-count-v2,LTC,0,60+0.6,1,0.5,2.5,passed,186510,1.12,0.72,9609.0
 6b1cab869d928429d7ec56c6,2026-12-13T08:44:50Z,2026-12-12T02:03:50Z,JackYuanWhiteBox,tm-score-volatility,STC,0,10+0.1,1,0,2,stopped,26912,-0.53,1.93,231.1
 6b1b3f8934056ca0b2341fc3,2026-12-13T09:24:06Z,2026-12-11T00:10:49Z,Dubslow,codex/previous-score-only,STC,0,10+0.1,1,-1.75,0.25,rejected,73696,-1.56,1.24,632.8
+6b1e7e1e9d928429d7ec58c3,2026-12-13T11:14:38Z,2026-12-13T11:14:38Z,xoto,bmcgraded1,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b1e4d739d928429d7ec5895,2026-12-13T12:27:41Z,2026-12-13T07:46:59Z,jmuzhen,20261213_nmv,STC,0,10+0.1,1,0,2,rejected,5440,-15.15,4.40,46.7
+6b1e93459d928429d7ec58e6,2026-12-13T12:44:53Z,2026-12-13T12:44:53Z,tsoj,se-node-count-v2-rebased,VVLTC,0,60+0.6,8,0.5,2.5,stopped,0,,,0.0
