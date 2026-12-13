@@ -10140,3 +10140,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1ccec09d928429d7ec56f1,2026-12-13T14:15:15Z,2026-12-12T04:34:08Z,Fisherman,FourWayUnroll,STC,0,10+0.1,1,0,2,rejected,37504,-1.75,1.65,322.0
 6b1ea44a9d928429d7ec590b,2026-12-13T14:16:25Z,2026-12-13T13:57:30Z,Disservin,parallel-strategy-search,SMP,0,5+0.05,8,0,2,stopped,136,-164.56,20.72,4.7
 6b1cafbe9d928429d7ec56c9,2026-12-13T14:19:51Z,2026-12-12T02:21:50Z,CoderProandTester,captures,STC,0,10+0.1,1,0,2,stopped,40448,-0.88,1.65,347.3
+6b19608cda4dd97e45caa6fe,2026-12-13T14:47:30Z,2026-12-09T14:07:08Z,AdrianStockfish,iiaSpec,LTC,0,60+0.6,1,0.5,2.5,stopped,44352,-0.24,1.47,2285.0
