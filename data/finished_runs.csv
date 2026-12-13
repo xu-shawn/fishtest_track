@@ -10127,3 +10127,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1b9ea834056ca0b234201b,2026-12-13T03:19:15Z,2026-12-11T06:56:40Z,0x539,i16,STC,0,10+0.1,1,0,2,rejected,45984,-1.38,1.54,394.8
 6b1885c3a05bfe603c64d48d,2026-12-13T06:34:14Z,2026-12-08T22:33:39Z,feeling4vibes,test/more-hindsight-reduction-if-opp-much-worse,STC,0,10+0.1,1,0,2,passed,109504,1.28,1.01,940.3
 6b1cc8629d928429d7ec56d5,2026-12-13T07:35:35Z,2026-12-12T04:06:58Z,Fisherman,RegSpills,STC,0,10+0.1,1,0,2,stopped,12000,-0.78,2.92,103.0
+6b157a8980f3ba5e49ec6c3b,2026-12-13T08:16:06Z,2026-12-06T15:08:57Z,tsoj,se-node-count-v2,LTC,0,60+0.6,1,0.5,2.5,passed,186510,1.12,0.72,9609.0
