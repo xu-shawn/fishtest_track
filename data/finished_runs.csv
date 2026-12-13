@@ -10145,3 +10145,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1ee102f73cf8495f93907f,2026-12-13T18:16:34Z,2026-12-13T18:16:34Z,Gruenerapfel,fail-high-aspiration-rebased,LTC,0,60+0.6,1,0.5,2.5,stopped,0,,,0.0
 6b1ee167f73cf8495f939084,2026-12-13T18:18:15Z,2026-12-13T18:18:15Z,Gruenerapfel,fail-high-aspiration-rebased,LTC,0,60+0.6,1,0.5,2.5,failed,0,,,0.0
 6b1d9be29d928429d7ec57e5,2026-12-13T18:19:29Z,2026-12-12T19:09:22Z,flamerare,v12-quiet-634d9195848e-5266764b104b-c60ec0b9,STC,0,10+0.1,1,0,2,rejected,24544,-3.04,2.13,210.8
+6b1efe8bf73cf8495f939095,2026-12-13T20:22:35Z,2026-12-13T20:22:35Z,Disservin,search-cleanup,STC,0,10+0.1,1,-1.75,0.25,stopped,0,,,0.0
+6b11d3c59f65cf9079e28352,2026-12-13T20:31:27Z,2026-12-03T20:40:37Z,Mineta,nettest/2,LTC,1,60+0.6,1,0,2,rejected,186204,0.02,0.73,9593.2
