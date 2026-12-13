@@ -10105,7 +10105,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1d56649d928429d7ec5773,2026-12-12T15:19:26Z,2026-12-12T14:12:52Z,flamerare,v12-quiet-18b5933622ff-5266764b104b-83161a07,STC,0,10+0.1,1,0,2,failed,1696,1.23,8.09,14.6
 6b19984dda4dd97e45caa74b,2026-12-12T16:48:38Z,2026-12-09T18:05:01Z,fwoodruff,lmr-hinge-x3,STC,0,10+0.1,1,0,2,passed,65504,1.81,1.30,562.5
 6b1c4b559d928429d7ec564f,2026-12-12T17:40:06Z,2026-12-11T19:13:25Z,JackYuanWhiteBox,idc-skip-catchup-iterations,STC,0,10+0.1,1,0,2,stopped,21696,-1.89,2.21,186.3
-6b1d99b39d928429d7ec57e2,2026-12-12T19:00:03Z,2026-12-12T19:00:03Z,flamerare,v12-quiet-2c85be392384-5266764b104b-c60ec0b9,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b1d9be29d928429d7ec57e5,2026-12-12T19:09:22Z,2026-12-12T19:09:22Z,flamerare,v12-quiet-634d9195848e-5266764b104b-c60ec0b9,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b105d6b9f65cf9079e281e4,2026-12-12T19:39:42Z,2026-12-02T18:03:23Z,Mineta,test/96b1f64e/1,STC,0,10+0.1,1,0,2,passed,384224,0.72,0.54,3299.2
 6b1d79109d928429d7ec57ab,2026-12-12T19:50:18Z,2026-12-12T16:40:48Z,jimaster,sprt-hist-sign-guard,STC,0,10+0.1,1,0,2,stopped,3232,-3.12,5.90,27.8
@@ -10133,3 +10132,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1e7e1e9d928429d7ec58c3,2026-12-13T11:14:38Z,2026-12-13T11:14:38Z,xoto,bmcgraded1,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b1e4d739d928429d7ec5895,2026-12-13T12:27:41Z,2026-12-13T07:46:59Z,jmuzhen,20261213_nmv,STC,0,10+0.1,1,0,2,rejected,5440,-15.15,4.40,46.7
 6b1e93459d928429d7ec58e6,2026-12-13T12:44:53Z,2026-12-13T12:44:53Z,tsoj,se-node-count-v2-rebased,VVLTC,0,60+0.6,8,0.5,2.5,stopped,0,,,0.0
+6b1d99b39d928429d7ec57e2,2026-12-13T12:48:12Z,2026-12-12T19:00:03Z,flamerare,v12-quiet-2c85be392384-5266764b104b-c60ec0b9,STC,0,10+0.1,1,0,2,rejected,25728,-2.90,2.07,220.9
+6b1995dbda4dd97e45caa745,2026-12-13T13:02:12Z,2026-12-09T17:54:35Z,fwoodruff,nmp-parent-history-v2,STC,0,10+0.1,1,0,2,stopped,81248,-0.02,1.17,697.6
+6b1e99499d928429d7ec5902,2026-12-13T13:10:33Z,2026-12-13T13:10:33Z,AdrianStockfish,moreSee,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
