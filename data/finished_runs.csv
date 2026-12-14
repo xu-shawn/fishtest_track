@@ -10158,3 +10158,9 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1cd3cd9d928429d7ec56f5,2026-12-14T09:54:54Z,2026-12-12T04:55:41Z,JackYuanWhiteBox,c4-net,STC,1,10+0.1,1,0,2,passed,56256,2.04,1.41,483.1
 6b1ccb879d928429d7ec56dd,2026-12-14T12:02:42Z,2026-12-12T04:20:23Z,Fisherman,VnniTail,STC,0,10+0.1,1,0,2,stopped,53344,-0.35,1.38,458.0
 6b1ff605f73cf8495f93911d,2026-12-14T13:58:29Z,2026-12-14T13:58:29Z,Gruenerapfel,fail-high-aspiration-rebased,LTC,0,60+0.6,1,0.5,2.5,failed,0,,,0.0
+6b1e7e979d928429d7ec58c7,2026-12-14T14:51:30Z,2026-12-13T11:16:39Z,xoto,bmcgraded1,STC,0,10+0.1,1,0,2,rejected,38368,-1.73,1.65,329.5
+6b1fc3d8f73cf8495f939106,2026-12-14T15:10:22Z,2026-12-14T10:24:24Z,shawnxu,test1795,STC,1,10+0.1,1,0,2,rejected,5600,-15.27,4.54,48.1
+6b1c83e79d928429d7ec56a2,2026-12-14T15:34:37Z,2026-12-11T23:14:47Z,fwoodruff,static-null-refutation,STC,0,10+0.1,1,0,2,stopped,70784,-0.11,1.25,607.8
+6b1c683c9d928429d7ec5681,2026-12-14T15:46:58Z,2026-12-11T21:16:44Z,CoderProandTester,search-surprise-history,STC,0,10+0.1,1,0,2,stopped,71360,-0.00,1.25,612.7
+6b1b1e0634056ca0b2341f9b,2026-12-14T15:50:08Z,2026-12-10T21:47:50Z,CoderProandTester,search-tt-fail-low-depth-cut,STC,0,10+0.1,1,0,2,stopped,82624,0.13,1.16,709.5
+6b1f2a1cf73cf8495f9390b3,2026-12-14T16:44:10Z,2026-12-13T23:28:28Z,lsst,disable-gcc-loop-unrolling,STC,0,10+0.1,1,0,2,stopped,21440,-1.83,2.16,184.1
