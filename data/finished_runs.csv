@@ -10151,3 +10151,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1cd5759d928429d7ec56fa,2026-12-13T21:25:51Z,2026-12-12T05:02:45Z,AdrianStockfish,ikBall2,STC,0,10+0.1,1,0,2,rejected,49088,-1.27,1.51,421.5
 6b1f0e1af73cf8495f9390a8,2026-12-13T21:28:58Z,2026-12-13T21:28:58Z,jimaster,Reduce-depth-if-LMR-near-alpha,STC,1,10+0.1,1,0,2,failed,0,,,0.0
 6b1690d980f3ba5e49ec7d99,2026-12-14T00:01:37Z,2026-12-07T10:56:25Z,Benroc,nearnull-depth-rebased,LTC,0,60+0.6,1,0.5,2.5,passed,154338,1.20,0.79,7951.5
+6b1a1b2fda4dd97e45caa81a,2026-12-14T04:38:43Z,2026-12-10T03:23:27Z,jmuzhen,20261210_p1,STC,0,10+0.1,1,0,2,rejected,145472,-0.11,0.87,1249.1
