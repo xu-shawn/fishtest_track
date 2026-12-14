@@ -10157,3 +10157,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1e98e59d928429d7ec5900,2026-12-14T07:06:42Z,2026-12-13T13:08:53Z,fwoodruff,tt-eq-depth-fh,STC,0,10+0.1,1,0,2,stopped,20512,-2.64,2.32,176.1
 6b1cd3cd9d928429d7ec56f5,2026-12-14T09:54:54Z,2026-12-12T04:55:41Z,JackYuanWhiteBox,c4-net,STC,1,10+0.1,1,0,2,passed,56256,2.04,1.41,483.1
 6b1ccb879d928429d7ec56dd,2026-12-14T12:02:42Z,2026-12-12T04:20:23Z,Fisherman,VnniTail,STC,0,10+0.1,1,0,2,stopped,53344,-0.35,1.38,458.0
+6b1ff605f73cf8495f93911d,2026-12-14T13:58:29Z,2026-12-14T13:58:29Z,Gruenerapfel,fail-high-aspiration-rebased,LTC,0,60+0.6,1,0.5,2.5,failed,0,,,0.0
