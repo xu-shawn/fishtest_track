@@ -10155,3 +10155,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1d3ee59d928429d7ec5762,2026-12-14T06:24:21Z,2026-12-12T12:32:37Z,lucas03,tt-order-research,STC,0,10+0.1,1,0,2,rejected,46720,-1.38,1.54,401.2
 6b1ee125f73cf8495f939081,2026-12-14T06:31:51Z,2026-12-13T18:17:09Z,Disservin,pv-anchored-helpers,SMP,0,5+0.05,8,0,2,rejected,11776,-6.67,2.95,404.5
 6b1e98e59d928429d7ec5900,2026-12-14T07:06:42Z,2026-12-13T13:08:53Z,fwoodruff,tt-eq-depth-fh,STC,0,10+0.1,1,0,2,stopped,20512,-2.64,2.32,176.1
+6b1cd3cd9d928429d7ec56f5,2026-12-14T09:54:54Z,2026-12-12T04:55:41Z,JackYuanWhiteBox,c4-net,STC,1,10+0.1,1,0,2,passed,56256,2.04,1.41,483.1
