@@ -10159,6 +10159,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1ff605f73cf8495f93911d,2026-12-14T13:58:29Z,2026-12-14T13:58:29Z,Gruenerapfel,fail-high-aspiration-rebased,LTC,0,60+0.6,1,0.5,2.5,failed,0,,,0.0
 6b1e7e979d928429d7ec58c7,2026-12-14T14:51:30Z,2026-12-13T11:16:39Z,xoto,bmcgraded1,STC,0,10+0.1,1,0,2,rejected,38368,-1.73,1.65,329.5
 6b1fc3d8f73cf8495f939106,2026-12-14T15:10:22Z,2026-12-14T10:24:24Z,shawnxu,test1795,STC,1,10+0.1,1,0,2,rejected,5600,-15.27,4.54,48.1
+6b200a7df73cf8495f93912e,2026-12-14T15:25:49Z,2026-12-14T15:25:49Z,hydechampagne,evalDiffBias,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b1c83e79d928429d7ec56a2,2026-12-14T15:34:37Z,2026-12-11T23:14:47Z,fwoodruff,static-null-refutation,STC,0,10+0.1,1,0,2,stopped,70784,-0.11,1.25,607.8
 6b1c683c9d928429d7ec5681,2026-12-14T15:46:58Z,2026-12-11T21:16:44Z,CoderProandTester,search-surprise-history,STC,0,10+0.1,1,0,2,stopped,71360,-0.00,1.25,612.7
 6b1b1e0634056ca0b2341f9b,2026-12-14T15:50:08Z,2026-12-10T21:47:50Z,CoderProandTester,search-tt-fail-low-depth-cut,STC,0,10+0.1,1,0,2,stopped,82624,0.13,1.16,709.5
@@ -10186,3 +10187,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1ce0239d928429d7ec5707,2026-12-15T11:18:16Z,2026-12-12T05:48:19Z,Fisherman,AttacksScalarRook,STC,0,10+0.1,1,0,2,stopped,80544,-0.34,1.11,691.6
 6b213cd201de54bfcf119970,2026-12-15T13:12:50Z,2026-12-15T13:12:50Z,anurag2801,major-correction-enemy-pawns,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b1fc28ff73cf8495f939103,2026-12-15T14:38:23Z,2026-12-14T10:18:55Z,shawnxu,test1794,STC,1,10+0.1,1,0,2,rejected,82560,-0.56,1.16,708.9
+6b21006501de54bfcf119952,2026-12-15T15:26:57Z,2026-12-15T08:55:01Z,shawnxu,test1796,STC,1,10+0.1,1,0,2,rejected,7104,-11.84,3.98,61.0
