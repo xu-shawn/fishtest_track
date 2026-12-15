@@ -10177,3 +10177,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1da6539d928429d7ec57f3,2026-12-15T02:46:35Z,2026-12-12T19:53:55Z,jimaster,sprt-lmr-nmp-fail-low,STC,0,10+0.1,1,0,2,rejected,54208,-1.10,1.43,465.5
 6b1fac44f73cf8495f9390ed,2026-12-15T03:13:12Z,2026-12-14T08:43:48Z,cj5716,upweight-sharp-moves,STC,1,10+0.1,1,0,2,rejected,55552,-1.08,1.43,477.0
 6b1cc8629d928429d7ec56d5,2026-12-15T03:19:37Z,2026-12-12T04:06:58Z,Fisherman,RegSpills,STC,0,10+0.1,1,0,2,stopped,62496,-0.54,1.28,536.6
+6b1d63809d928429d7ec579c,2026-12-15T05:39:10Z,2026-12-12T15:08:48Z,jimaster,spsa_correct_static_eval_test,SPSA,0,10+0.1,1,,,completed,60000,0.43,1.35,515.2
