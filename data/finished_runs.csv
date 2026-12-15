@@ -10179,3 +10179,8 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1cc8629d928429d7ec56d5,2026-12-15T03:19:37Z,2026-12-12T04:06:58Z,Fisherman,RegSpills,STC,0,10+0.1,1,0,2,stopped,62496,-0.54,1.28,536.6
 6b1d63809d928429d7ec579c,2026-12-15T05:39:10Z,2026-12-12T15:08:48Z,jimaster,spsa_correct_static_eval_test,SPSA,0,10+0.1,1,,,completed,60000,0.43,1.35,515.2
 6b2034fde9b7fc41a975060a,2026-12-15T06:59:38Z,2026-12-14T18:27:09Z,JackYuanWhiteBox,c4-f12a,STC,1,10+0.1,1,0,2,passed,54656,2.09,1.43,469.3
+6b200d8ef73cf8495f939131,2026-12-15T08:44:59Z,2026-12-14T15:38:54Z,fwoodruff,lmr-late-confirm-deeper,STC,0,10+0.1,1,0,2,stopped,17344,-2.30,2.55,148.9
+6b1d4b239d928429d7ec5767,2026-12-15T08:45:52Z,2026-12-12T13:24:51Z,fwoodruff,rfp-parent-movecount,STC,0,10+0.1,1,0,2,stopped,50400,-0.27,1.49,432.8
+6b1c41af9d928429d7ec5647,2026-12-15T09:15:27Z,2026-12-11T18:32:15Z,Disservin,mate-finding,STC,0,10+0.1,1,-1.75,0.25,rejected,129664,-0.98,0.88,1113.4
+6b1ec2b9f73cf8495f93905e,2026-12-15T11:16:49Z,2026-12-13T16:07:21Z,fauzi2,14004,STC,0,10+0.1,1,-1.75,0.25,stopped,42016,-1.55,1.62,360.8
+6b1ce0239d928429d7ec5707,2026-12-15T11:18:16Z,2026-12-12T05:48:19Z,Fisherman,AttacksScalarRook,STC,0,10+0.1,1,0,2,stopped,80544,-0.34,1.11,691.6
