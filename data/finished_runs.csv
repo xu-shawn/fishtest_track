@@ -10185,3 +10185,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1ec2b9f73cf8495f93905e,2026-12-15T11:16:49Z,2026-12-13T16:07:21Z,fauzi2,14004,STC,0,10+0.1,1,-1.75,0.25,stopped,42016,-1.55,1.62,360.8
 6b1ce0239d928429d7ec5707,2026-12-15T11:18:16Z,2026-12-12T05:48:19Z,Fisherman,AttacksScalarRook,STC,0,10+0.1,1,0,2,stopped,80544,-0.34,1.11,691.6
 6b213cd201de54bfcf119970,2026-12-15T13:12:50Z,2026-12-15T13:12:50Z,anurag2801,major-correction-enemy-pawns,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b1fc28ff73cf8495f939103,2026-12-15T14:38:23Z,2026-12-14T10:18:55Z,shawnxu,test1794,STC,1,10+0.1,1,0,2,rejected,82560,-0.56,1.16,708.9
