@@ -10191,3 +10191,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b171de0eae84bb378a28917,2026-12-15T16:01:20Z,2026-12-07T20:58:08Z,sg,blending_node_type2,LTC,0,60+0.6,1,0.5,2.5,passed,134568,1.29,0.85,6932.9
 6b20ff2c01de54bfcf11994c,2026-12-15T16:04:53Z,2026-12-15T08:49:48Z,fwoodruff,futility-threat-pv,STC,0,10+0.1,1,0,2,stopped,8608,-3.75,3.63,73.9
 6b1eeb12f73cf8495f93908d,2026-12-15T17:57:46Z,2026-12-13T18:59:30Z,jimaster,spsa-rfp-tt-margin,STC,0,10+0.1,1,0,2,rejected,42080,-1.56,1.62,361.3
+6b0dbd5d9f65cf9079e27cb4,2026-12-15T20:09:00Z,2026-11-30T18:15:57Z,sg,lmr_correction5,STC,0,10+0.1,1,0,2,rejected,539776,0.33,0.46,4634.9
+6b20486601de54bfcf1198bf,2026-12-15T20:38:54Z,2026-12-14T19:49:58Z,ianfab,tt_razor,STC,0,10+0.1,1,0,2,rejected,25984,-2.86,2.07,223.1
