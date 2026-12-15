@@ -10172,3 +10172,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2080bf01de54bfcf1198dd,2026-12-14T23:50:23Z,2026-12-14T23:50:23Z,Gruenerapfel,codex/potential-conversion-a,STC,1,10+0.1,1,0,2,stopped,0,,,0.0
 6b19c61dda4dd97e45caa77b,2026-12-14T23:56:17Z,2026-12-09T21:20:29Z,Gruenerapfel,nmp-trustedEval,LTC,0,60+0.6,1,-1.75,0.25,passed,76194,0.72,1.12,3925.5
 6b1374de9f65cf9079e28509,2026-12-15T00:44:21Z,2026-12-05T02:20:14Z,penneponne,c2s/68b-mainhist-attacked-to-shared,STC,0,10+0.1,1,0,2,rejected,324320,0.22,0.59,2784.8
+6b14944780f3ba5e49ec6aad,2026-12-15T01:08:00Z,2026-12-05T22:46:31Z,sg,blending_node_type,LTC,0,60+0.6,1,0.5,2.5,rejected,165180,0.19,0.76,8510.1
