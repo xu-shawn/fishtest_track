@@ -995,7 +995,9 @@ def llr_chart(rows: list[dict[str, str]], now: datetime, theme: Theme, days: int
 
     With ~50 tests over 16 bins each cell holds only a few tests, so each column
     shows the average share over a 5-hour window centered on it. The median
-    line is not smoothed.
+    line is not smoothed. An hour without a snapshot of its own, between snapshots
+    no further apart than the line charts join (a missed run), is filled in from
+    its neighbors; only longer gaps stay blank.
     """
     snapshots = []
     for r in rows:
@@ -1017,6 +1019,12 @@ def llr_chart(rows: list[dict[str, str]], now: datetime, theme: Theme, days: int
         i = int((t - start) / hour)
         if 0 <= i < slots:
             by_slot[i] = (t, tests, median, counts)  # the latest snapshot in each hour wins
+    bridged = set()
+    for (a, *_), (b, *_) in zip(snapshots, snapshots[1:]):
+        if b - a <= MAX_GAP:
+            bridged.update(range(max(int((a - start) / hour) + 1, 0),
+                                 min(int((b - start) / hour), slots)))
+    bridged -= by_slot.keys()
 
     latest = snapshots[-1] if snapshots else None
     header_y = PAD + 13
@@ -1045,10 +1053,11 @@ def llr_chart(rows: list[dict[str, str]], now: datetime, theme: Theme, days: int
     if by_slot:
         shares = {i: [c / tests for c in counts] for i, (_, tests, _, counts) in by_slot.items()}
         smooth = {}
-        for i in shares:
+        for i in sorted(shares.keys() | bridged):
             near = [shares[j] for j in range(i - LLR_SMOOTHING_HOURS, i + LLR_SMOOTHING_HOURS + 1)
                     if j in shares]
-            smooth[i] = [sum(col[k] for col in near) / len(near) for k in range(LLR_BINS)]
+            if near:
+                smooth[i] = [sum(col[k] for col in near) / len(near) for k in range(LLR_BINS)]
         peak = max(v for col in smooth.values() for v in col) or 1
         clear = (0, 0, 0, 0)
         pixels = [[clear] * slots for _ in range(LLR_BINS)]
@@ -1086,6 +1095,8 @@ def llr_chart(rows: list[dict[str, str]], now: datetime, theme: Theme, days: int
         snap = by_slot.get(i)
         if snap and snap[2] is not None:
             segment.append(f"{_n(frame.left + (i + 0.5) * slot_w)},{_n(ly(snap[2]))}")
+        elif i in bridged:
+            continue  # a missed run: the line joins the snapshots on either side
         elif segment:
             segments.append(segment)
             segment = []

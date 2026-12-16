@@ -716,6 +716,20 @@ class Charts(unittest.TestCase):
         self.assertIn("Oct 19, 03:00 UTC — 4 SPRT tests, median LLR +0.30", svg)
         ET.fromstring(charts.llr_chart([], NOW, charts.THEMES["light"]))
 
+    def test_llr_chart_gaps(self):
+        # Snapshots at 00:45 and 02:45 (the 01:45 run was missed), then none until 07:45.
+        rows = [{"time": f"2026-10-19T{h:02d}:45:00Z", "tests": "4", "median": "0.3",
+                 "counts": "1 0 0 0 0 0 0 1 1 0 0 0 0 0 0 1"} for h in (0, 2, 7, 8)]
+        captured = []
+        with mock.patch.object(charts, "_png", side_effect=lambda px: captured.append(px) or b""):
+            svg = charts.llr_chart(rows, datetime(2026, 10, 19, 8, 50, tzinfo=UTC),
+                                   charts.THEMES["light"])
+        columns = [any(row[i][3] for row in captured[0]) for i in range(len(captured[0][0]))]
+        # 12 hours from 21:00: blank before the first snapshot and across the 5-hour gap.
+        self.assertEqual(columns, [False] * 3 + [True, True, True] + [False] * 4 + [True, True])
+        # The median runs 00:45-02:45 unbroken and 07:45-08:45 apart: two lines, two halos.
+        self.assertEqual(svg.count("<polyline"), 4)
+
     def test_long_history(self):
         hourly = [make_check(h) for h in range(24 * 20, -1, -1)]
         self.assertTrue(charts.has_long_history(hourly))
