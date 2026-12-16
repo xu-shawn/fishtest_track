@@ -303,6 +303,8 @@ def build_readme(history: History, now: datetime, charts_url: str) -> str:
         lines += ["", f"### Since {start.day} {start:%b %Y}, daily averages"]
         _section(lines, "Cores by test type", "long-types", url, "Stacked area of the daily "
                  "average cores used by each test type.")
+        _section(lines, "Cores by author", "long-authors", url, "Stacked bands of the daily "
+                 "average cores per author, the top 8 labelled.")
         _section(lines, "Tests per author", "long-author-tests", url, "Stacked bands of the daily "
                  "average running tests per author, the top 8 labelled.")
         _section(lines, "Cores contributed by user", "long-contributors", url, "Stacked bands of "
