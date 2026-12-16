@@ -10213,5 +10213,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1b34fc34056ca0b2341fb3,2026-12-16T14:22:22Z,2026-12-10T23:25:48Z,Dubslow,codex/previous-score-aspiration,STC,0,10+0.1,1,0,2,rejected,222688,0.10,0.71,1912.1
 6b21c0f601de54bfcf1199fd,2026-12-16T14:33:13Z,2026-12-15T22:36:38Z,sebastiandrazsky,cyclic-tm-noply,LTC,0,40/10,1,-1.75,0.25,rejected,14880,-6.14,2.70,129.3
 6b215d2201de54bfcf119983,2026-12-16T15:57:08Z,2026-12-15T15:30:42Z,Mineta,test/84eda064/3,STC,0,10+0.1,1,0,2,passed,53376,2.04,1.38,458.3
+6b22bc7a01de54bfcf119af1,2026-12-16T16:29:46Z,2026-12-16T16:29:46Z,bobbypaper,nnue-sparse-affine-loop,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b21403601de54bfcf119978,2026-12-16T16:54:47Z,2026-12-15T13:27:18Z,Gruenerapfel,codex/potential-conversion-a,STC,1,10+0.1,1,0,2,rejected,22464,-3.36,2.22,192.9
 6b1fe5d6f73cf8495f939119,2026-12-16T17:19:16Z,2026-12-14T12:49:26Z,ianfab,sibling_futility,STC,0,10+0.1,1,0,2,rejected,46240,-1.40,1.55,397.0
+6b20311ae9b7fc41a9750605,2026-12-16T17:58:37Z,2026-12-14T18:10:34Z,jimaster,Reduce-depth-if-LMR-near-alpha,STC,0,10+0.1,1,0,2,rejected,41184,-1.63,1.64,353.6
