@@ -10196,3 +10196,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1b60aa34056ca0b2341fd8,2026-12-15T22:14:50Z,2026-12-11T02:32:10Z,sanityeclipse000,simp-iir-followpv-ltc,LTC,0,60+0.6,1,-1.75,0.25,passed,114606,0.36,0.91,5904.5
 6b21c0b201de54bfcf1199fa,2026-12-15T22:35:30Z,2026-12-15T22:35:30Z,sebastiandrazsky,cyclic-tm-noply,LTC,0,40/10,1,0,2,stopped,0,,,0.0
 6b21c9ab01de54bfcf119a1b,2026-12-15T23:25:34Z,2026-12-15T23:13:47Z,CoderProandTester,new-net,STC,1,10+0.1,1,0,2,stopped,32,-237.36,87.07,0.3
+6b21db1201de54bfcf119a30,2026-12-16T00:28:02Z,2026-12-16T00:28:02Z,flamerare,qptable-61863759802a,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b20d7cd01de54bfcf11992a,2026-12-16T02:12:22Z,2026-12-15T06:01:49Z,Mineta,test/84eda064/2,STC,0,10+0.1,1,0,2,passed,34816,2.84,1.71,299.0
