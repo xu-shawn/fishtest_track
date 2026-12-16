@@ -10219,3 +10219,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1cd9939d928429d7ec5703,2026-12-16T18:22:38Z,2026-12-12T05:20:19Z,Fisherman,PackedLookupTbl,STC,0,10+0.1,1,0,2,stopped,116448,-0.04,0.93,999.9
 6b1dbc969d928429d7ec5815,2026-12-16T21:46:37Z,2026-12-12T21:28:54Z,CoderProandTester,search,STC,0,10+0.1,1,0,2,passed,89600,1.47,1.11,769.4
 6b1b1e0634056ca0b2341f9b,2026-12-16T22:39:20Z,2026-12-10T21:47:50Z,CoderProandTester,search-tt-fail-low-depth-cut,STC,0,10+0.1,1,0,2,stopped,91168,-0.00,1.10,782.8
+6b1f0dfef73cf8495f9390a6,2026-12-16T23:12:36Z,2026-12-13T21:28:30Z,feeling4vibes,test/bigger-nonpawn-corrhist-update-for-opp,STC,0,10+0.1,1,0,2,stopped,68576,-0.41,1.27,588.8
