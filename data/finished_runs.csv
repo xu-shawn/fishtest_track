@@ -10210,3 +10210,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b220e0e01de54bfcf119a55,2026-12-16T09:02:20Z,2026-12-16T04:05:34Z,sebastiandrazsky,nodestime-ota,Nodestime,0,600+6,1,0.5,2.5,passed,5908,14.18,3.94,3043.8
 6b1b34fc34056ca0b2341fb3,2026-12-16T14:22:22Z,2026-12-10T23:25:48Z,Dubslow,codex/previous-score-aspiration,STC,0,10+0.1,1,0,2,rejected,222688,0.10,0.71,1912.1
 6b21c0f601de54bfcf1199fd,2026-12-16T14:33:13Z,2026-12-15T22:36:38Z,sebastiandrazsky,cyclic-tm-noply,LTC,0,40/10,1,-1.75,0.25,rejected,14880,-6.14,2.70,129.3
+6b215d2201de54bfcf119983,2026-12-16T15:57:08Z,2026-12-15T15:30:42Z,Mineta,test/84eda064/3,STC,0,10+0.1,1,0,2,passed,53376,2.04,1.38,458.3
