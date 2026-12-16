@@ -10203,3 +10203,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b20a30001de54bfcf1198fa,2026-12-16T04:09:37Z,2026-12-15T02:16:32Z,Mineta,test/84eda064/1,STC,0,10+0.1,1,-1.75,0.25,stopped,20000,-0.54,2.25,171.7
 6b1c81709d928429d7ec569c,2026-12-16T06:22:39Z,2026-12-11T23:04:16Z,tcberkley,codex/quiet-check-see,STC,0,10+0.1,1,0,2,rejected,149440,-0.09,0.86,1283.2
 6b21189a01de54bfcf11995c,2026-12-16T06:37:21Z,2026-12-15T10:38:18Z,ianfab,see_lmr,STC,0,10+0.1,1,0,2,rejected,25728,-2.88,2.08,220.9
+6b1d5a9e9d928429d7ec577a,2026-12-16T07:24:53Z,2026-12-12T14:30:54Z,0x539,mp-sort,STC,0,10+0.1,1,0,2,rejected,100480,-0.38,1.05,862.8
