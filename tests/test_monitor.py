@@ -716,6 +716,19 @@ class Charts(unittest.TestCase):
         self.assertIn("Oct 19, 03:00 UTC — 4 SPRT tests, median LLR +0.30", svg)
         ET.fromstring(charts.llr_chart([], NOW, charts.THEMES["light"]))
 
+    def test_cores_per_test_chart(self):
+        hourly = [{"time": f"2026-10-19T0{h}:17:00Z",
+                   "tests": {"a": 8, "b": 16, "c": 16, "d": 40, "waiting": 0}} for h in range(4)]
+        hourly[-1]["tests"]["e"] = 300  # one big test hardly moves the median
+        svg = charts.cores_per_test_chart(hourly, NOW, charts.THEMES["light"])
+        ET.fromstring(svg)
+        # Last snapshot 8, 16, 16, 40, 300: median 16, quartiles 16 and 40.
+        self.assertIn("5 tests running · median 16 cores · middle half 16–40", svg)
+        # Earlier ones 8, 16, 16, 40: quartiles 14 and 22; the day shows its typical snapshot.
+        self.assertIn("Oct 19: median 16 cores per test, middle half 14–22, about 4 tests running",
+                      svg)
+        ET.fromstring(charts.cores_per_test_chart([], NOW, charts.THEMES["dark"]))
+
     def test_llr_chart_gaps(self):
         # Snapshots at 00:45 and 02:45 (the 01:45 run was missed), then none until 07:45.
         rows = [{"time": f"2026-10-19T{h:02d}:45:00Z", "tests": "4", "median": "0.3",

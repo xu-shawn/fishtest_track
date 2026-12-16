@@ -244,6 +244,9 @@ def build_readme(history: History, now: datetime, charts_url: str) -> str:
     if h.hourly:
         _section(lines, "Cores by test", "tests-trend", url, "Stacked bands of cores per test over "
                  "the last 14 days, one band per test, colored by test type.")
+        _section(lines, "Median cores per test", "cores-per-test", url, "Line of the median cores "
+                 "per running test over the last 14 days, over a band for the middle half of the "
+                 "tests.")
         _section(lines, "Cores by author", "authors-trend", url, "Stacked bands of cores per author "
                  "over the last 14 days, the top 8 authors labelled.")
         _section(lines, "Tests per author", "author-tests-trend", url, "Stacked bands of running "

@@ -922,6 +922,78 @@ def tests_trend_chart(hourly: list[dict], tests_info: dict[str, dict[str, str]],
                        "colored by test type", separator=0)
 
 
+def _cores_text(v: float) -> str:
+    return f"{v:,.1f}".removesuffix(".0")
+
+
+def cores_per_test_chart(hourly: list[dict], now: datetime, theme: Theme, days: int = 14,
+                         max_gap: timedelta = MAX_GAP) -> str:
+    """The median cores per running test in each snapshot, as a line over a band from the
+    25th to the 75th percentile: the middle half of the tests."""
+    points = []  # (time, (25th percentile, median, 75th percentile), tests running)
+    for row in hourly:
+        cores = sorted(v for v in row.get("tests", {}).values() if v > 0)
+        if cores:
+            q1, _, q3 = (statistics.quantiles(cores, n=4, method="inclusive") if len(cores) > 1
+                         else [cores[0]] * 3)
+            points.append((parse_iso(row["time"]), (q1, statistics.median(cores), q3), len(cores)))
+    times = [t for t, _, _ in points]
+    t1 = max([now, *times])
+    t0 = min(max(t1 - timedelta(days=days), min(times, default=t1)), t1 - timedelta(hours=12))
+    points = [p for p in points if p[0] >= t0]
+
+    color = theme.ink2  # one neutral series; hue is reserved for test types
+    header_y = PAD + 13
+    body = [
+        f'<rect x="{PAD}" y="{header_y - 9}" width="10" height="10" rx="2" fill="{color}" '
+        f'fill-opacity="0.2"/>',
+        _text(PAD + 16, header_y, "Middle half of tests", theme.ink2, 12),
+    ]
+    x = PAD + 16 + text_width("Middle half of tests", 12) + 18
+    body += [_line(x, header_y - 4, x + 14, header_y - 4, color, 2),
+             _text(x + 20, header_y, "Median", theme.ink2, 12)]
+    if points:
+        (q1, median, q3), tests = points[-1][1], points[-1][2]
+        body.append(_text(WIDTH - PAD, header_y, f"{tests} tests running · median "
+                          f"{_cores_text(median)} cores · middle half {_cores_text(q1)}–"
+                          f"{_cores_text(q3)}", theme.ink, 13, 600, "end"))
+
+    ticks = nice_ticks(max((q[2] for _, q, _ in points), default=0), integer=True)
+    frame = Frame(PAD + 44, WIDTH - PAD - 8, header_y + 24, header_y + 24 + 200, t0, t1, ticks[-1])
+    body += _frame(theme, frame, ticks, compact, PAD, WIDTH - PAD, [])
+    for seg in _segments([(t, q) for t, q, _ in points], max_gap):
+        if len(seg) == 1:
+            body.append(f'<circle cx="{_n(frame.x(seg[0][0]))}" cy="{_n(frame.y(seg[0][1][1]))}" '
+                        f'r="2.5" fill="{color}"/>')
+            continue
+        upper = " ".join(f"{_n(frame.x(t))},{_n(frame.y(q[2]))}" for t, q in seg)
+        lower = " ".join(f"{_n(frame.x(t))},{_n(frame.y(q[0]))}" for t, q in reversed(seg))
+        body.append(f'<path d="M{upper} L{lower} Z" fill="{color}" fill-opacity="0.2"/>')
+        line = " ".join(f"{_n(frame.x(t))},{_n(frame.y(q[1]))}" for t, q in seg)
+        body.append(f'<polyline points="{line}" fill="none" stroke="{color}" stroke-width="2" '
+                    f'stroke-linejoin="round" stroke-linecap="round"/>')
+    if points:
+        t, q, _ = points[-1]
+        body.append(f'<circle cx="{_n(frame.x(t))}" cy="{_n(frame.y(q[1]))}" r="4" fill="{color}" '
+                    f'stroke="{theme.surface}" stroke-width="2"/>')
+    # Tooltips per day: a snapshot is too narrow to hover at this width.
+    by_day: dict[date, list] = defaultdict(list)
+    for t, q, tests in points:
+        by_day[t.date()].append((q, tests))
+    for day, snaps in sorted(by_day.items()):
+        midnight = datetime.combine(day, datetime.min.time(), UTC)
+        day_start, day_end = max(t0, midnight), min(t1, midnight + timedelta(days=1))
+        typical = [statistics.median(q[k] for q, _ in snaps) for k in range(3)]
+        tip = (f"{day:%b} {day.day}: median {_cores_text(typical[1])} cores per test, middle half "
+               f"{_cores_text(typical[0])}–{_cores_text(typical[2])}, about "
+               f"{statistics.median(n for _, n in snaps):.0f} tests running")
+        body.append(_hit(frame.x(day_start), frame.top, frame.x(day_end) - frame.x(day_start),
+                         frame.bottom - frame.top, tip))
+    label = (f"Median cores per running test over the last {days} days, over a band for the "
+             "middle half of the tests")
+    return _doc(WIDTH, frame.bottom + 24 + PAD, theme, label, body)
+
+
 # ---------------------------------------------------------------- long-range daily averages
 
 LONG_HISTORY = timedelta(days=14)  # show daily-average charts once history is longer than this
@@ -1867,6 +1939,7 @@ def render_all(history: History, now: datetime) -> dict[str, str]:
             files[f"weekly-{name}-{mode}.svg"] = weekly_finished_chart(h.finished, now, theme,
                                                                        kind=kind)
         files[f"tests-trend-{mode}.svg"] = tests_trend_chart(h.hourly, info, now, theme)
+        files[f"cores-per-test-{mode}.svg"] = cores_per_test_chart(h.hourly, now, theme)
         files[f"authors-trend-{mode}.svg"] = entity_trend_chart(
             authors_cores, hourly_times, now, theme, days=14, max_gap=MAX_GAP, what="authors",
             unit="cores", label="Cores per author over the last 14 days")
