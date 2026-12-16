@@ -10217,3 +10217,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b21403601de54bfcf119978,2026-12-16T16:54:47Z,2026-12-15T13:27:18Z,Gruenerapfel,codex/potential-conversion-a,STC,1,10+0.1,1,0,2,rejected,22464,-3.36,2.22,192.9
 6b1fe5d6f73cf8495f939119,2026-12-16T17:19:16Z,2026-12-14T12:49:26Z,ianfab,sibling_futility,STC,0,10+0.1,1,0,2,rejected,46240,-1.40,1.55,397.0
 6b20311ae9b7fc41a9750605,2026-12-16T17:58:37Z,2026-12-14T18:10:34Z,jimaster,Reduce-depth-if-LMR-near-alpha,STC,0,10+0.1,1,0,2,rejected,41184,-1.63,1.64,353.6
+6b1cd9939d928429d7ec5703,2026-12-16T18:22:38Z,2026-12-12T05:20:19Z,Fisherman,PackedLookupTbl,STC,0,10+0.1,1,0,2,stopped,116448,-0.04,0.93,999.9
