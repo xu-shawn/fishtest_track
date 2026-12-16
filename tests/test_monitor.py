@@ -742,11 +742,11 @@ class Charts(unittest.TestCase):
             {"date": "2026-10-18", "kind": "author", "name": "a", "core_hours": "2400.0",
              "count_hours": "48.0"}])
         files = charts.render_all(history, NOW)
-        for name in ("long-types", "long-activity", "long-authors", "long-author-tests",
-                     "long-contributors"):
+        for name in ("long-types", "long-activity", "long-author-tests", "long-contributors"):
             ET.fromstring(files[f"{name}-dark.svg"])
-        # Oct 18: 2,400 core-hours over 24 covered hours = 100 cores; nothing today.
-        self.assertIn("a: 0 cores now, peak 100", files["long-authors-light.svg"])
+        self.assertNotIn("long-authors-light.svg", files)  # average cores per author: dropped
+        # Oct 18: 48 test-hours over 24 covered hours = 2 tests; nothing today.
+        self.assertIn("a: 0 tests now, peak 2", files["long-author-tests-light.svg"])
 
     def test_pending_hours_scale_ignores_reconnects(self):
         # During a restart fishtest divides the whole queue by the few cores already back.

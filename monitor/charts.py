@@ -1839,7 +1839,6 @@ def render_all(history: History, now: datetime) -> dict[str, str]:
     if long:
         days = daily_means(h.checks)
         day_times = [c.time for c in days]
-        long_authors = _daily_series(h.daily, h.checks, "author", "core_hours")
         long_tests = _daily_series(h.daily, h.checks, "author", "count_hours")
         long_contributors = _daily_series(h.daily, h.checks, "contributor", "core_hours")
         long_contributors_mnps = _daily_series(h.daily, h.checks, "contributor", "mnps_hours",
@@ -1899,9 +1898,6 @@ def render_all(history: History, now: datetime) -> dict[str, str]:
         if long:
             files[f"long-types-{mode}.svg"] = types_chart(days, now, theme, 365, DAILY_GAP)
             files[f"long-activity-{mode}.svg"] = activity_chart(days, now, theme, 365, DAILY_GAP)
-            files[f"long-authors-{mode}.svg"] = entity_trend_chart(
-                long_authors, day_times, now, theme, days=365, max_gap=DAILY_GAP, what="authors",
-                unit="cores", label="Average cores per author per day")
             files[f"long-author-tests-{mode}.svg"] = entity_trend_chart(
                 long_tests, day_times, now, theme, days=365, max_gap=DAILY_GAP, what="authors",
                 unit="tests", label="Average running tests per author per day", integer=False)
