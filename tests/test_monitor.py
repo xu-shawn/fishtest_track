@@ -1,4 +1,8 @@
 import gzip
+import hashlib
+import json
+import os
+import subprocess
 import tempfile
 import unittest
 import urllib.error
@@ -301,7 +305,17 @@ CHALLENGE_PAGE = """<title>Checking your browser</title><script>(function(){
   var slot="82980",cap=4294967296;"""
 
 
+def sha(text):
+    return hashlib.sha256(text.encode()).digest()
+
+
 class Machines(unittest.TestCase):
+    def setUp(self):
+        # The machines page, as read without an API token; hashlib solves its 8-bit checks.
+        self.enterContext(mock.patch.dict(os.environ))
+        os.environ.pop(fishtest.TOKEN_VARIABLE, None)
+        self.enterContext(mock.patch.object(machines, "native_solver", return_value=None))
+
     def test_parse(self):
         workers = machines.parse_workers(MACHINES_PAGE)
         self.assertEqual([(w.username, w.cores, w.run, w.arch, w.compiler) for w in workers],
@@ -434,6 +448,190 @@ class Machines(unittest.TestCase):
             self.assertIsNone(check.contributors)
             self.assertEqual(len(store.read_rows(data, store.ACTIVE_FILE)), 1)
             self.assertFalse((data / store.WORKERS_FILE).exists())
+
+
+class Solver(unittest.TestCase):
+    def test_hashlib_scan(self):
+        challenge = "cd" * 32
+        # From 1000 up, runs of 1000 nonces share their leading digits; the scan must find
+        # what hashing every nonce finds, including nothing.
+        for start, count in ((0, 3000), (990, 30), (999, 2), (123456, 5000), (5, 3)):
+            expected = next((n for n in range(start, start + count)
+                             if machines._meets(sha(f"{challenge}:{n}"), 8)), None)
+            self.assertEqual(machines._scan((challenge, 8, start, count)), expected, (start, count))
+
+    def test_hashlib_solve(self):
+        for cpus in (1, 2):  # in this process, and in a pool
+            with mock.patch.object(machines, "native_solver", return_value=None), \
+                    mock.patch.object(machines, "_cpus", return_value=cpus):
+                nonce, solver = machines.solve_with("ef" * 32, 12, 1 << 32)
+            self.assertEqual(solver, "hashlib")
+            self.assertTrue(machines._meets(sha(f"{'ef' * 32}:{nonce}"), 12))
+        with mock.patch.object(machines, "native_solver", return_value=None), \
+                mock.patch.object(machines, "_cpus", return_value=1):
+            with self.assertRaisesRegex(fishtest.FetchError, "no solution"):
+                machines.solve_with("ab" * 32, 30, 50)
+        with self.assertRaisesRegex(fishtest.FetchError, "unsupported"):
+            machines.solve_with("ab" * 32, 65, 50)
+
+    def test_native(self):
+        with tempfile.TemporaryDirectory() as tmp, \
+                mock.patch.dict(os.environ, {"XDG_CACHE_HOME": tmp}):
+            machines.native_solver.cache_clear()
+            self.addCleanup(machines.native_solver.cache_clear)
+            binary = machines.native_solver()
+            if binary is None:
+                self.skipTest("no C compiler")
+            self.assertEqual(binary.parent, Path(tmp) / "fishtest_track")
+            # The nonce's digits in the first block after the challenge's whole blocks, or
+            # running into a second one; with the SHA extensions and without.
+            for length in (64, 10, 60, 120):
+                challenge = ("0123456789abcdef" * 8)[:length]
+                for portable in ("0", "1"):
+                    with mock.patch.dict(os.environ, {"POW_PORTABLE": portable}):
+                        nonce = machines._solve_native(binary, challenge, 14, 1 << 32, 60)
+                    self.assertTrue(machines._meets(sha(f"{challenge}:{nonce}"), 14),
+                                    (length, portable))
+            with mock.patch.object(machines, "_cpus", return_value=1):
+                # One thread scans in order, so it finds the smallest answer.
+                smallest = next(n for n in range(10 ** 6)
+                                if machines._meets(sha(f"{'ab' * 32}:{n}"), 10))
+                self.assertEqual(machines._solve_native(binary, "ab" * 32, 10, 1 << 32, 60),
+                                 smallest)
+            with self.assertRaisesRegex(fishtest.FetchError, "no solution"):
+                machines._solve_native(binary, "ab" * 32, 30, 50, 60)
+            self.assertEqual(machines.solve_with("ab" * 32, 10, 1 << 32)[1], "pow.c")
+
+    def test_bad_native_answer_falls_back(self):
+        challenge = "ab" * 32
+        wrong = next(n for n in range(100) if not machines._meets(sha(f"{challenge}:{n}"), 12))
+        answers = [subprocess.CompletedProcess([], 0, stdout=f"{wrong}\n", stderr=""),
+                   subprocess.CompletedProcess([], 139, stdout="", stderr="")]  # crashed
+        for answer in answers:
+            with mock.patch.object(machines, "native_solver", return_value=Path("/x/pow")), \
+                    mock.patch.object(machines, "_cpus", return_value=1), \
+                    mock.patch("subprocess.run", return_value=answer):
+                nonce, solver = machines.solve_with(challenge, 12, 1 << 32)
+            self.assertEqual(solver, "hashlib")
+            self.assertTrue(machines._meets(sha(f"{challenge}:{nonce}"), 12))
+
+    def test_no_compiler(self):
+        with tempfile.TemporaryDirectory() as tmp, \
+                mock.patch.dict(os.environ, {"XDG_CACHE_HOME": tmp, "CC": ""}), \
+                mock.patch("shutil.which", return_value=None):
+            machines.native_solver.cache_clear()
+            self.addCleanup(machines.native_solver.cache_clear)
+            self.assertIsNone(machines.native_solver())
+
+
+MCP_WORKERS = [
+    {"name": "alice-16cores-7305a1c0", "username": "alice", "country_code": "US", "cores": 16,
+     "nps": 1490000.0, "arch": "x86-64-avx2", "compiler": "g++", "compiler_version": "14.2.0",
+     "run_id": "6ad54e36733e627f7058c7b2", "task_id": 158},
+    {"name": "bob-8cores-bdbcd8e1", "username": "bob", "cores": 8, "nps": 0,
+     "arch": "x86-64-bmi2", "compiler_version": "15.1.0",  # no compiler: g++, as on the page
+     "run_id": "6ad43985733e627f7058c6c8", "task_id": 85},
+    # alice's worker again, on another task: counted once
+    {"name": "alice-16cores-7305a1c0", "username": "alice", "cores": 16, "nps": 1490000.0,
+     "arch": "x86-64-avx2", "compiler": "g++", "compiler_version": "14.2.0",
+     "run_id": "6ad54e36733e627f7058c7b2", "task_id": 159},
+]
+
+
+def mcp_reply(data, structured=True):
+    result = {"content": [{"type": "text", "text": json.dumps(data)}], "isError": False}
+    if structured:
+        result["structuredContent"] = data
+    return json.dumps({"jsonrpc": "2.0", "id": 1, "result": result}).encode()
+
+
+class Mcp(unittest.TestCase):
+    def setUp(self):
+        self.enterContext(mock.patch.dict(os.environ, {fishtest.TOKEN_VARIABLE: "fst_test"}))
+        self.enterContext(mock.patch.object(machines, "MCP_RETRY_DELAY", 0))
+
+    def test_token_only_goes_to_the_api(self):
+        sent = []
+
+        def urlopen(request, timeout):
+            sent.append((request.full_url.removeprefix(fishtest.BASE_URL), request.get_method(),
+                         request.get_header("Authorization")))
+            return FakeReply(b"{}", {})
+
+        with mock.patch("urllib.request.urlopen", side_effect=urlopen):
+            fishtest.fetch("/api/active_runs")
+            fishtest.fetch("/tests/machines")
+            fishtest.fetch("/mcp", data=b"{}")
+        self.assertEqual(sent, [("/api/active_runs", "GET", "Bearer fst_test"),
+                                ("/tests/machines", "GET", None),
+                                ("/mcp", "POST", "Bearer fst_test")])
+        refused = urllib.error.HTTPError("u", 401, "Unauthorized", {}, None)
+        with mock.patch("urllib.request.urlopen", side_effect=refused):
+            with self.assertRaisesRegex(fishtest.FetchError, "token refused"):
+                fishtest.fetch("/api/finished_runs?page=2")
+
+    def test_call_tool(self):
+        data = {"page": 1, "total": 0, "cores": 0, "workers": []}
+        with mock.patch.object(fishtest, "fetch", return_value=(mcp_reply(data), {}, 0.1)) as fetch:
+            self.assertEqual(fishtest.call_tool("list_active_workers", {"page": 1}), data)
+        request = json.loads(fetch.call_args.kwargs["data"])
+        self.assertEqual((request["method"], request["params"]),
+                         ("tools/call", {"name": "list_active_workers", "arguments": {"page": 1}}))
+        stream = b"event: message\ndata: " + mcp_reply(data) + b"\n\n"
+        for body, headers in ((mcp_reply(data, structured=False), {}),
+                              (stream, {"Content-Type": "text/event-stream"})):
+            with mock.patch.object(fishtest, "fetch", return_value=(body, headers, 0.1)):
+                self.assertEqual(fishtest.call_tool("x", {}), data)
+        tool_error = json.dumps({"jsonrpc": "2.0", "id": 1, "result": {
+            "content": [{"type": "text", "text": "page out of range"}], "isError": True}}).encode()
+        rpc_error = json.dumps({"jsonrpc": "2.0", "id": 1,
+                                "error": {"code": -32602, "message": "Unknown tool"}}).encode()
+        for body, message in ((tool_error, "page out of range"), (rpc_error, "Unknown tool"),
+                              (b"<html>", "not JSON")):
+            with mock.patch.object(fishtest, "fetch", return_value=(body, {}, 0.1)):
+                with self.assertRaisesRegex(fishtest.FetchError, message):
+                    fishtest.call_tool("x", {})
+        with mock.patch.dict(os.environ, {fishtest.TOKEN_VARIABLE: " "}):
+            with self.assertRaisesRegex(fishtest.FetchError, "no API token"):
+                fishtest.call_tool("x", {})
+
+    def test_workers(self):
+        reply = {"page": 1, "total": 3, "cores": 40, "workers": MCP_WORKERS}
+        with mock.patch.object(machines, "call_tool", return_value=reply), \
+                mock.patch.object(machines, "_page") as page:
+            workers = machines.fetch_workers()
+        page.assert_not_called()
+        self.assertEqual([(w.username, w.cores, w.run, w.arch, w.compiler) for w in workers],
+                         [("alice", 16, "6ad54e36733e627f7058c7b2", "x86-64-avx2", "g++ 14.2.0"),
+                          ("bob", 8, "6ad43985733e627f7058c6c8", "x86-64-bmi2", "g++ 15.1.0")])
+        self.assertAlmostEqual(workers[0].mnps, 23.84)  # cores x MNps per core, as on the page
+        self.assertIsNone(workers[1].mnps)  # not measured yet
+        with self.assertRaisesRegex(fishtest.FetchError, "unexpected worker row"):
+            machines.worker_from_mcp({"name": "x"})
+
+    def test_rows_moving_between_pages(self):
+        rows = [dict(MCP_WORKERS[0], name=f"w{i}", task_id=i) for i in range(150)]
+        # The first read's second page starts with a row already read and misses the last one.
+        moved = rows[:100] + rows[99:149]
+        reads = [moved[:100], moved[100:], rows[:100], rows[100:]]
+        pages = []
+
+        def call_tool(name, arguments):
+            pages.append(arguments["page"])
+            return {"page": arguments["page"], "total": 150, "cores": 0, "workers": reads.pop(0)}
+
+        with mock.patch.object(machines, "call_tool", side_effect=call_tool):
+            self.assertEqual(len(machines.fetch_workers_mcp()), 150)
+        self.assertEqual(pages, [1, 2, 1, 2])
+
+    def test_falls_back_to_the_page(self):
+        refused = fishtest.FetchError("HTTP 401 (API token refused)")
+        with mock.patch.object(machines, "call_tool", side_effect=refused) as call_tool, \
+                mock.patch.object(machines, "native_solver", return_value=None), \
+                mock.patch.object(machines, "_page", side_effect=[CHALLENGE_PAGE, MACHINES_PAGE]):
+            workers = machines.fetch_workers()
+        self.assertEqual(call_tool.call_count, 2)  # retried once
+        self.assertEqual([w.username for w in workers], ["alice", "bob"])
 
 
 class Storage(unittest.TestCase):
@@ -625,8 +823,8 @@ class Charts(unittest.TestCase):
         checks = [make_check(h, cores_ltc=600 if h < 24 * 5 else 300) for h in range(24 * 17, -1, -1)]
         svg = charts.weekly_types_chart(checks, NOW, theme)
         ET.fromstring(svg)
-        self.assertEqual(svg.count("hourly snapshots —"), 4)  # Oct 2 (a Friday) to Oct 19: 4 weeks
-        self.assertIn("Week of Oct 19 (so far): 1,900 cores on average from 5 hourly snapshots", svg)
+        self.assertEqual(svg.count("snapshots —"), 4)  # Oct 2 (a Friday) to Oct 19: 4 weeks
+        self.assertIn("Week of Oct 19 (so far): 1,900 cores on average from 5 snapshots", svg)
         self.assertIn("1,900 cores on average this week", svg)
         ET.fromstring(charts.weekly_types_chart([], NOW, theme))
 

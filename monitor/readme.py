@@ -284,7 +284,7 @@ def build_readme(history: History, now: datetime, charts_url: str) -> str:
              "tests finished each week ran, from submission to finish on a log scale from 15 "
              "minutes to 6 weeks, with the weekly median as a line.")
     _section(lines, "Average cores per week by test type", "weekly-types", url, "Stacked columns "
-             "of the average cores each test type used per week, measured from the hourly snapshots.")
+             "of the average cores each test type used per week, measured from the snapshots.")
     if any(r["kind"] == "arch" for r in h.daily):
         _section(lines, "Cores by architecture", "yearly-arch", url, "Stacked bands of the "
                  "average cores per week by worker architecture over the last year.")

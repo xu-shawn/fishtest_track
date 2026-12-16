@@ -9,7 +9,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
-CHECKS_FILE = "checks.csv"  # one row per hourly check
+CHECKS_FILE = "checks.csv"  # one row per check
 ACTIVE_FILE = "active_runs.csv"  # unfinished tests at the latest successful check
 FINISHED_FILE = "finished_runs.csv"  # one row per finished test
 WORKERS_FILE = "workers.csv"  # active workers at the latest run: owner, cores, test
@@ -32,7 +32,7 @@ def parse_iso(value: str) -> datetime:
 
 @dataclass
 class Check:
-    """One hourly check. Everything but time/status/reason is None if the API was down."""
+    """One check. Everything but time/status/reason is None if the API was down."""
 
     time: datetime
     status: str  # up | down

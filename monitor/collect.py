@@ -1,4 +1,4 @@
-"""Take one hourly snapshot of fishtest and add it to the history in data/."""
+"""Take one snapshot of fishtest and add it to the history in data/."""
 
 from __future__ import annotations
 
@@ -44,7 +44,7 @@ from .store import (
     write_rows,
 )
 
-HOURLY_RETENTION = timedelta(days=15)  # the hourly breakdown only feeds the 14-day charts
+HOURLY_RETENTION = timedelta(days=15)  # the per-snapshot breakdown only feeds the 14-day charts
 
 # On the first run, fetch enough finished tests to fill the 30-day charts.
 BACKFILL_DAYS = 35
@@ -178,7 +178,7 @@ def update_finished(data_dir: Path, now: datetime) -> int:
         if min(parse_time(r["last_updated"]) for r in runs) <= newest_known:
             break
 
-    # Oldest first, so each hour's new tests land at the end of the file.
+    # Oldest first, so each run's new tests land at the end of the file.
     rows = sorted(known.values(), key=lambda r: (r["finished"], r["id"]))
     write_rows(data_dir, FINISHED_FILE, FINISHED_FIELDS, rows)
     return added

@@ -524,7 +524,7 @@ def _type_stack(theme: Theme, points: list[tuple[datetime, list[int] | None]], t
 
 def types_chart(checks: list[Check], now: datetime, theme: Theme, days: int = 14,
                 max_gap: timedelta = MAX_GAP) -> str:
-    """Cores by test type, from the hourly checks."""
+    """Cores by test type, from the checks."""
     t0, t1 = _window(checks, now, days)
     points = [(c.time, [getattr(c, a) or 0 for a in _TYPE_ATTRS] if c.has_data else None)
               for c in checks if c.time >= t0]
@@ -1488,7 +1488,7 @@ def weekly_finished_chart(finished: dict[str, dict[str, str]], now: datetime, th
 
 
 def weekly_types_chart(checks: list[Check], now: datetime, theme: Theme, weeks: int = 52) -> str:
-    """Average cores per week by test type, measured from the hourly snapshots."""
+    """Average cores per week by test type, measured from the snapshots."""
     by_week: dict[date, list[Check]] = defaultdict(list)
     for c in checks:
         if c.has_data and c.cores_stc is not None:  # snapshots without a type split are skipped
@@ -1513,13 +1513,13 @@ def weekly_types_chart(checks: list[Check], now: datetime, theme: Theme, weeks: 
         partial = w == this_week
         split = ", ".join(f"{avg[k]:,.0f} {TEST_TYPES[k]}" for k in range(_N) if avg[k] >= 0.5)
         tip = (f"Week of {w:%b} {w.day}{' (so far)' if partial else ''}: {sum(avg):,.0f} cores on "
-               f"average from {snaps} hourly snapshots — {split}" if snaps
+               f"average from {snaps} snapshots — {split}" if snaps
                else f"Week of {w:%b} {w.day}: no snapshots")
         columns.append(Column(_week_label(week_list, i), avg, tip, partial))
     top = header_y + 24
     colors = [theme.types[k] for k in range(_N)]
     body += _columns(theme, colors, columns, PAD + 44, WIDTH - PAD, top, top + 200)
-    label = f"Average cores per week by test type over {len(week_list)} weeks, from hourly snapshots"
+    label = f"Average cores per week by test type over {len(week_list)} weeks, from snapshots"
     return _doc(WIDTH, top + 200 + 24 + PAD, theme, label, body)
 
 

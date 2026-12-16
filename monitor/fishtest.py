@@ -25,7 +25,13 @@ from statistics import NormalDist
 
 BASE_URL = "https://tests.stockfishchess.org"
 REPO = os.environ.get("GITHUB_REPOSITORY", "xu-shawn/fishtest_track")
-USER_AGENT = f"fishtest_track/1.0 (hourly status report; +https://github.com/{REPO})"
+USER_AGENT = f"fishtest_track/1.1 (status report; +https://github.com/{REPO})"
+# A fishtest API token, made on the /user page; the read scope is enough. It lets the
+# finished-runs API go past page 1 and opens the MCP endpoint, which lists the workers
+# without the machines page's proof-of-work check.
+TOKEN_VARIABLE = "FISHTEST_API_TOKEN"
+MCP_PATH = "/mcp"
+MCP_PROTOCOL_VERSION = "2025-06-18"
 
 TEST_TYPES = ("STC", "LTC", "VLTC", "VVLTC", "SMP", "Progtest", "Nodestime", "SPSA")
 # Column in data/checks.csv holding the cores used by each test type.
@@ -51,18 +57,34 @@ class Response:
     server_time: datetime
 
 
-def fetch(path: str, timeout: float = 30, cookie: str | None = None) -> tuple[bytes, dict, float]:
-    """GET a fishtest URL; returns the (decompressed) body, headers and latency."""
-    headers = {"User-Agent": USER_AGENT, "Accept-Encoding": "gzip"}
+def api_token() -> str | None:
+    return os.environ.get(TOKEN_VARIABLE, "").strip() or None
+
+
+def fetch(path: str, timeout: float = 30, cookie: str | None = None, data: bytes | None = None,
+          headers: dict[str, str] | None = None) -> tuple[bytes, dict, float]:
+    """GET a fishtest URL, or POST `data` to it; returns the (decompressed) body, headers and
+    latency. Requests to the API and the MCP endpoint carry the API token when one is set;
+    web pages do not take it, so they are never sent it."""
+    token = api_token() if path.startswith(("/api/", MCP_PATH)) else None
+    headers = {"User-Agent": USER_AGENT, "Accept-Encoding": "gzip", **(headers or {})}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
     if cookie:
         headers["Cookie"] = cookie
+    if data is not None:
+        headers.setdefault("Content-Type", "application/json")
     start = time.monotonic()
     try:
-        with urllib.request.urlopen(urllib.request.Request(BASE_URL + path, headers=headers),
+        with urllib.request.urlopen(urllib.request.Request(BASE_URL + path, data=data,
+                                                           headers=headers),
                                     timeout=timeout) as reply:
             body = reply.read()
             reply_headers = reply.headers
     except urllib.error.HTTPError as e:
+        if e.code == 401:
+            raise FetchError("HTTP 401 (API token refused)" if token else
+                             f"HTTP 401 (needs an API token: set {TOKEN_VARIABLE})") from e
         raise FetchError(f"HTTP {e.code}") from e
     except urllib.error.URLError as e:
         if isinstance(e.reason, TimeoutError):
@@ -95,7 +117,7 @@ def fetch_json(path: str, timeout: float = 30) -> Response:
 
 
 def fetch_json_with_retries(path: str, delays: tuple[float, ...] = (15, 45)) -> Response:
-    """Retry so that a single network blip does not cost an hour of data."""
+    """Retry so that a single network blip does not cost a snapshot."""
     error = FetchError("not attempted")
     for delay in (0, *delays):
         time.sleep(delay)
@@ -104,6 +126,48 @@ def fetch_json_with_retries(path: str, delays: tuple[float, ...] = (15, 45)) -> 
         except FetchError as e:
             error = e
     raise FetchError(f"{error} ({len(delays) + 1} attempts)")
+
+
+def call_tool(name: str, arguments: dict, timeout: float = 60) -> dict:
+    """Call a tool of fishtest's MCP endpoint and return its structured result. The
+    endpoint is stateless, so each call is a single POST; it needs the API token."""
+    if not api_token():
+        raise FetchError(f"no API token ({TOKEN_VARIABLE} is not set)")
+    request = {"jsonrpc": "2.0", "id": 1, "method": "tools/call",
+               "params": {"name": name, "arguments": arguments}}
+    body, headers, _ = fetch(MCP_PATH, timeout, data=json.dumps(request).encode(), headers={
+        "Accept": "application/json, text/event-stream",
+        "MCP-Protocol-Version": MCP_PROTOCOL_VERSION,
+    })
+    if "text/event-stream" in (headers.get("Content-Type") or ""):
+        events = [line[5:].strip() for line in body.decode("utf-8", "replace").splitlines()
+                  if line.startswith("data:")]
+        body = events[-1].encode() if events else b""
+    try:
+        reply = json.loads(body)
+    except ValueError as e:
+        raise FetchError("MCP reply was not JSON") from e
+    if not isinstance(reply, dict):
+        raise FetchError("unexpected MCP reply")
+    if "error" in reply:
+        error = reply["error"]
+        raise FetchError(f"MCP error: {error.get('message') if isinstance(error, dict) else error}")
+    result = reply.get("result")
+    if not isinstance(result, dict):
+        raise FetchError("MCP reply has no result")
+    content = [c for c in result.get("content") or [] if isinstance(c, dict)]
+    if result.get("isError"):
+        text = " ".join(str(c.get("text", "")) for c in content)
+        raise FetchError(f"MCP tool {name} failed: {text[:200]}")
+    data = result.get("structuredContent")
+    if data is None:  # a server that only sends the JSON as text
+        try:
+            data = json.loads(content[0]["text"])
+        except (IndexError, KeyError, TypeError, ValueError) as e:
+            raise FetchError(f"MCP tool {name} returned no data") from e
+    if not isinstance(data, dict):
+        raise FetchError(f"unexpected result from MCP tool {name}")
+    return data
 
 
 def parse_time(value: str) -> datetime:
