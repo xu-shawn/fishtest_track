@@ -10199,6 +10199,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b21db1201de54bfcf119a30,2026-12-16T00:28:02Z,2026-12-16T00:28:02Z,flamerare,qptable-61863759802a,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b20d7cd01de54bfcf11992a,2026-12-16T02:12:22Z,2026-12-15T06:01:49Z,Mineta,test/84eda064/2,STC,0,10+0.1,1,0,2,passed,34816,2.84,1.71,299.0
 6b21f47c01de54bfcf119a3c,2026-12-16T02:16:28Z,2026-12-16T02:16:28Z,Fisherman,84eda064146c63fa3b75464ad423d6bffce4d659,STC,1,10+0.1,1,,,stopped,0,,,0.0
+6b21f6b101de54bfcf119a45,2026-12-16T02:25:53Z,2026-12-16T02:25:53Z,Fisherman,Contempt,STC,1,10+0.1,1,,,stopped,0,,,0.0
 6b220a8e01de54bfcf119a4f,2026-12-16T03:50:38Z,2026-12-16T03:50:38Z,Fisherman,SearchQsearch,STC,1,10+0.1,1,-1.75,0.25,stopped,0,,,0.0
 6b21f8a101de54bfcf119a49,2026-12-16T03:59:56Z,2026-12-16T02:34:09Z,sebastiandrazsky,nodestime-ota,Nodestime,0,100+1,1,0,2,passed,3332,26.43,5.65,286.1
 6b20a30001de54bfcf1198fa,2026-12-16T04:09:37Z,2026-12-15T02:16:32Z,Mineta,test/84eda064/1,STC,0,10+0.1,1,-1.75,0.25,stopped,20000,-0.54,2.25,171.7
