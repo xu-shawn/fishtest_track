@@ -10224,3 +10224,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1dd2ba9d928429d7ec582f,2026-12-16T23:52:00Z,2026-12-12T23:03:22Z,WilliamSaysHi,lmr-last-square-cut,STC,0,10+0.1,1,0,2,rejected,90304,-0.47,1.11,775.4
 6b1d18429d928429d7ec572a,2026-12-17T01:00:40Z,2026-12-12T09:47:46Z,Vizvezdenec,depthRedMA2,STC,0,10+0.1,1,0,2,rejected,106912,-0.32,1.03,918.0
 6b213ca901de54bfcf11996e,2026-12-17T01:03:00Z,2026-12-15T13:12:09Z,anurag2801,major-correction-history,STC,0,10+0.1,1,0,2,rejected,32672,-2.16,1.84,280.5
+6b1e87129d928429d7ec58ce,2026-12-17T04:01:04Z,2026-12-13T11:52:50Z,Vizvezdenec,refutedTtMoves1,STC,0,10+0.1,1,0,2,rejected,89760,-0.46,1.08,770.7
