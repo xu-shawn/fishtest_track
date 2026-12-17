@@ -10245,3 +10245,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1eff47f73cf8495f93909b,2026-12-17T21:31:28Z,2026-12-13T20:25:43Z,Disservin,search-cleanup,STC,0,10+0.1,1,-1.75,0.25,passed,123840,0.31,0.89,1063.4
 6b231bc501de54bfcf119b42,2026-12-17T21:56:29Z,2026-12-16T23:16:21Z,feeling4vibes,test/higher-rfp-margin-if-there-are-threats,STC,0,10+0.1,1,0,2,stopped,21792,-3.24,2.26,187.1
 6b1edb32f73cf8495f93907b,2026-12-17T22:08:22Z,2026-12-13T17:51:46Z,Gruenerapfel,codex/previous-score-only,STC,0,10+0.1,1,-1.75,0.25,passed,117184,0.38,0.97,1006.2
+6b1fc61df73cf8495f939109,2026-12-17T23:05:44Z,2026-12-14T10:34:05Z,ianfab,qscorr,STC,0,10+0.1,1,0,2,rejected,85856,-0.51,1.13,737.2
