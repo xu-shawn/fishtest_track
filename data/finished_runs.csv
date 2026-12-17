@@ -10229,3 +10229,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2228d901de54bfcf119a65,2026-12-17T07:53:22Z,2026-12-16T05:59:53Z,shawnxu,test1797,STC,1,10+0.1,1,0,2,rejected,102784,-0.36,1.04,882.6
 6b22e0b801de54bfcf119b12,2026-12-17T09:28:22Z,2026-12-16T19:04:24Z,tobi437a,e3b-cont-corr-hist-ply3,STC,0,10+0.1,1,0.5,2.5,stopped,18688,-2.62,2.45,160.5
 6b1f5a67f73cf8495f9390bf,2026-12-17T09:32:05Z,2026-12-14T02:54:31Z,shawnxu,test1793,STC,1,10+0.1,1,0,2,rejected,79200,-0.61,1.19,680.1
+6b21d95a01de54bfcf119a29,2026-12-17T09:54:01Z,2026-12-16T00:20:42Z,sanityeclipse000,remove-minor-corrhist,STC,0,10+0.1,1,-1.75,0.25,passed,34464,2.15,1.77,295.9
