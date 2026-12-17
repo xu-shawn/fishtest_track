@@ -10242,3 +10242,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b19d1b8da4dd97e45caa7a8,2026-12-17T20:25:34Z,2026-12-09T22:10:00Z,penneponne,c2s/66b-se-hist-margin-cap4,LTC,0,60+0.6,1,0.5,2.5,rejected,152190,0.15,0.79,7840.8
 6b1c586e9d928429d7ec5667,2026-12-17T20:30:52Z,2026-12-11T20:09:18Z,WilliamSaysHi,aspiration-last-score,STC,0,10+0.1,1,0,2,rejected,171904,-0.02,0.80,1476.1
 6b23cf9201de54bfcf119bf5,2026-12-17T21:00:45Z,2026-12-17T12:03:30Z,Mineta,test/84eda064/2,STC,0,10+0.1,1,0,2,passed,14816,6.12,2.60,127.2
+6b1eff47f73cf8495f93909b,2026-12-17T21:31:28Z,2026-12-13T20:25:43Z,Disservin,search-cleanup,STC,0,10+0.1,1,-1.75,0.25,passed,123840,0.31,0.89,1063.4
