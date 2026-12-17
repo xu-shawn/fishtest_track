@@ -10238,3 +10238,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b21758601de54bfcf1199ab,2026-12-17T15:55:59Z,2026-12-15T17:14:46Z,jimaster,Reduce-depth-if-LMR-near-alpha,STC,0,10+0.1,1,0,2,rejected,56512,-1.05,1.40,485.2
 6b1d7cdb9d928429d7ec57b8,2026-12-17T16:25:23Z,2026-12-12T16:56:59Z,fwoodruff,lmr-hinge-x3,LTC,0,60+0.6,1,0.5,2.5,rejected,52272,-0.87,1.36,2693.1
 6b20e8dc01de54bfcf119945,2026-12-17T18:47:41Z,2026-12-15T07:14:36Z,JackYuanWhiteBox,c4-f12a,LTC,1,60+0.6,1,0.5,2.5,passed,188352,1.12,0.72,9703.9
+6b24415e01de54bfcf119c6c,2026-12-17T20:09:02Z,2026-12-17T20:09:02Z,87flowers,lilytech2,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b19d1b8da4dd97e45caa7a8,2026-12-17T20:25:34Z,2026-12-09T22:10:00Z,penneponne,c2s/66b-se-hist-margin-cap4,LTC,0,60+0.6,1,0.5,2.5,rejected,152190,0.15,0.79,7840.8
+6b1c586e9d928429d7ec5667,2026-12-17T20:30:52Z,2026-12-11T20:09:18Z,WilliamSaysHi,aspiration-last-score,STC,0,10+0.1,1,0,2,rejected,171904,-0.02,0.80,1476.1
