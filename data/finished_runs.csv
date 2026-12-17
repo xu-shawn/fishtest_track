@@ -10233,3 +10233,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1e88f09d928429d7ec58d1,2026-12-17T11:24:50Z,2026-12-13T12:00:48Z,fauzi2,14000,STC,0,10+0.1,1,-1.75,0.25,stopped,102240,-0.75,1.05,877.9
 6b22b04801de54bfcf119adf,2026-12-17T12:29:32Z,2026-12-16T15:37:44Z,fwoodruff,corr-pawn-rook-bucket,STC,0,10+0.1,1,0,2,stopped,18112,-1.73,2.42,155.5
 6b201af7f73cf8495f93913d,2026-12-17T12:36:28Z,2026-12-14T16:36:07Z,lsst,slider-pins-nnue-dispatch,STC,0,10+0.1,1,0,2,rejected,76608,-0.61,1.13,657.8
+6b21a2d301de54bfcf1199dc,2026-12-17T14:37:23Z,2026-12-15T20:28:03Z,fwoodruff,capture-history-decay,STC,0,10+0.1,1,0,2,stopped,42432,-0.54,1.59,364.3
