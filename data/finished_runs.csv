@@ -10264,3 +10264,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1ee274f73cf8495f939087,2026-12-18T16:53:22Z,2026-12-13T18:22:44Z,WilliamSaysHi,protect-capture-history,STC,0,10+0.1,1,0,2,rejected,108320,-0.31,1.01,930.1
 6b20d0fa01de54bfcf119925,2026-12-18T16:54:19Z,2026-12-15T05:32:42Z,AdrianStockfish,cutVerif,STC,0,10+0.1,1,0,2,rejected,83520,-0.55,1.15,717.2
 6b2304d501de54bfcf119b21,2026-12-18T17:08:28Z,2026-12-16T21:38:29Z,Mineta,test/84eda064/3,STC,0,10+0.1,1,0,2,stopped,80000,0.72,1.12,686.9
+6b22716f01de54bfcf119a9b,2026-12-18T17:23:52Z,2026-12-16T11:09:35Z,Mineta,test/84eda064/4,STC,0,10+0.1,1,-1.75,0.25,stopped,40000,0.56,1.66,343.5
