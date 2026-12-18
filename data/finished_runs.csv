@@ -10256,3 +10256,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b21bdc401de54bfcf1199f8,2026-12-18T09:51:19Z,2026-12-15T22:23:00Z,anurag2801,major-correction-history-lower-weight,STC,0,10+0.1,1,0,2,rejected,60864,-0.95,1.35,522.6
 6b2447c301de54bfcf119c86,2026-12-18T10:02:38Z,2026-12-17T20:36:19Z,87flowers,lilytech2,STC,0,10+0.1,1,0,2,passed,27168,3.47,1.91,233.3
 6b22d91001de54bfcf119b09,2026-12-18T10:25:47Z,2026-12-16T18:31:44Z,Gruenerapfel,codex/potential-conversion-a,Nodestime,1,100+1,1,0,2,rejected,19616,-3.97,2.40,1684.4
+6b2023fef73cf8495f939148,2026-12-18T12:03:51Z,2026-12-14T17:14:38Z,ianfab,null_threat,STC,0,10+0.1,1,0,2,rejected,120032,-0.23,0.96,1030.7
