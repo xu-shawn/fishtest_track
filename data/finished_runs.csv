@@ -10257,3 +10257,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2447c301de54bfcf119c86,2026-12-18T10:02:38Z,2026-12-17T20:36:19Z,87flowers,lilytech2,STC,0,10+0.1,1,0,2,passed,27168,3.47,1.91,233.3
 6b22d91001de54bfcf119b09,2026-12-18T10:25:47Z,2026-12-16T18:31:44Z,Gruenerapfel,codex/potential-conversion-a,Nodestime,1,100+1,1,0,2,rejected,19616,-3.97,2.40,1684.4
 6b2023fef73cf8495f939148,2026-12-18T12:03:51Z,2026-12-14T17:14:38Z,ianfab,null_threat,STC,0,10+0.1,1,0,2,rejected,120032,-0.23,0.96,1030.7
+6b2465c201de54bfcf119cb7,2026-12-18T13:31:00Z,2026-12-17T22:44:18Z,namahanna,causal-firstref-tiered,STC,0,10+0.1,1,0,2,stopped,10368,-0.77,3.28,89.0
+6b2465ad01de54bfcf119cb3,2026-12-18T13:32:15Z,2026-12-17T22:43:57Z,namahanna,hasref-lmr-400,STC,0,10+0.1,1,0,2,stopped,17344,-0.92,2.53,148.9
