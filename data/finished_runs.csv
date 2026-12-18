@@ -10271,3 +10271,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b24177c01de54bfcf119c2a,2026-12-18T21:34:03Z,2026-12-17T17:10:20Z,namahanna,se-cut-ttpv-margin-v2,STC,0,10+0.1,1,0,2,passed,30208,3.35,1.90,259.4
 6b22b4df01de54bfcf119ae8,2026-12-18T22:19:42Z,2026-12-16T15:57:19Z,0x539,i16,STC,0,10+0.1,1,-1.75,0.25,stopped,51456,-0.12,1.47,441.8
 6b220b5001de54bfcf119a52,2026-12-18T22:41:12Z,2026-12-16T03:53:52Z,Fisherman,SearchQsearch,STC,0,10+0.1,1,-1.75,0.25,passed,78368,0.70,1.13,672.9
+6b258366356dabb25c64b813,2026-12-18T23:30:46Z,2026-12-18T19:03:02Z,xoto,tm_model_2b,STC,0,10+0.1,1,0,2,rejected,4736,-18.06,4.86,40.7
