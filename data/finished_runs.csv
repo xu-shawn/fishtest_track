@@ -10246,3 +10246,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b231bc501de54bfcf119b42,2026-12-17T21:56:29Z,2026-12-16T23:16:21Z,feeling4vibes,test/higher-rfp-margin-if-there-are-threats,STC,0,10+0.1,1,0,2,stopped,21792,-3.24,2.26,187.1
 6b1edb32f73cf8495f93907b,2026-12-17T22:08:22Z,2026-12-13T17:51:46Z,Gruenerapfel,codex/previous-score-only,STC,0,10+0.1,1,-1.75,0.25,passed,117184,0.38,0.97,1006.2
 6b1fc61df73cf8495f939109,2026-12-17T23:05:44Z,2026-12-14T10:34:05Z,ianfab,qscorr,STC,0,10+0.1,1,0,2,rejected,85856,-0.51,1.13,737.2
+6b23c75c01de54bfcf119bf2,2026-12-18T02:44:13Z,2026-12-17T11:28:28Z,0x539,excludedMove-ttdata,STC,0,10+0.1,1,-1.75,0.25,stopped,14208,-4.72,2.80,122.0
+6b15ee6d80f3ba5e49ec710b,2026-12-18T03:12:20Z,2026-12-06T23:23:25Z,xoto,tmpc3,STC,0,10+0.1,1,0,2,passed,334304,0.73,0.56,2870.6
