@@ -10267,3 +10267,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b22716f01de54bfcf119a9b,2026-12-18T17:23:52Z,2026-12-16T11:09:35Z,Mineta,test/84eda064/4,STC,0,10+0.1,1,-1.75,0.25,stopped,40000,0.56,1.66,343.5
 6b243ff501de54bfcf119c6a,2026-12-18T17:53:23Z,2026-12-17T20:03:01Z,namahanna,rfp-corr-abssum,STC,0,10+0.1,1,0,2,stopped,21024,0.41,2.30,180.5
 6b213e8901de54bfcf119975,2026-12-18T17:58:18Z,2026-12-15T13:20:09Z,anurag2801,major-correction-history-2,STC,0,10+0.1,1,0,2,rejected,72128,-0.71,1.24,619.3
+6b24592501de54bfcf119c98,2026-12-18T19:55:06Z,2026-12-17T21:50:29Z,jimaster,spsa_correct_static_eval_test,STC,1,10+0.1,1,0,2,rejected,30912,-2.33,1.91,265.4
