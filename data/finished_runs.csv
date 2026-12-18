@@ -10252,3 +10252,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2015f7f73cf8495f939137,2026-12-18T04:44:41Z,2026-12-14T16:14:47Z,0x539,mh-piece,STC,0,10+0.1,1,0,2,rejected,94848,-0.42,1.07,814.4
 6b20a2d001de54bfcf1198f8,2026-12-18T04:50:19Z,2026-12-15T02:15:44Z,Mineta,test/84eda064/1,STC,0,10+0.1,1,0,2,stopped,80000,0.24,1.13,686.9
 6b20a30001de54bfcf1198fa,2026-12-18T06:27:49Z,2026-12-15T02:16:32Z,Mineta,test/84eda064/1,STC,0,10+0.1,1,-1.75,0.25,passed,43808,1.53,1.51,376.2
+6b23abd201de54bfcf119bb0,2026-12-18T08:22:13Z,2026-12-17T09:30:58Z,tobi437a,e2-pawnhist-in-statscore,STC,0,10+0.1,1,0,2,rejected,29664,-2.45,1.93,254.7
