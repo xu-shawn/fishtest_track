@@ -10261,3 +10261,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2465ad01de54bfcf119cb3,2026-12-18T13:32:15Z,2026-12-17T22:43:57Z,namahanna,hasref-lmr-400,STC,0,10+0.1,1,0,2,stopped,17344,-0.92,2.53,148.9
 6b23ee5601de54bfcf119c04,2026-12-18T13:47:09Z,2026-12-17T14:14:46Z,87flowers,lilytech,STC,0,10+0.1,1,0,2,stopped,48736,1.37,1.44,418.5
 6b1cf4ad9d928429d7ec5716,2026-12-18T15:36:14Z,2026-12-12T07:15:57Z,WilliamSaysHi,lmr-null-cutoff,STC,0,10+0.1,1,0,2,rejected,171168,-0.02,0.81,1469.8
+6b1ee274f73cf8495f939087,2026-12-18T16:53:22Z,2026-12-13T18:22:44Z,WilliamSaysHi,protect-capture-history,STC,0,10+0.1,1,0,2,rejected,108320,-0.31,1.01,930.1
+6b20d0fa01de54bfcf119925,2026-12-18T16:54:19Z,2026-12-15T05:32:42Z,AdrianStockfish,cutVerif,STC,0,10+0.1,1,0,2,rejected,83520,-0.55,1.15,717.2
+6b2304d501de54bfcf119b21,2026-12-18T17:08:28Z,2026-12-16T21:38:29Z,Mineta,test/84eda064/3,STC,0,10+0.1,1,0,2,stopped,80000,0.72,1.12,686.9
