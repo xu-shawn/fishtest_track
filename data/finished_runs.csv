@@ -10251,3 +10251,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b22df4201de54bfcf119b0f,2026-12-18T03:36:58Z,2026-12-16T18:58:10Z,alunwarn,thread-local-bounds,SMP,0,5+0.05,8,0,2,passed,30896,3.24,1.86,1061.2
 6b21503b01de54bfcf11997d,2026-12-18T04:09:51Z,2026-12-15T14:35:39Z,AdrianStockfish,ProbcutAll,STC,0,10+0.1,1,0,2,rejected,54432,-1.10,1.42,467.4
 6b2015f7f73cf8495f939137,2026-12-18T04:44:41Z,2026-12-14T16:14:47Z,0x539,mh-piece,STC,0,10+0.1,1,0,2,rejected,94848,-0.42,1.07,814.4
+6b20a2d001de54bfcf1198f8,2026-12-18T04:50:19Z,2026-12-15T02:15:44Z,Mineta,test/84eda064/1,STC,0,10+0.1,1,0,2,stopped,80000,0.24,1.13,686.9
