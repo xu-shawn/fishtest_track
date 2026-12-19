@@ -10294,3 +10294,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b25a706356dabb25c64b852,2026-12-19T15:51:22Z,2026-12-18T21:35:02Z,namahanna,se-cut-ttpv-margin-v2,LTC,0,60+0.6,1,0.5,2.5,stopped,15384,-1.20,2.50,792.6
 6b229eab01de54bfcf119acf,2026-12-19T16:24:44Z,2026-12-16T14:22:35Z,sg,blending_node_type2b,STC,0,10+0.1,1,0,2,rejected,69504,-0.76,1.27,596.8
 6b26502f356dabb25c64b930,2026-12-19T18:10:38Z,2026-12-19T09:36:47Z,Benroc,nearnull-confirm,STC,0,10+0.1,1,0,2,stopped,7104,-4.94,4.01,61.0
+6b25bd5f356dabb25c64b89f,2026-12-19T18:21:25Z,2026-12-18T23:10:23Z,ianfab,qs_quiet_ev,STC,0,10+0.1,1,-1.75,0.25,rejected,16032,-5.77,2.61,137.7
+6b10996e9f65cf9079e28239,2026-12-19T18:25:32Z,2026-12-02T22:19:26Z,fwoodruff,futility-lmr-surprise,STC,0,10+0.1,1,0,2,rejected,434144,0.29,0.50,3727.8
