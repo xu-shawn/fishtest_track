@@ -10291,3 +10291,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b257984356dabb25c64b80b,2026-12-19T14:13:28Z,2026-12-18T18:20:52Z,Gruenerapfel,codex/potential-average,STC,1,10+0.1,1,0,2,stopped,18432,-3.34,2.43,158.3
 6b25b485356dabb25c64b884,2026-12-19T15:27:15Z,2026-12-18T22:32:37Z,Fisherman,MP_ICL,STC,0,10+0.1,1,-1.75,0.25,passed,31968,2.27,1.78,274.5
 6b16fb61eae84bb378a28900,2026-12-19T15:43:22Z,2026-12-07T18:30:57Z,penneponne,c2s/68-mainhist-attacked-to,LTC,0,60+0.6,1,0.5,2.5,rejected,282222,0.40,0.58,14540.1
+6b25a706356dabb25c64b852,2026-12-19T15:51:22Z,2026-12-18T21:35:02Z,namahanna,se-cut-ttpv-margin-v2,LTC,0,60+0.6,1,0.5,2.5,stopped,15384,-1.20,2.50,792.6
