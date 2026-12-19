@@ -10288,4 +10288,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b24608501de54bfcf119ca2,2026-12-19T13:50:05Z,2026-12-17T22:21:57Z,shawnxu,c4-f12a,Nodestime,1,100+1,1,0,2,passed,180968,0.97,0.79,15539.1
 6b1f9864f73cf8495f9390d5,2026-12-19T14:01:41Z,2026-12-14T07:19:00Z,fwoodruff,hist-depth-tt-surprise,STC,0,10+0.1,1,0,2,rejected,126592,-0.20,0.94,1087.0
 6b1cf3319d928429d7ec5712,2026-12-19T14:11:31Z,2026-12-12T07:09:37Z,rn,depth-cap,LTC,0,60+0.6,1,0.5,2.5,rejected,76314,-0.37,1.12,3931.7
-6b257984356dabb25c64b80b,2026-12-19T14:13:28Z,2026-12-18T18:20:52Z,Gruenerapfel,codex/potential-average,STC,1,10+0.1,1,0,2,failed,18432,-3.34,2.43,158.3
+6b257984356dabb25c64b80b,2026-12-19T14:13:28Z,2026-12-18T18:20:52Z,Gruenerapfel,codex/potential-average,STC,1,10+0.1,1,0,2,stopped,18432,-3.34,2.43,158.3
+6b25b485356dabb25c64b884,2026-12-19T15:27:15Z,2026-12-18T22:32:37Z,Fisherman,MP_ICL,STC,0,10+0.1,1,-1.75,0.25,passed,31968,2.27,1.78,274.5
+6b16fb61eae84bb378a28900,2026-12-19T15:43:22Z,2026-12-07T18:30:57Z,penneponne,c2s/68-mainhist-attacked-to,LTC,0,60+0.6,1,0.5,2.5,rejected,282222,0.40,0.58,14540.1
