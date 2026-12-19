@@ -10282,3 +10282,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1b67b934056ca0b2341fdd,2026-12-19T09:39:44Z,2026-12-11T03:02:17Z,Benroc,hindsight-alpha,STC,0,10+0.1,1,0,2,stopped,303392,0.32,0.60,2605.1
 6b24638a01de54bfcf119cab,2026-12-19T09:44:54Z,2026-12-17T22:34:50Z,Benroc,record-step,STC,0,10+0.1,1,0,2,stopped,35328,-0.32,1.77,303.3
 6b1ffc8ef73cf8495f939121,2026-12-19T11:47:50Z,2026-12-14T14:26:22Z,AdrianStockfish,roundLMR,STC,0,10+0.1,1,0,2,rejected,132800,-0.17,0.91,1140.3
+6b267f24356dabb25c64b973,2026-12-19T12:57:08Z,2026-12-19T12:57:08Z,Fisherman,RaySpace,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b2680ef356dabb25c64b976,2026-12-19T13:04:47Z,2026-12-19T13:04:47Z,Fisherman,RaySpace,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
