@@ -10278,3 +10278,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b189443a05bfe603c64d4c8,2026-12-19T01:06:51Z,2026-12-08T23:35:31Z,CoderProandTester,stockfish-improvements-2,STC,0,10+0.1,1,0,2,rejected,300960,0.20,0.61,2584.2
 6b237bdf01de54bfcf119b99,2026-12-19T02:51:51Z,2026-12-17T06:06:23Z,Mineta,test/84eda064/4,STC,0,10+0.1,1,0,2,stopped,80000,0.36,1.17,686.9
 6b21bd9e01de54bfcf1199f6,2026-12-19T08:33:10Z,2026-12-15T22:22:22Z,anurag2801,nonpawn-correction-enemy-queen,STC,0,10+0.1,1,0,2,rejected,78560,-0.61,1.19,674.6
+6b1c58ab9d928429d7ec5669,2026-12-19T09:10:54Z,2026-12-11T20:10:19Z,WilliamSaysHi,pawn-fork-lmr,STC,0,10+0.1,1,0,2,rejected,234304,0.12,0.69,2011.9
