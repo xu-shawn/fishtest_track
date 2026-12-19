@@ -10273,3 +10273,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b220b5001de54bfcf119a52,2026-12-18T22:41:12Z,2026-12-16T03:53:52Z,Fisherman,SearchQsearch,STC,0,10+0.1,1,-1.75,0.25,passed,78368,0.70,1.13,672.9
 6b258366356dabb25c64b813,2026-12-18T23:30:46Z,2026-12-18T19:03:02Z,xoto,tm_model_2b,STC,0,10+0.1,1,0,2,rejected,4736,-18.06,4.86,40.7
 6b24480501de54bfcf119c88,2026-12-18T23:58:17Z,2026-12-17T20:37:25Z,Disservin,speedups,STC,0,10+0.1,1,0,2,passed,45696,2.30,1.50,392.4
+6b13cd5f9f65cf9079e2855c,2026-12-19T00:26:09Z,2026-12-05T08:37:51Z,Vizvezdenec,movepickerTwks1,STC,0,10+0.1,1,0,2,rejected,374592,0.26,0.54,3216.5
