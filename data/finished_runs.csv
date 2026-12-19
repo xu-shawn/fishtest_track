@@ -10297,3 +10297,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b25bd5f356dabb25c64b89f,2026-12-19T18:21:25Z,2026-12-18T23:10:23Z,ianfab,qs_quiet_ev,STC,0,10+0.1,1,-1.75,0.25,rejected,16032,-5.77,2.61,137.7
 6b10996e9f65cf9079e28239,2026-12-19T18:25:32Z,2026-12-02T22:19:26Z,fwoodruff,futility-lmr-surprise,STC,0,10+0.1,1,0,2,rejected,434144,0.29,0.50,3727.8
 6b24b4ec356dabb25c64b726,2026-12-19T19:47:25Z,2026-12-18T04:22:04Z,xoto,tmpc3,LTC,0,60+0.6,1,0.5,2.5,stopped,35214,0.09,1.62,1814.2
+6b1e8ab29d928429d7ec58d6,2026-12-19T21:43:03Z,2026-12-13T12:08:18Z,fauzi2,14002,STC,0,10+0.1,1,-1.75,0.25,stopped,155136,-0.85,0.84,1332.1
