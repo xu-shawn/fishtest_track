@@ -10276,3 +10276,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b13cd5f9f65cf9079e2855c,2026-12-19T00:26:09Z,2026-12-05T08:37:51Z,Vizvezdenec,movepickerTwks1,STC,0,10+0.1,1,0,2,rejected,374592,0.26,0.54,3216.5
 6b250c8d356dabb25c64b780,2026-12-19T00:59:01Z,2026-12-18T10:35:57Z,xoto,tm_model_2b,SPSA,0,10+0.1,1,,,stopped,17652,7.70,2.58,151.6
 6b189443a05bfe603c64d4c8,2026-12-19T01:06:51Z,2026-12-08T23:35:31Z,CoderProandTester,stockfish-improvements-2,STC,0,10+0.1,1,0,2,rejected,300960,0.20,0.61,2584.2
+6b237bdf01de54bfcf119b99,2026-12-19T02:51:51Z,2026-12-17T06:06:23Z,Mineta,test/84eda064/4,STC,0,10+0.1,1,0,2,stopped,80000,0.36,1.17,686.9
