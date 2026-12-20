@@ -10301,3 +10301,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b22df4201de54bfcf119b0f,2026-12-20T01:29:06Z,2026-12-16T18:58:10Z,alunwarn,thread-local-bounds,SMP,0,5+0.05,8,0,2,passed,33192,2.99,1.75,1140.0
 6b26ac8c356dabb25c64b9f0,2026-12-20T01:32:48Z,2026-12-19T16:10:52Z,87flowers,lilytech-avx2,STC,0,10+0.1,1,0,2,stopped,14784,-2.07,2.70,126.9
 6b22ad4201de54bfcf119adb,2026-12-20T01:40:35Z,2026-12-16T15:24:50Z,tobi437a,e1-quiet-check-see-margin,STC,0,10+0.1,1,0.5,2.5,passed,98816,1.60,1.06,848.5
+6b21d98101de54bfcf119a2b,2026-12-20T02:40:45Z,2026-12-16T00:21:21Z,sanityeclipse000,shared-contcorr,SMP,0,5+0.05,8,0,2,stopped,76456,0.10,1.15,2626.0
