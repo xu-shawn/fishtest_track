@@ -10305,3 +10305,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2100dd01de54bfcf119955,2026-12-20T06:22:19Z,2026-12-15T08:57:01Z,fwoodruff,lmr-false-alarm-allnode,STC,0,10+0.1,1,0,2,rejected,75168,-0.67,1.22,645.4
 6b25dd67356dabb25c64b8ad,2026-12-20T06:28:21Z,2026-12-19T01:27:03Z,Mineta,test/84420a41/1,STC,0,10+0.1,1,0,2,passed,54400,1.99,1.36,467.1
 6b1dbb099d928429d7ec580d,2026-12-20T06:38:37Z,2026-12-12T21:22:17Z,Mineta,test/702af649/1,LTC,0,60+0.6,1,0.5,2.5,rejected,148554,0.14,0.81,7653.5
+6b26ed68356dabb25c64ba5d,2026-12-20T08:22:47Z,2026-12-19T20:47:36Z,Vizvezdenec,tripleExtScaler2,STC,0,10+0.1,1,0,2,rejected,9504,-8.59,3.40,81.6
