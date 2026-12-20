@@ -10322,3 +10322,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b269e3c356dabb25c64b9cb,2026-12-20T20:42:36Z,2026-12-19T15:09:48Z,namahanna,se-cut-ttpv-margin-flat,STC,0,10+0.1,1,0,2,passed,42464,2.52,1.61,364.6
 6b26c901356dabb25c64ba29,2026-12-20T20:54:23Z,2026-12-19T18:12:17Z,Benroc,nearnull-confirm-100,STC,0,10+0.1,1,0,2,rejected,25280,-2.95,2.09,217.1
 6b21653401de54bfcf119989,2026-12-20T21:20:00Z,2026-12-15T16:05:08Z,sg,blending_node_type2a,STC,0,10+0.1,1,0,2,rejected,138816,-0.14,0.90,1192.0
+6b245f3601de54bfcf119ca0,2026-12-20T23:03:12Z,2026-12-17T22:16:22Z,feeling4vibes,test/higher-probcut-margin-on-non-cutnodes,STC,0,10+0.1,1,0,2,rejected,75712,-0.65,1.21,650.1
+6b26943b356dabb25c64b9bd,2026-12-20T23:07:31Z,2026-12-19T14:27:07Z,Alcm,frg5c,STC,0,10+0.1,1,0,2,rejected,46656,-1.36,1.53,400.6
