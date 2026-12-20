@@ -10314,3 +10314,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1d1d079d928429d7ec5735,2026-12-20T13:48:19Z,2026-12-12T10:08:07Z,fwoodruff,futility-threat-wide,LTC,0,60+0.6,1,0.5,2.5,rejected,97734,-0.15,0.99,5035.3
 6b25dcc8356dabb25c64b8ab,2026-12-20T13:50:48Z,2026-12-19T01:24:24Z,feeling4vibes,test/nearnull-lmr,STC,0,10+0.1,1,0,2,stopped,26624,-1.98,2.04,228.6
 6b19cf2ada4dd97e45caa797,2026-12-20T15:12:36Z,2026-12-09T21:59:06Z,Gruenerapfel,ttmh-ply-spread,STC,0,10+0.1,1,0,2,rejected,322272,0.22,0.59,2767.2
+6b21b79501de54bfcf1199eb,2026-12-20T17:01:28Z,2026-12-15T21:56:37Z,flamerare,qptable-578411831a20,STC,0,10+0.1,1,0,2,rejected,172320,-0.01,0.79,1479.7
