@@ -10309,3 +10309,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b24022301de54bfcf119c15,2026-12-20T09:09:55Z,2026-12-17T15:39:15Z,lsst,slider-pins-nnue-dispatch,STC,0,10+0.1,1,0,2,passed,177024,0.93,0.75,1520.0
 6b21bd6301de54bfcf1199f4,2026-12-20T09:29:35Z,2026-12-15T22:21:23Z,anurag2801,minor-correction-queen,STC,0,10+0.1,1,0,2,rejected,126592,-0.20,0.93,1087.0
 6b26c91a356dabb25c64ba2c,2026-12-20T09:30:37Z,2026-12-19T18:12:42Z,Benroc,nearnull-confirm-200,STC,0,10+0.1,1,0,2,rejected,17024,-4.61,2.57,146.2
+6b23f54901de54bfcf119c0b,2026-12-20T11:39:07Z,2026-12-17T14:44:25Z,fwoodruff,quiet-escape-equal-threat,STC,0,10+0.1,1,0,2,rejected,65952,-0.84,1.30,566.3
