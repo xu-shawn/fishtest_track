@@ -10302,3 +10302,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b26ac8c356dabb25c64b9f0,2026-12-20T01:32:48Z,2026-12-19T16:10:52Z,87flowers,lilytech-avx2,STC,0,10+0.1,1,0,2,stopped,14784,-2.07,2.70,126.9
 6b22ad4201de54bfcf119adb,2026-12-20T01:40:35Z,2026-12-16T15:24:50Z,tobi437a,e1-quiet-check-see-margin,STC,0,10+0.1,1,0.5,2.5,passed,98816,1.60,1.06,848.5
 6b21d98101de54bfcf119a2b,2026-12-20T02:40:45Z,2026-12-16T00:21:21Z,sanityeclipse000,shared-contcorr,SMP,0,5+0.05,8,0,2,stopped,76456,0.10,1.15,2626.0
+6b2100dd01de54bfcf119955,2026-12-20T06:22:19Z,2026-12-15T08:57:01Z,fwoodruff,lmr-false-alarm-allnode,STC,0,10+0.1,1,0,2,rejected,75168,-0.67,1.22,645.4
+6b25dd67356dabb25c64b8ad,2026-12-20T06:28:21Z,2026-12-19T01:27:03Z,Mineta,test/84420a41/1,STC,0,10+0.1,1,0,2,passed,54400,1.99,1.36,467.1
+6b1dbb099d928429d7ec580d,2026-12-20T06:38:37Z,2026-12-12T21:22:17Z,Mineta,test/702af649/1,LTC,0,60+0.6,1,0.5,2.5,rejected,148554,0.14,0.81,7653.5
