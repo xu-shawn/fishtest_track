@@ -10325,3 +10325,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b245f3601de54bfcf119ca0,2026-12-20T23:03:12Z,2026-12-17T22:16:22Z,feeling4vibes,test/higher-probcut-margin-on-non-cutnodes,STC,0,10+0.1,1,0,2,rejected,75712,-0.65,1.21,650.1
 6b26943b356dabb25c64b9bd,2026-12-20T23:07:31Z,2026-12-19T14:27:07Z,Alcm,frg5c,STC,0,10+0.1,1,0,2,rejected,46656,-1.36,1.53,400.6
 6b1550aa80f3ba5e49ec6c18,2026-12-21T00:05:33Z,2026-12-06T12:10:18Z,Benroc,record,LTC,0,60+0.6,1,0.5,2.5,passed,390906,0.89,0.50,20139.5
+6b28827e718fdce2b2196a65,2026-12-21T01:35:58Z,2026-12-21T01:35:58Z,rlanday,smp-soft-vloss-v3,SMP,0,5+0.05,8,0,2,stopped,0,,,0.0
