@@ -10333,3 +10333,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2578fb356dabb25c64b809,2026-12-21T08:41:33Z,2026-12-18T18:18:35Z,ianfab,qfut,STC,0,10+0.1,1,0,2,passed,62016,1.88,1.33,532.5
 6b27c154356dabb25c64bb83,2026-12-21T08:46:33Z,2026-12-20T11:51:48Z,fauzi2,14006,STC,0,10+0.1,1,-1.75,0.25,rejected,18848,-4.96,2.42,161.8
 6b2165b101de54bfcf11998c,2026-12-21T12:53:49Z,2026-12-15T16:07:13Z,fwoodruff,lowply-shift,STC,0,10+0.1,1,0,2,rejected,62144,-0.89,1.32,533.6
+6b23d5f801de54bfcf119bf9,2026-12-21T13:29:33Z,2026-12-17T12:30:48Z,fwoodruff,contcorr-immediate-reply,STC,0,10+0.1,1,0,2,stopped,94784,-0.06,1.08,813.9
