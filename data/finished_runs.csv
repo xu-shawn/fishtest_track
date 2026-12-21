@@ -10309,6 +10309,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b24022301de54bfcf119c15,2026-12-20T09:09:55Z,2026-12-17T15:39:15Z,lsst,slider-pins-nnue-dispatch,STC,0,10+0.1,1,0,2,passed,177024,0.93,0.75,1520.0
 6b21bd6301de54bfcf1199f4,2026-12-20T09:29:35Z,2026-12-15T22:21:23Z,anurag2801,minor-correction-queen,STC,0,10+0.1,1,0,2,rejected,126592,-0.20,0.93,1087.0
 6b26c91a356dabb25c64ba2c,2026-12-20T09:30:37Z,2026-12-19T18:12:42Z,Benroc,nearnull-confirm-200,STC,0,10+0.1,1,0,2,rejected,17024,-4.61,2.57,146.2
+6b25e121356dabb25c64b8b1,2026-12-20T09:58:18Z,2026-12-19T01:42:57Z,xoto,tm_model_2c,SPSA,0,10+0.1,1,,,stopped,42172,-0.62,1.62,362.1
 6b23f54901de54bfcf119c0b,2026-12-20T11:39:07Z,2026-12-17T14:44:25Z,fwoodruff,quiet-escape-equal-threat,STC,0,10+0.1,1,0,2,rejected,65952,-0.84,1.30,566.3
 6b1e8aab9d928429d7ec58d4,2026-12-20T11:50:24Z,2026-12-13T12:08:11Z,fauzi2,14001,STC,0,10+0.1,1,-1.75,0.25,stopped,182976,-0.74,0.78,1571.2
 6b1d1d079d928429d7ec5735,2026-12-20T13:48:19Z,2026-12-12T10:08:07Z,fwoodruff,futility-threat-wide,LTC,0,60+0.6,1,0.5,2.5,rejected,97734,-0.15,0.99,5035.3
