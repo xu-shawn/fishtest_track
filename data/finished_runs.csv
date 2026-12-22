@@ -10343,3 +10343,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b290ec4718fdce2b2196b1a,2026-12-21T20:36:42Z,2026-12-21T11:34:28Z,xoto,tm_model_2c,SPSA,0,10+0.1,1,,,stopped,8940,-1.32,3.54,76.8
 6b283aa7718fdce2b21969c1,2026-12-22T00:02:01Z,2026-12-20T20:29:27Z,JackYuanWhiteBox,nettest700-c4ea,LTC,1,60+0.6,1,0.5,2.5,passed,81702,1.69,1.09,4209.3
 6b25786e356dabb25c64b807,2026-12-22T04:07:02Z,2026-12-18T18:16:14Z,ianfab,lmp_eval_alpha,STC,0,10+0.1,1,0,2,passed,87584,1.47,1.12,752.1
+6b2a382d718fdce2b2196c40,2026-12-22T09:37:05Z,2026-12-22T08:43:25Z,AdrianStockfish,allIIR,STC,0,10+0.1,1,0,2,stopped,352,-8.89,17.39,3.0
+6b2a44ff718fdce2b2196c50,2026-12-22T09:38:07Z,2026-12-22T09:38:07Z,AdrianStockfish,allIIR,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
