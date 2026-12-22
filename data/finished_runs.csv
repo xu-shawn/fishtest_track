@@ -10341,3 +10341,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b19ea38da4dd97e45caa7fa,2026-12-21T20:21:00Z,2026-12-09T23:54:32Z,fauzi2,mlduu,STC,0,10+0.1,1,0,2,rejected,358848,0.25,0.56,3081.3
 6b229a5701de54bfcf119ab9,2026-12-21T20:36:12Z,2026-12-16T14:04:07Z,tobi437a,p1-lazy-piece-placement,STC,0,10+0.1,1,0,2,rejected,165696,-0.03,0.77,1422.8
 6b290ec4718fdce2b2196b1a,2026-12-21T20:36:42Z,2026-12-21T11:34:28Z,xoto,tm_model_2c,SPSA,0,10+0.1,1,,,stopped,8940,-1.32,3.54,76.8
+6b283aa7718fdce2b21969c1,2026-12-22T00:02:01Z,2026-12-20T20:29:27Z,JackYuanWhiteBox,nettest700-c4ea,LTC,1,60+0.6,1,0.5,2.5,passed,81702,1.69,1.09,4209.3
