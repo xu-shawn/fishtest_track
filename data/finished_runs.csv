@@ -10354,3 +10354,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2313d301de54bfcf119b3e,2026-12-22T11:18:47Z,2026-12-16T22:42:27Z,CoderProandTester,search,LTC,0,60+0.6,1,0.5,2.5,rejected,90606,-0.21,1.03,4668.0
 6b2912a1718fdce2b2196b23,2026-12-22T14:54:47Z,2026-12-21T11:50:57Z,AdrianStockfish,checkNo,STC,0,10+0.1,1,0,2,rejected,27616,-2.63,1.98,237.1
 6b29a23b718fdce2b2196bdb,2026-12-22T15:01:10Z,2026-12-21T22:03:39Z,shawnxu,test1798,STC,1,10+0.1,1,0,2,passed,62208,1.90,1.35,534.2
+6b24624801de54bfcf119ca4,2026-12-22T16:58:58Z,2026-12-17T22:29:28Z,Benroc,record-gain,STC,0,10+0.1,1,0,2,stopped,118816,-0.13,0.96,1020.2
+6b2650d6356dabb25c64b942,2026-12-22T16:59:02Z,2026-12-19T09:39:34Z,Benroc,nearnull-threads,SMP,0,5+0.05,8,0,2,stopped,40760,-1.13,1.60,1400.0
