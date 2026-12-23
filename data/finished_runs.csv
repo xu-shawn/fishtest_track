@@ -10370,3 +10370,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2b751b718fdce2b2196d3b,2026-12-23T11:47:55Z,2026-12-23T07:15:39Z,Viren6,v5,LTC,1,60+0.6,1,,,completed,20000,17.98,2.18,1030.4
 6b1ce0239d928429d7ec5707,2026-12-23T12:15:51Z,2026-12-12T05:48:19Z,Fisherman,AttacksScalarRook,STC,0,10+0.1,1,0,2,rejected,261728,0.15,0.62,2247.4
 6b2bbb76718fdce2b2196d82,2026-12-23T13:49:19Z,2026-12-23T12:15:50Z,Viren6,v5-rebased,LTC,1,60+0.6,1,0.5,2.5,passed,17118,5.44,2.38,881.9
+6b26df76356dabb25c64ba41,2026-12-23T16:26:33Z,2026-12-19T19:48:06Z,xoto,tmpc3,LTC,0,60+0.6,1,0.5,2.5,rejected,48582,-0.97,1.38,2502.9
