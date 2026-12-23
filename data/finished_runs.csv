@@ -10367,3 +10367,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2adb4a718fdce2b2196cea,2026-12-23T08:38:41Z,2026-12-22T20:19:22Z,shawnxu,test1799,LTC,1,60+0.6,1,0.5,2.5,stopped,16224,-0.21,2.45,835.9
 6b2b750a718fdce2b2196d39,2026-12-23T09:22:14Z,2026-12-23T07:15:22Z,Viren6,v5,STC,1,10+0.1,1,,,completed,20000,30.09,2.32,171.7
 6b2abeeb718fdce2b2196cb8,2026-12-23T10:13:26Z,2026-12-22T18:18:19Z,joeyhlu,avoid-duplicate-accumulator-registers,STC,0,10+0.1,1,0,2,passed,28960,3.34,1.88,248.7
+6b2b6927718fdce2b2196d35,2026-12-23T11:17:15Z,2026-12-23T06:24:39Z,vsnehank,simplify-init-constants-2,STC,0,10+0.1,1,-1.75,0.25,stopped,1696,3.89,8.06,14.6
