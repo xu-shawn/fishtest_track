@@ -10379,3 +10379,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2a4515718fdce2b2196c53,2026-12-23T19:08:11Z,2026-12-22T09:38:29Z,AdrianStockfish,allIIR,STC,0,10+0.1,1,-1.75,0.25,rejected,22272,-4.21,2.21,191.2
 6b25b322356dabb25c64b880,2026-12-23T19:10:04Z,2026-12-18T22:26:42Z,Fisherman,MP_AVX512,STC,0,10+0.1,1,0,2,stopped,80032,0.62,1.10,687.2
 6b292a6d718fdce2b2196b3a,2026-12-23T20:51:21Z,2026-12-21T13:32:29Z,feeling4vibes,test/mp-bonus-for-attacking-the-opponent-2,STC,0,10+0.1,1,0,2,stopped,41152,-0.63,1.65,353.4
+6b2c476e718fdce2b2196deb,2026-12-23T22:13:02Z,2026-12-23T22:13:02Z,ElephantMuse,aspiration-delta-6,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b28faea718fdce2b2196b0d,2026-12-23T23:19:00Z,2026-12-21T10:09:46Z,rn,tame-infinity,STC,0,10+0.1,1,-1.75,0.25,passed,50464,1.27,1.40,433.3
