@@ -10377,3 +10377,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b29a636718fdce2b2196be1,2026-12-23T19:01:39Z,2026-12-21T22:20:38Z,fwoodruff,explained-singularity-tt,STC,0,10+0.1,1,0,2,rejected,34400,-2.08,1.82,295.4
 6b27e229356dabb25c64bb98,2026-12-23T19:03:30Z,2026-12-20T14:11:53Z,bobbypaper,smp-thread-disagreement-v1-fixed,SMP,0,5+0.05,8,0,2,passed,41040,2.52,1.59,1409.6
 6b2a4515718fdce2b2196c53,2026-12-23T19:08:11Z,2026-12-22T09:38:29Z,AdrianStockfish,allIIR,STC,0,10+0.1,1,-1.75,0.25,rejected,22272,-4.21,2.21,191.2
+6b25b322356dabb25c64b880,2026-12-23T19:10:04Z,2026-12-18T22:26:42Z,Fisherman,MP_AVX512,STC,0,10+0.1,1,0,2,stopped,80032,0.62,1.10,687.2
