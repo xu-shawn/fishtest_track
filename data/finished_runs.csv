@@ -10360,3 +10360,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2ad06a718fdce2b2196cd6,2026-12-22T20:16:35Z,2026-12-22T19:32:58Z,Viren6,v3,STC,1,10+0.1,1,,,stopped,464,13.48,14.75,4.0
 6b2ad0d7718fdce2b2196cd9,2026-12-22T20:19:21Z,2026-12-22T19:34:47Z,Viren6,v3,LTC,1,60+0.6,1,,,stopped,102,30.73,29.72,5.3
 6b24626c01de54bfcf119ca6,2026-12-22T23:09:23Z,2026-12-17T22:30:04Z,Benroc,record-margin,STC,0,10+0.1,1,0,2,stopped,115168,0.75,0.98,988.9
+6b2af530718fdce2b2196d02,2026-12-23T04:11:18Z,2026-12-22T22:09:52Z,Fisherman,MCTT,STC,0,10+0.1,1,0,2,stopped,2560,-6.65,6.57,22.0
