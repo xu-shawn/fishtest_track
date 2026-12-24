@@ -10394,3 +10394,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b29d954718fdce2b2196bf5,2026-12-24T16:35:17Z,2026-12-22T01:58:44Z,feeling4vibes,test/tweak-score-improvement-reduction-2,STC,0,10+0.1,1,0,2,stopped,40480,-1.35,1.66,347.6
 6b2d4fd1718fdce2b2196ea8,2026-12-24T17:01:05Z,2026-12-24T17:01:05Z,ChairSleeper,exp/policy128-volatility,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b299957718fdce2b2196bcf,2026-12-24T19:50:55Z,2026-12-21T21:25:43Z,Fisherman,CE_Sort,STC,0,10+0.1,1,0,2,stopped,44704,-0.85,1.52,383.9
+6b2aa4b6718fdce2b2196ca8,2026-12-24T20:30:35Z,2026-12-22T16:26:30Z,Benroc,nearnull-revert,SMP,0,5+0.05,8,-1.75,0.25,stopped,12744,-3.74,2.85,437.7
