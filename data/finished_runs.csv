@@ -10391,3 +10391,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2d1487718fdce2b2196e5c,2026-12-24T12:48:07Z,2026-12-24T12:48:07Z,penneponne,c2s/68c-mainhist-attacked-to-compact,STC,0,10+0.1,1,0,2,failed,0,,,0.0
 6b293017718fdce2b2196b3f,2026-12-24T13:04:48Z,2026-12-21T13:56:39Z,fwoodruff,liquidation-history-w,STC,0,10+0.1,1,0,2,rejected,56352,-1.04,1.40,483.9
 6b29d954718fdce2b2196bf5,2026-12-24T16:35:17Z,2026-12-22T01:58:44Z,feeling4vibes,test/tweak-score-improvement-reduction-2,STC,0,10+0.1,1,0,2,stopped,40480,-1.35,1.66,347.6
+6b2d4fd1718fdce2b2196ea8,2026-12-24T17:01:05Z,2026-12-24T17:01:05Z,ChairSleeper,exp/policy128-volatility,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
