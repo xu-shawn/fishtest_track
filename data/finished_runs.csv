@@ -10398,3 +10398,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b27e3d2356dabb25c64bb9a,2026-12-24T20:58:10Z,2026-12-20T14:18:58Z,sg,blending_node_type3b,STC,0,10+0.1,1,0,2,rejected,65088,-0.84,1.30,558.9
 6b28fabb718fdce2b2196b0b,2026-12-24T20:59:00Z,2026-12-21T10:08:59Z,0x539,pawnhist-bishops2,STC,0,10+0.1,1,0,2,rejected,75136,-0.66,1.20,645.2
 6b2b866b718fdce2b2196d53,2026-12-24T21:10:17Z,2026-12-23T08:29:31Z,ianfab,lmr_ttupper,STC,0,10+0.1,1,0,2,passed,30304,3.38,1.93,260.2
+6b287599718fdce2b2196a5f,2026-12-24T21:18:32Z,2026-12-21T00:40:57Z,Benroc,nearnull-curve-tuned,STC,0,10+0.1,1,0,2,stopped,81984,0.99,1.16,704.0
+6b259f7d356dabb25c64b831,2026-12-24T21:25:33Z,2026-12-18T21:02:53Z,sg,blending_node_type3,STC,0,10+0.1,1,0,2,passed,136032,1.12,0.90,1168.1
