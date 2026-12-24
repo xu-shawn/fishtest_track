@@ -10385,3 +10385,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2bf9a7718fdce2b2196da5,2026-12-24T04:47:29Z,2026-12-23T16:41:11Z,Mineta,test/2f24354c/1,STC,0,10+0.1,1,0,2,passed,39040,2.61,1.62,335.2
 6b2c240a718fdce2b2196dc1,2026-12-24T06:12:25Z,2026-12-23T19:42:02Z,CoderProandTester,nnue-eval-calibration-v2,STC,0,10+0.1,1,0,2,rejected,14144,-5.90,2.86,121.4
 6b2c116a718fdce2b2196db5,2026-12-24T08:36:11Z,2026-12-23T18:22:34Z,CoderProandTester,nnue-live-eval-calibration,STC,0,10+0.1,1,0,2,rejected,13664,-6.08,2.87,117.3
+6b2b86f4718fdce2b2196d55,2026-12-24T09:37:41Z,2026-12-23T08:31:48Z,ianfab,allnode_prune,STC,0,10+0.1,1,0,2,rejected,23232,-3.23,2.18,199.5
