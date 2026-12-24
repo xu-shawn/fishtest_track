@@ -10380,6 +10380,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b25b322356dabb25c64b880,2026-12-23T19:10:04Z,2026-12-18T22:26:42Z,Fisherman,MP_AVX512,STC,0,10+0.1,1,0,2,stopped,80032,0.62,1.10,687.2
 6b292a6d718fdce2b2196b3a,2026-12-23T20:51:21Z,2026-12-21T13:32:29Z,feeling4vibes,test/mp-bonus-for-attacking-the-opponent-2,STC,0,10+0.1,1,0,2,stopped,41152,-0.63,1.65,353.4
 6b2c476e718fdce2b2196deb,2026-12-23T22:13:02Z,2026-12-23T22:13:02Z,ElephantMuse,aspiration-delta-6,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b2903be718fdce2b2196b14,2026-12-23T22:47:19Z,2026-12-21T10:47:26Z,fwoodruff,prophylaxis-demote,STC,0,10+0.1,1,0,2,stopped,46400,-0.88,1.55,398.4
 6b28faea718fdce2b2196b0d,2026-12-23T23:19:00Z,2026-12-21T10:09:46Z,rn,tame-infinity,STC,0,10+0.1,1,-1.75,0.25,passed,50464,1.27,1.40,433.3
 6b1eac8d9d928429d7ec5915,2026-12-24T02:35:11Z,2026-12-13T14:32:45Z,CoderProandTester,hindsight/reduction,LTC,0,60+0.6,1,0.5,2.5,failed,186708,0.46,0.72,9619.2
 6b2bf9a7718fdce2b2196da5,2026-12-24T04:47:29Z,2026-12-23T16:41:11Z,Mineta,test/2f24354c/1,STC,0,10+0.1,1,0,2,passed,39040,2.61,1.62,335.2
@@ -10392,3 +10393,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b293017718fdce2b2196b3f,2026-12-24T13:04:48Z,2026-12-21T13:56:39Z,fwoodruff,liquidation-history-w,STC,0,10+0.1,1,0,2,rejected,56352,-1.04,1.40,483.9
 6b29d954718fdce2b2196bf5,2026-12-24T16:35:17Z,2026-12-22T01:58:44Z,feeling4vibes,test/tweak-score-improvement-reduction-2,STC,0,10+0.1,1,0,2,stopped,40480,-1.35,1.66,347.6
 6b2d4fd1718fdce2b2196ea8,2026-12-24T17:01:05Z,2026-12-24T17:01:05Z,ChairSleeper,exp/policy128-volatility,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b299957718fdce2b2196bcf,2026-12-24T19:50:55Z,2026-12-21T21:25:43Z,Fisherman,CE_Sort,STC,0,10+0.1,1,0,2,stopped,44704,-0.85,1.52,383.9
