@@ -10402,3 +10402,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b259f7d356dabb25c64b831,2026-12-24T21:25:33Z,2026-12-18T21:02:53Z,sg,blending_node_type3,STC,0,10+0.1,1,0,2,passed,136032,1.12,0.90,1168.1
 6b2d05be718fdce2b2196e56,2026-12-24T22:15:58Z,2026-12-24T11:45:02Z,fwoodruff,pv-teacher,STC,0,10+0.1,1,0,2,rejected,8992,-9.35,3.58,77.2
 6b2b98e0718fdce2b2196d62,2026-12-24T22:44:26Z,2026-12-23T09:48:16Z,shawnxu,test1802,LTC,1,60+0.6,1,0.5,2.5,passed,62646,1.99,1.25,3227.5
+6b2cf120718fdce2b2196e42,2026-12-24T23:08:08Z,2026-12-24T10:17:04Z,ianfab,qsee,STC,0,10+0.1,1,0,2,rejected,8608,-9.81,3.64,73.9
