@@ -10421,3 +10421,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2cbd89718fdce2b2196e30,2026-12-25T07:16:35Z,2026-12-24T06:36:57Z,joeyhlu,prefetch-weight-rows,STC,0,10+0.1,1,0,2,passed,22560,4.16,2.14,193.7
 6b2e2c4deaebfcf40224b9a3,2026-12-25T08:41:49Z,2026-12-25T08:41:49Z,Flex21,fishtest-test,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b28428c718fdce2b21969df,2026-12-25T10:25:42Z,2026-12-20T21:03:08Z,vdv,master,Progtest,1,60+0.6,1,,,completed,60000,42.00,1.28,3091.2
+6b2e4b6c90dacdcd1acce056,2026-12-25T10:54:36Z,2026-12-25T10:54:36Z,Flex21,fishtest-test,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
