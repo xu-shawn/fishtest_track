@@ -10412,3 +10412,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2b7fdd718fdce2b2196d49,2026-12-25T01:48:16Z,2026-12-23T08:01:33Z,shawnxu,test1801,STC,1,10+0.1,1,0,2,passed,109760,1.29,1.01,942.5
 6b2dd24d718fdce2b2196f48,2026-12-25T02:36:46Z,2026-12-25T02:17:49Z,ChairSleeper,exp/policy128-volatility,STC,0,10+0.1,1,0,2,stopped,32,-43.65,48.70,0.3
 6b2a3755718fdce2b2196c3e,2026-12-25T03:58:33Z,2026-12-22T08:39:49Z,rn,rm-followPV,STC,0,10+0.1,1,-1.75,0.25,passed,59136,1.09,1.36,507.8
+6b2df58c718fdce2b2196f8c,2026-12-25T04:48:12Z,2026-12-25T04:48:12Z,shawnxu,test1803,STC,1,10+0.1,1,0,2,stopped,0,,,0.0
+6b2df597718fdce2b2196f8e,2026-12-25T04:48:23Z,2026-12-25T04:48:23Z,shawnxu,test1804,STC,1,10+0.1,1,0,2,stopped,0,,,0.0
+6b2df628718fdce2b2196f94,2026-12-25T04:50:48Z,2026-12-25T04:50:48Z,shawnxu,test1803,STC,1,10+0.1,1,0,2,stopped,0,,,0.0
+6b2df633718fdce2b2196f96,2026-12-25T04:50:59Z,2026-12-25T04:50:59Z,shawnxu,test1804,STC,1,10+0.1,1,0,2,stopped,0,,,0.0
