@@ -10379,6 +10379,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2a4515718fdce2b2196c53,2026-12-23T19:08:11Z,2026-12-22T09:38:29Z,AdrianStockfish,allIIR,STC,0,10+0.1,1,-1.75,0.25,rejected,22272,-4.21,2.21,191.2
 6b25b322356dabb25c64b880,2026-12-23T19:10:04Z,2026-12-18T22:26:42Z,Fisherman,MP_AVX512,STC,0,10+0.1,1,0,2,stopped,80032,0.62,1.10,687.2
 6b292a6d718fdce2b2196b3a,2026-12-23T20:51:21Z,2026-12-21T13:32:29Z,feeling4vibes,test/mp-bonus-for-attacking-the-opponent-2,STC,0,10+0.1,1,0,2,stopped,41152,-0.63,1.65,353.4
+6b26c920356dabb25c64ba2e,2026-12-23T21:46:13Z,2026-12-19T18:12:48Z,fwoodruff,capture-pawn-defence,STC,0,10+0.1,1,0,2,stopped,65376,-0.09,1.30,561.4
 6b2c476e718fdce2b2196deb,2026-12-23T22:13:02Z,2026-12-23T22:13:02Z,ElephantMuse,aspiration-delta-6,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b2903be718fdce2b2196b14,2026-12-23T22:47:19Z,2026-12-21T10:47:26Z,fwoodruff,prophylaxis-demote,STC,0,10+0.1,1,0,2,stopped,46400,-0.88,1.55,398.4
 6b28faea718fdce2b2196b0d,2026-12-23T23:19:00Z,2026-12-21T10:09:46Z,rn,tame-infinity,STC,0,10+0.1,1,-1.75,0.25,passed,50464,1.27,1.40,433.3
@@ -10428,3 +10429,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b28702d718fdce2b2196a59,2026-12-25T18:51:52Z,2026-12-21T00:17:49Z,Fisherman,ICL_AVX512_16,STC,0,10+0.1,1,0,2,stopped,114720,-0.00,0.94,985.1
 6b275fc6356dabb25c64bb22,2026-12-25T19:37:08Z,2026-12-20T04:55:34Z,Fisherman,PR7472,STC,0,10+0.1,1,0,2,stopped,131296,0.01,0.88,1127.4
 6b2e6501f71068189eef280b,2026-12-25T21:58:16Z,2026-12-25T12:43:45Z,Viren6,v11,VVLTC,1,60+0.6,8,,,completed,20000,17.77,1.94,8243.2
+6b2c5ac0718fdce2b2196dfc,2026-12-25T22:26:32Z,2026-12-23T23:35:28Z,fwoodruff,quiet-failed-before-tt,STC,0,10+0.1,1,0,2,stopped,29376,-1.06,1.93,252.2
