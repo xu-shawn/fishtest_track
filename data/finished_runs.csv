@@ -10424,3 +10424,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2e4b6c90dacdcd1acce056,2026-12-25T10:54:36Z,2026-12-25T10:54:36Z,Flex21,fishtest-test,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b2e5ffff71068189eef2803,2026-12-25T14:26:18Z,2026-12-25T12:22:23Z,Viren6,v11,STC,1,10+0.1,1,,,completed,20000,21.10,2.33,171.7
 6b2e64eef71068189eef2809,2026-12-25T16:17:47Z,2026-12-25T12:43:26Z,Viren6,v11,LTC,1,60+0.6,1,,,completed,20000,12.67,2.18,1030.4
+6b2d14f3718fdce2b2196e66,2026-12-25T17:58:08Z,2026-12-24T12:49:55Z,penneponne,c2s/62b-research-ttpv-no-shallower,STC,0,10+0.1,1,0,2,rejected,20128,-3.83,2.33,172.8
