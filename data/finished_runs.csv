@@ -10422,3 +10422,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2e2c4deaebfcf40224b9a3,2026-12-25T08:41:49Z,2026-12-25T08:41:49Z,Flex21,fishtest-test,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b28428c718fdce2b21969df,2026-12-25T10:25:42Z,2026-12-20T21:03:08Z,vdv,master,Progtest,1,60+0.6,1,,,completed,60000,42.00,1.28,3091.2
 6b2e4b6c90dacdcd1acce056,2026-12-25T10:54:36Z,2026-12-25T10:54:36Z,Flex21,fishtest-test,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b2e5ffff71068189eef2803,2026-12-25T14:26:18Z,2026-12-25T12:22:23Z,Viren6,v11,STC,1,10+0.1,1,,,completed,20000,21.10,2.33,171.7
