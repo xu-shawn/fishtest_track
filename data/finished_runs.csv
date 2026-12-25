@@ -10384,6 +10384,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b28faea718fdce2b2196b0d,2026-12-23T23:19:00Z,2026-12-21T10:09:46Z,rn,tame-infinity,STC,0,10+0.1,1,-1.75,0.25,passed,50464,1.27,1.40,433.3
 6b1eac8d9d928429d7ec5915,2026-12-24T02:35:11Z,2026-12-13T14:32:45Z,CoderProandTester,hindsight/reduction,LTC,0,60+0.6,1,0.5,2.5,failed,186708,0.46,0.72,9619.2
 6b2bf9a7718fdce2b2196da5,2026-12-24T04:47:29Z,2026-12-23T16:41:11Z,Mineta,test/2f24354c/1,STC,0,10+0.1,1,0,2,passed,39040,2.61,1.62,335.2
+6b285eab718fdce2b2196a1a,2026-12-24T05:32:34Z,2026-12-20T23:03:07Z,Fisherman,ICL_AVX512_16,STC,0,10+0.1,1,0,2,stopped,127936,-0.05,0.89,1098.5
 6b2ad6c9718fdce2b2196ce2,2026-12-24T05:40:15Z,2026-12-22T20:00:09Z,Fisherman,SkipEval,STC,0,10+0.1,1,0,2,stopped,29696,-1.57,1.95,255.0
 6b2c240a718fdce2b2196dc1,2026-12-24T06:12:25Z,2026-12-23T19:42:02Z,CoderProandTester,nnue-eval-calibration-v2,STC,0,10+0.1,1,0,2,rejected,14144,-5.90,2.86,121.4
 6b2c116a718fdce2b2196db5,2026-12-24T08:36:11Z,2026-12-23T18:22:34Z,CoderProandTester,nnue-live-eval-calibration,STC,0,10+0.1,1,0,2,rejected,13664,-6.08,2.87,117.3
@@ -10404,3 +10405,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2b98e0718fdce2b2196d62,2026-12-24T22:44:26Z,2026-12-23T09:48:16Z,shawnxu,test1802,LTC,1,60+0.6,1,0.5,2.5,passed,62646,1.99,1.25,3227.5
 6b2cf120718fdce2b2196e42,2026-12-24T23:08:08Z,2026-12-24T10:17:04Z,ianfab,qsee,STC,0,10+0.1,1,0,2,rejected,8608,-9.81,3.64,73.9
 6b2c4377718fdce2b2196de2,2026-12-24T23:42:32Z,2026-12-23T21:56:07Z,Fisherman,VNNI_ACC_GCC,STC,0,10+0.1,1,0,2,stopped,60000,-0.42,1.31,515.2
+6b2ae420718fdce2b2196cf8,2026-12-25T00:31:50Z,2026-12-22T20:57:04Z,Benroc,nearnull-nodes-steps,STC,0,10+0.1,1,0,2,passed,44064,2.43,1.57,378.4
+6b2d5289718fdce2b2196eb1,2026-12-25T00:36:24Z,2026-12-24T17:12:41Z,ChairSleeper,exp/policy128-volatility,STC,0,10+0.1,1,0,2,stopped,6624,-8.24,4.10,56.9
