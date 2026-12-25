@@ -10411,3 +10411,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2649cc356dabb25c64b91b,2026-12-25T01:31:59Z,2026-12-19T09:09:32Z,Vizvezdenec,moreNmpSmp3,SMP,0,5+0.05,8,0,2,failed,50280,1.23,1.42,1727.0
 6b2b7fdd718fdce2b2196d49,2026-12-25T01:48:16Z,2026-12-23T08:01:33Z,shawnxu,test1801,STC,1,10+0.1,1,0,2,passed,109760,1.29,1.01,942.5
 6b2dd24d718fdce2b2196f48,2026-12-25T02:36:46Z,2026-12-25T02:17:49Z,ChairSleeper,exp/policy128-volatility,STC,0,10+0.1,1,0,2,stopped,32,-43.65,48.70,0.3
+6b2a3755718fdce2b2196c3e,2026-12-25T03:58:33Z,2026-12-22T08:39:49Z,rn,rm-followPV,STC,0,10+0.1,1,-1.75,0.25,passed,59136,1.09,1.36,507.8
