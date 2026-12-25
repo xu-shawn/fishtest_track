@@ -10427,3 +10427,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2d14f3718fdce2b2196e66,2026-12-25T17:58:08Z,2026-12-24T12:49:55Z,penneponne,c2s/62b-research-ttpv-no-shallower,STC,0,10+0.1,1,0,2,rejected,20128,-3.83,2.33,172.8
 6b28702d718fdce2b2196a59,2026-12-25T18:51:52Z,2026-12-21T00:17:49Z,Fisherman,ICL_AVX512_16,STC,0,10+0.1,1,0,2,stopped,114720,-0.00,0.94,985.1
 6b275fc6356dabb25c64bb22,2026-12-25T19:37:08Z,2026-12-20T04:55:34Z,Fisherman,PR7472,STC,0,10+0.1,1,0,2,stopped,131296,0.01,0.88,1127.4
+6b2e6501f71068189eef280b,2026-12-25T21:58:16Z,2026-12-25T12:43:45Z,Viren6,v11,VVLTC,1,60+0.6,8,,,completed,20000,17.77,1.94,8243.2
