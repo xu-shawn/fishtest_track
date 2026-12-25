@@ -10407,3 +10407,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2c4377718fdce2b2196de2,2026-12-24T23:42:32Z,2026-12-23T21:56:07Z,Fisherman,VNNI_ACC_GCC,STC,0,10+0.1,1,0,2,stopped,60000,-0.42,1.31,515.2
 6b2ae420718fdce2b2196cf8,2026-12-25T00:31:50Z,2026-12-22T20:57:04Z,Benroc,nearnull-nodes-steps,STC,0,10+0.1,1,0,2,passed,44064,2.43,1.57,378.4
 6b2d5289718fdce2b2196eb1,2026-12-25T00:36:24Z,2026-12-24T17:12:41Z,ChairSleeper,exp/policy128-volatility,STC,0,10+0.1,1,0,2,stopped,6624,-8.24,4.10,56.9
+6b287559718fdce2b2196a5d,2026-12-25T00:57:34Z,2026-12-21T00:39:53Z,Benroc,nearnull-curve-early,STC,0,10+0.1,1,0,2,stopped,77600,0.61,1.20,666.3
