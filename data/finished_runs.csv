@@ -10417,3 +10417,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2df628718fdce2b2196f94,2026-12-25T04:50:48Z,2026-12-25T04:50:48Z,shawnxu,test1803,STC,1,10+0.1,1,0,2,stopped,0,,,0.0
 6b2df633718fdce2b2196f96,2026-12-25T04:50:59Z,2026-12-25T04:50:59Z,shawnxu,test1804,STC,1,10+0.1,1,0,2,stopped,0,,,0.0
 6b2d5d02718fdce2b2196eba,2026-12-25T05:19:41Z,2026-12-24T17:57:22Z,ChairSleeper,exp/policy128-volatility,STC,0,10+0.1,1,0,2,stopped,7840,-4.74,3.79,67.3
+6b2b0404718fdce2b2196d0d,2026-12-25T06:17:01Z,2026-12-22T23:13:08Z,Disservin,nn-f40090073e75.nnue,STC,1,10+0.1,1,0,2,rejected,174272,-0.01,0.81,1496.4
