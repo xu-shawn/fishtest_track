@@ -10435,3 +10435,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2e83abf71068189eef281c,2026-12-26T01:30:16Z,2026-12-25T14:54:35Z,87flowers,crosscorr,STC,0,10+0.1,1,0,2,stopped,5152,-5.26,4.62,44.2
 6b2f2324f71068189eef28fa,2026-12-26T02:15:00Z,2026-12-26T02:15:00Z,Elhamuddin,futility-margin-eval-scale,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b2f28f6f71068189eef2901,2026-12-26T02:39:50Z,2026-12-26T02:39:50Z,joeyhlu,avoid-stalls-and-realignment,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b2ca59a718fdce2b2196e14,2026-12-26T03:56:32Z,2026-12-24T04:54:50Z,Mineta,test/3d0c5c22/1,STC,0,10+0.1,1,0,2,stopped,80000,0.03,1.13,686.9
