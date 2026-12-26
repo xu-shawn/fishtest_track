@@ -10443,3 +10443,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2bf5d8718fdce2b2196d9f,2026-12-26T08:51:03Z,2026-12-23T16:24:56Z,THRedLeader,dexter/search-tt-history-experiment,STC,0,10+0.1,1,0,2,stopped,52576,-0.46,1.45,451.5
 6b2f8082f71068189eef2951,2026-12-26T08:53:22Z,2026-12-26T08:53:22Z,THRedLeader,remove-unused-numa-templates,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b2f996ff71068189eef299a,2026-12-26T10:39:43Z,2026-12-26T10:39:43Z,Gruenerapfel,rfp-uncertainty-balanced,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b16e5b0eae84bb378a288ee,2026-12-26T11:21:00Z,2026-12-07T16:58:24Z,Vizvezdenec,seeQsScale1,STC,0,10+0.1,1,0,2,rejected,445824,0.29,0.48,3828.1
