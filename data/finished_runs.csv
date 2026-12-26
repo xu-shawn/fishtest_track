@@ -10450,3 +10450,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1e938d9d928429d7ec58e9,2026-12-26T13:06:57Z,2026-12-13T12:46:05Z,tsoj,se-node-count-v2-rebased,VVLTC,0,60+0.6,8,-1.75,0.25,stopped,80546,0.35,0.97,33197.8
 6b2da7e2718fdce2b2196f29,2026-12-26T13:39:41Z,2026-12-24T23:16:50Z,ianfab,rfpcc,STC,0,10+0.1,1,0,2,rejected,25856,-2.89,2.09,222.0
 6b2df668718fdce2b2196f98,2026-12-26T14:40:38Z,2026-12-25T04:51:52Z,ChairSleeper,exp/policy128-volatility,STC,0,10+0.1,1,0,2,rejected,22592,-3.35,2.22,194.0
+6b299885718fdce2b2196bcd,2026-12-26T14:43:42Z,2026-12-21T21:22:13Z,xoto,tm_model_2c,SPSA,0,10+0.1,1,,,stopped,95516,0.61,1.07,820.2
+6b2fd5daf71068189eef29c1,2026-12-26T14:57:30Z,2026-12-26T14:57:30Z,xoto,tm_model_2c,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
