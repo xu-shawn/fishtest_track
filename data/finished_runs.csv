@@ -10432,3 +10432,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b19c0b2da4dd97e45caa773,2026-12-26T01:06:11Z,2026-12-09T20:57:22Z,CoderProandTester,search-aspiration-tt-window,STC,0,10+0.1,1,0,2,stopped,435968,0.35,0.50,3743.5
 6b2a9a7b718fdce2b2196c9b,2026-12-26T01:07:14Z,2026-12-22T15:42:51Z,CoderProandTester,search-iir-shallow-tt,STC,0,10+0.1,1,0,2,stopped,61632,-0.82,1.34,529.2
 6b2f0c27f71068189eef28da,2026-12-26T01:07:21Z,2026-12-26T00:36:55Z,CoderProandTester,new-net2,STC,1,10+0.1,1,0,2,stopped,256,-233.28,23.77,2.2
+6b2e83abf71068189eef281c,2026-12-26T01:30:16Z,2026-12-25T14:54:35Z,87flowers,crosscorr,STC,0,10+0.1,1,0,2,stopped,5152,-5.26,4.62,44.2
