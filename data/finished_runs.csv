@@ -10452,3 +10452,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2df668718fdce2b2196f98,2026-12-26T14:40:38Z,2026-12-25T04:51:52Z,ChairSleeper,exp/policy128-volatility,STC,0,10+0.1,1,0,2,rejected,22592,-3.35,2.22,194.0
 6b299885718fdce2b2196bcd,2026-12-26T14:43:42Z,2026-12-21T21:22:13Z,xoto,tm_model_2c,SPSA,0,10+0.1,1,,,stopped,95516,0.61,1.07,820.2
 6b2fd5daf71068189eef29c1,2026-12-26T14:57:30Z,2026-12-26T14:57:30Z,xoto,tm_model_2c,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b28b67f718fdce2b2196ab4,2026-12-26T15:39:36Z,2026-12-21T05:17:51Z,xoto,tm_model_2c,STC,0,10+0.1,1,0,2,stopped,116160,-0.07,0.97,997.4
