@@ -10440,3 +10440,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2df9cb718fdce2b2196fa6,2026-12-26T05:19:33Z,2026-12-25T05:06:19Z,shawnxu,test1804,STC,1,10+0.1,1,0,2,stopped,32768,-0.74,1.84,281.4
 6b2ec854f71068189eef2893,2026-12-26T07:57:03Z,2026-12-25T19:47:32Z,fwoodruff,corrhist-cutoff-surprise,STC,0,10+0.1,1,0,2,stopped,7424,-6.37,3.77,63.7
 6b2f04c3f71068189eef28ce,2026-12-26T08:07:10Z,2026-12-26T00:05:23Z,87flowers,hashcontcorr,STC,0,10+0.1,1,0,2,stopped,8512,-6.00,3.56,73.1
+6b2bf5d8718fdce2b2196d9f,2026-12-26T08:51:03Z,2026-12-23T16:24:56Z,THRedLeader,dexter/search-tt-history-experiment,STC,0,10+0.1,1,0,2,stopped,52576,-0.46,1.45,451.5
+6b2f8082f71068189eef2951,2026-12-26T08:53:22Z,2026-12-26T08:53:22Z,THRedLeader,remove-unused-numa-templates,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
