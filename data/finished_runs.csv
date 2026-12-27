@@ -10455,6 +10455,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2d1fae718fdce2b2196e76,2026-12-26T16:39:22Z,2026-12-24T13:35:42Z,Benroc,root-pinned,STC,0,10+0.1,1,0,2,passed,37056,2.82,1.73,318.2
 6b2adaa1718fdce2b2196ce7,2026-12-26T17:38:04Z,2026-12-22T20:16:33Z,Fisherman,RedLess,STC,0,10+0.1,1,0,2,stopped,80000,0.09,1.18,686.9
 6b27f532356dabb25c64bba6,2026-12-26T18:32:29Z,2026-12-20T15:33:06Z,tobi437a,e1-quiet-check-see-margin,LTC,0,60+0.6,1,0.5,2.5,failed,84606,0.35,1.07,4358.9
+6b30232ef71068189eef2a2d,2026-12-26T20:27:26Z,2026-12-26T20:27:26Z,vsnehank,simplify-signed-bonus,STC,0,10+0.1,1,-1.75,0.25,stopped,0,,,0.0
 6b2e83abf71068189eef281c,2026-12-26T21:00:21Z,2026-12-25T14:54:35Z,87flowers,crosscorr,STC,0,10+0.1,1,0,2,stopped,16256,-3.21,2.59,139.6
 6b1e47239d928429d7ec5890,2026-12-26T21:10:31Z,2026-12-13T07:20:03Z,feeling4vibes,test/more-hindsight-reduction-if-opp-much-worse-reb,LTC,0,60+0.6,1,0.5,2.5,rejected,152082,0.15,0.79,7835.3
 6b30516d9c2511510e77d0ea,2026-12-26T23:44:45Z,2026-12-26T23:44:45Z,shawnxu,test1806,STC,1,10+0.1,1,0,2,stopped,0,,,0.0
