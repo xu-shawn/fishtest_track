@@ -10484,3 +10484,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2ec5d4f71068189eef2883,2026-12-27T15:54:15Z,2026-12-25T19:36:52Z,TheBlackPlague,smp-noise-position,SMP,0,5+0.05,8,0,2,stopped,14448,-4.91,2.63,496.2
 6b2cb925718fdce2b2196e2c,2026-12-27T17:00:16Z,2026-12-24T06:18:13Z,Omed,tt-optimize,STC,0,10+0.1,1,0,2,rejected,65376,-0.80,1.24,561.4
 6b3052f19c2511510e77d0ee,2026-12-27T17:11:21Z,2026-12-26T23:51:13Z,shawnxu,test1806,STC,1,10+0.1,1,0,2,passed,57408,2.01,1.39,492.9
+6b2fa31cf71068189eef29a1,2026-12-27T19:30:09Z,2026-12-26T11:21:00Z,bbus,o3-lmr-capture-history,STC,0,10+0.1,1,0,2,stopped,29472,1.38,1.94,253.1
