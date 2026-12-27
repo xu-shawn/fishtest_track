@@ -10466,3 +10466,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b295f38718fdce2b2196b68,2026-12-27T02:28:12Z,2026-12-21T17:17:44Z,rn,recent-effort,STC,0,10+0.1,1,0,2,rejected,122304,-0.21,0.91,1050.2
 6b284298718fdce2b21969e1,2026-12-27T03:14:13Z,2026-12-20T21:03:20Z,vdv,master,Progtest,1,60+0.6,8,,,completed,60000,30.65,1.16,24729.6
 6b25b0ff356dabb25c64b87c,2026-12-27T05:04:23Z,2026-12-18T22:17:35Z,sg,blending_node_type3a,STC,0,10+0.1,1,0,2,rejected,156000,-0.07,0.84,1339.5
+6b2face9f71068189eef29b1,2026-12-27T07:02:25Z,2026-12-26T12:02:49Z,fwoodruff,opponent-history-reduction,STC,0,10+0.1,1,0,2,stopped,12640,-3.66,2.99,108.5
+6b297d60718fdce2b2196b85,2026-12-27T07:11:26Z,2026-12-21T19:26:24Z,fwoodruff,refutation-stack,STC,0,10+0.1,1,0,2,stopped,74656,-0.22,1.21,641.0
