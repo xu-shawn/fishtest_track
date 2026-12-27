@@ -10462,3 +10462,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2d14e3718fdce2b2196e64,2026-12-27T00:37:29Z,2026-12-24T12:49:39Z,penneponne,c2s/59b-se-deep-margin,STC,0,10+0.1,1,0,2,rejected,44576,-1.48,1.59,382.8
 6b23794201de54bfcf119b91,2026-12-27T01:12:59Z,2026-12-17T05:55:14Z,Vizvezdenec,moreNmpSmp1,SMP,0,5+0.05,8,0,2,rejected,85640,-0.50,1.09,2941.4
 6b2c3348718fdce2b2196dcc,2026-12-27T01:48:50Z,2026-12-23T20:47:04Z,Benroc,futility-threat,STC,0,10+0.1,1,0,2,stopped,65088,-0.48,1.31,558.9
+6b295f38718fdce2b2196b68,2026-12-27T02:28:12Z,2026-12-21T17:17:44Z,rn,recent-effort,STC,0,10+0.1,1,0,2,rejected,122304,-0.21,0.91,1050.2
