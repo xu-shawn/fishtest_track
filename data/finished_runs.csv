@@ -10471,3 +10471,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b309e739c2511510e77d1d0,2026-12-27T08:36:19Z,2026-12-27T05:13:23Z,Fisherman,SortMore,STC,0,10+0.1,1,0,2,stopped,4192,1.24,5.24,36.0
 6b2d60a6718fdce2b2196ebc,2026-12-27T08:40:58Z,2026-12-24T18:12:54Z,ElephantMuse,pawn-history-malus,STC,0,10+0.1,1,0,2,rejected,49472,-1.30,1.51,424.8
 6b2a5392718fdce2b2196c72,2026-12-27T08:45:14Z,2026-12-22T10:40:18Z,sg,futility_excluded2,STC,0,10+0.1,1,0,2,rejected,91136,-0.46,1.10,782.6
+6b24d3b1356dabb25c64b73c,2026-12-27T08:59:56Z,2026-12-18T06:33:21Z,0x539,mp-filter-ttmove,STC,0,10+0.1,1,-1.75,0.25,passed,246688,-0.02,0.67,2118.2
