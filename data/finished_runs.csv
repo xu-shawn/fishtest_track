@@ -10481,3 +10481,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b28f210718fdce2b2196aea,2026-12-27T14:09:37Z,2026-12-21T09:32:00Z,ianfab,qfut,LTC,0,60+0.6,1,0.5,2.5,rejected,41838,-1.26,1.52,2155.5
 6b2af887718fdce2b2196d05,2026-12-27T14:12:42Z,2026-12-22T22:24:07Z,CoderProandTester,search-singular-node-surprise,STC,0,10+0.1,1,0,2,stopped,88640,-0.30,1.11,761.1
 6b2eda40f71068189eef289d,2026-12-27T14:39:17Z,2026-12-25T21:04:00Z,THRedLeader,remove-redundant-nnue-replication,STC,0,10+0.1,1,-1.75,0.25,stopped,36832,-0.71,1.65,316.3
+6b2ec5d4f71068189eef2883,2026-12-27T15:54:15Z,2026-12-25T19:36:52Z,TheBlackPlague,smp-noise-position,SMP,0,5+0.05,8,0,2,stopped,14448,-4.91,2.63,496.2
