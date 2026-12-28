@@ -10499,3 +10499,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b27d5a7356dabb25c64bb8a,2026-12-28T12:51:53Z,2026-12-20T13:18:31Z,fwoodruff,pawn-hist-pawn-captures,STC,0,10+0.1,1,0,2,stopped,62720,-0.43,1.33,538.6
 6b1884c9a05bfe603c64d48a,2026-12-28T14:23:11Z,2026-12-08T22:29:29Z,sg,blending_node_type_a,STC,0,10+0.1,1,0,2,rejected,544640,0.33,0.45,4676.6
 6b311ca09c2511510e77d32f,2026-12-28T14:50:37Z,2026-12-27T14:11:44Z,ianfab,singular_corr,STC,0,10+0.1,1,0,2,stopped,21920,-3.23,2.26,188.2
+6b29ae09718fdce2b2196be8,2026-12-28T16:56:30Z,2026-12-21T22:54:01Z,sg,futility_excluded,STC,0,10+0.1,1,0,2,rejected,121248,-0.22,0.95,1041.1
