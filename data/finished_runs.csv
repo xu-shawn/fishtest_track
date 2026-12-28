@@ -10504,3 +10504,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b32764b9c2511510e77d586,2026-12-28T20:15:20Z,2026-12-28T14:46:35Z,rn,tt-quant4,STC,0,10+0.1,1,0,2,rejected,6528,-12.99,4.20,56.1
 6b2649cc356dabb25c64b91b,2026-12-28T20:17:21Z,2026-12-19T09:09:32Z,Vizvezdenec,moreNmpSmp3,SMP,0,5+0.05,8,0,2,passed,79328,1.52,1.13,2724.7
 6b316ea89c2511510e77d40d,2026-12-28T21:46:36Z,2026-12-27T20:01:44Z,bbus,o3-lmr-capture-history-latest,STC,0,10+0.1,1,0,2,stopped,22912,-2.17,2.19,196.7
+6b32e5619c2511510e77d617,2026-12-28T22:40:33Z,2026-12-28T22:40:33Z,lsst,az-5pct,LTC,0,60+0.6,1,,,stopped,0,,,0.0
+6b300eecf71068189eef2a1c,2026-12-28T22:47:27Z,2026-12-26T19:01:00Z,0x539,tt-save-singular,STC,0,10+0.1,1,0,2,rejected,59456,-0.96,1.36,510.5
