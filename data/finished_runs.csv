@@ -10453,7 +10453,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2fd5daf71068189eef29c1,2026-12-26T14:57:30Z,2026-12-26T14:57:30Z,xoto,tm_model_2c,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b28b67f718fdce2b2196ab4,2026-12-26T15:39:36Z,2026-12-21T05:17:51Z,xoto,tm_model_2c,STC,0,10+0.1,1,0,2,stopped,116160,-0.07,0.97,997.4
 6b2d1fae718fdce2b2196e76,2026-12-26T16:39:22Z,2026-12-24T13:35:42Z,Benroc,root-pinned,STC,0,10+0.1,1,0,2,passed,37056,2.82,1.73,318.2
-6b2adaa1718fdce2b2196ce7,2026-12-26T17:38:04Z,2026-12-22T20:16:33Z,Fisherman,RedLess,STC,0,10+0.1,1,0,2,stopped,80000,0.09,1.18,686.9
 6b27f532356dabb25c64bba6,2026-12-26T18:32:29Z,2026-12-20T15:33:06Z,tobi437a,e1-quiet-check-see-margin,LTC,0,60+0.6,1,0.5,2.5,failed,84606,0.35,1.07,4358.9
 6b30232ef71068189eef2a2d,2026-12-26T20:27:26Z,2026-12-26T20:27:26Z,vsnehank,simplify-signed-bonus,STC,0,10+0.1,1,-1.75,0.25,stopped,0,,,0.0
 6b2e83abf71068189eef281c,2026-12-26T21:00:21Z,2026-12-25T14:54:35Z,87flowers,crosscorr,STC,0,10+0.1,1,0,2,stopped,16256,-3.21,2.59,139.6
@@ -10495,4 +10494,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b32156e9c2511510e77d51b,2026-12-28T07:53:18Z,2026-12-28T07:53:18Z,Benroc,relative-eval-gain,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b30e60e9c2511510e77d2c6,2026-12-28T08:27:35Z,2026-12-27T10:18:54Z,fwoodruff,sibling-correction,STC,0,10+0.1,1,0,2,stopped,15520,-4.68,2.66,133.3
 6b281ed4718fdce2b21969a4,2026-12-28T10:43:03Z,2026-12-20T18:30:44Z,fauzi2,14008,STC,0,10+0.1,1,-1.75,0.25,stopped,157440,-0.81,0.84,1351.9
+6b2adaa1718fdce2b2196ce7,2026-12-28T11:46:19Z,2026-12-22T20:16:33Z,Fisherman,RedLess,STC,0,10+0.1,1,0,2,stopped,115968,-0.15,0.98,995.8
 6b3194e89c2511510e77d441,2026-12-28T12:34:00Z,2026-12-27T22:44:56Z,linrock,neon-prefetch,STC,0,10+0.1,1,0,2,passed,12256,7.29,2.90,105.2
+6b27d5a7356dabb25c64bb8a,2026-12-28T12:51:53Z,2026-12-20T13:18:31Z,fwoodruff,pawn-hist-pawn-captures,STC,0,10+0.1,1,0,2,stopped,62720,-0.43,1.33,538.6
