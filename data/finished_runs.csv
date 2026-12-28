@@ -10486,3 +10486,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b3052f19c2511510e77d0ee,2026-12-27T17:11:21Z,2026-12-26T23:51:13Z,shawnxu,test1806,STC,1,10+0.1,1,0,2,passed,57408,2.01,1.39,492.9
 6b2fa31cf71068189eef29a1,2026-12-27T19:30:09Z,2026-12-26T11:21:00Z,bbus,o3-lmr-capture-history,STC,0,10+0.1,1,0,2,stopped,29472,1.38,1.94,253.1
 6b300dfff71068189eef2a17,2026-12-27T21:16:52Z,2026-12-26T18:57:03Z,87flowers,asymmetric-corr-bonus,STC,0,10+0.1,1,0,2,stopped,22176,-2.07,2.25,190.4
+6b2d596a718fdce2b2196eb6,2026-12-28T00:31:26Z,2026-12-24T17:42:02Z,jimaster,nearnull-corr-retune,STC,0,10+0.1,1,0,2,rejected,68128,-0.79,1.28,585.0
