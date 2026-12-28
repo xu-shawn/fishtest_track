@@ -10489,3 +10489,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2d596a718fdce2b2196eb6,2026-12-28T00:31:26Z,2026-12-24T17:42:02Z,jimaster,nearnull-corr-retune,STC,0,10+0.1,1,0,2,rejected,68128,-0.79,1.28,585.0
 6b311cb29c2511510e77d331,2026-12-28T04:30:06Z,2026-12-27T14:12:02Z,Viren6,it0-small-speedups,STC,0,10+0.1,1,0,2,passed,61888,1.81,1.27,531.4
 6b31a03a9c2511510e77d48e,2026-12-28T05:57:44Z,2026-12-27T23:33:14Z,Disservin,row-layout,STC,0,10+0.1,1,0,2,passed,18304,4.99,2.35,157.2
+6b2e69d7f71068189eef2813,2026-12-28T06:19:42Z,2026-12-25T13:04:23Z,ElephantMuse,pawn-history-malus-take2b,STC,0,10+0.1,1,0,2,rejected,52032,-1.17,1.45,446.8
