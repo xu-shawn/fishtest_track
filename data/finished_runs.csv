@@ -10492,3 +10492,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2e69d7f71068189eef2813,2026-12-28T06:19:42Z,2026-12-25T13:04:23Z,ElephantMuse,pawn-history-malus-take2b,STC,0,10+0.1,1,0,2,rejected,52032,-1.17,1.45,446.8
 6b2b68f9718fdce2b2196d31,2026-12-28T07:02:33Z,2026-12-23T06:23:53Z,vsnehank,simplify-cmhc-multipliers,STC,0,10+0.1,1,-1.75,0.25,passed,86016,0.64,1.14,738.6
 6b30668c9c2511510e77d104,2026-12-28T07:41:50Z,2026-12-27T01:14:52Z,Benroc,relative-eval-gain,STC,0,10+0.1,1,0,2,passed,20160,4.79,2.35,173.1
+6b32156e9c2511510e77d51b,2026-12-28T07:53:18Z,2026-12-28T07:53:18Z,Benroc,relative-eval-gain,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
