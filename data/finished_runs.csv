@@ -10508,6 +10508,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b300eecf71068189eef2a1c,2026-12-28T22:47:27Z,2026-12-26T19:01:00Z,0x539,tt-save-singular,STC,0,10+0.1,1,0,2,rejected,59456,-0.96,1.36,510.5
 6b27dd75356dabb25c64bb94,2026-12-29T00:19:13Z,2026-12-20T13:51:49Z,feeling4vibes,test/nonlinear-50-move-rule-dampening,STC,0,10+0.1,1,0,2,rejected,188672,0.03,0.77,1620.1
 6b32e7e29c2511510e77d61c,2026-12-29T02:23:04Z,2026-12-28T22:51:14Z,lsst,az-5pct,STC,0,10+0.1,1,,,stopped,1398,-67.18,8.39,12.0
+6b331a669c2511510e77d63b,2026-12-29T02:26:46Z,2026-12-29T02:26:46Z,lsst,az-5pct,LTC,0,60+0.6,1,,,stopped,0,,,0.0
 6b2a21d0718fdce2b2196c33,2026-12-29T02:31:45Z,2026-12-22T07:08:00Z,vsnehank,linux-no-pie,STC,0,10+0.1,1,0,2,passed,196128,0.88,0.71,1684.1
 6b328afc9c2511510e77d591,2026-12-29T04:32:17Z,2026-12-28T16:14:52Z,ianfab,rfp_ttlower,STC,0,10+0.1,1,0,2,rejected,10400,-7.89,3.28,89.3
 6b22d13701de54bfcf119b01,2026-12-29T06:42:03Z,2026-12-16T17:58:15Z,bobbypaper,nnue-sparse-affine-loop,STC,0,10+0.1,1,0,2,passed,436928,0.66,0.48,3751.8
