@@ -10515,3 +10515,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2577b1356dabb25c64b805,2026-12-29T08:31:05Z,2026-12-18T18:13:05Z,ianfab,cfut_see,STC,0,10+0.1,1,0,2,passed,221888,0.88,0.71,1905.3
 6b2d1505718fdce2b2196e68,2026-12-29T09:33:10Z,2026-12-24T12:50:13Z,penneponne,c2s/61b-shuffle-se-multicut-only,STC,0,10+0.1,1,0,2,rejected,103648,-0.34,0.99,890.0
 6b25469c356dabb25c64b7a0,2026-12-29T09:51:03Z,2026-12-18T14:43:40Z,AdrianStockfish,quadratic,STC,0,10+0.1,1,0,2,rejected,310944,0.21,0.60,2670.0
+6b303211f71068189eef2a44,2026-12-29T10:16:42Z,2026-12-26T21:30:57Z,Vizvezdenec,seeQsScale2,STC,0,10+0.1,1,0,2,rejected,42656,-1.53,1.61,366.3
