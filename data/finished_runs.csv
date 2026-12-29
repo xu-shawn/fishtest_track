@@ -10530,3 +10530,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b34163835f9bcc46652de38,2026-12-29T20:21:12Z,2026-12-29T20:21:12Z,THRedLeader,lmr-hindsight-balance,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b34169c35f9bcc46652de3b,2026-12-29T20:22:52Z,2026-12-29T20:22:52Z,THRedLeader,lmr-hindsight-balance,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b34179a35f9bcc46652de4e,2026-12-29T20:27:06Z,2026-12-29T20:27:06Z,THRedLeader,lmr-hindsight-balance,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b325d6e9c2511510e77d56f,2026-12-29T20:48:24Z,2026-12-28T13:00:30Z,fwoodruff,setup-and-loose-pieces,STC,0,10+0.1,1,0,2,stopped,18560,-2.08,2.41,159.4
+6b341d0d35f9bcc46652de57,2026-12-29T20:50:21Z,2026-12-29T20:50:21Z,jimaster,nn-margin-depth,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
