@@ -10522,3 +10522,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b303221f71068189eef2a46,2026-12-29T13:12:45Z,2026-12-26T21:31:13Z,Elhamuddin,scale-futility-margin,STC,0,10+0.1,1,0,2,rejected,56768,-1.03,1.39,487.4
 6b3268779c2511510e77d577,2026-12-29T13:45:12Z,2026-12-28T13:47:35Z,Disservin,smaller-state,STC,0,10+0.1,1,0,2,passed,58976,1.84,1.29,506.4
 6b2feeaff71068189eef29d3,2026-12-29T14:04:22Z,2026-12-26T16:43:27Z,Benroc,root-pinned-rebased,LTC,0,60+0.6,1,0.5,2.5,rejected,19980,-3.36,2.19,1029.4
+6b2b6911718fdce2b2196d33,2026-12-29T16:08:45Z,2026-12-23T06:24:17Z,vsnehank,simplify-full-depth-threshold,STC,0,10+0.1,1,-1.75,0.25,passed,126816,0.32,0.93,1088.9
