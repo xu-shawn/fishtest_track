@@ -10512,3 +10512,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2a21d0718fdce2b2196c33,2026-12-29T02:31:45Z,2026-12-22T07:08:00Z,vsnehank,linux-no-pie,STC,0,10+0.1,1,0,2,passed,196128,0.88,0.71,1684.1
 6b328afc9c2511510e77d591,2026-12-29T04:32:17Z,2026-12-28T16:14:52Z,ianfab,rfp_ttlower,STC,0,10+0.1,1,0,2,rejected,10400,-7.89,3.28,89.3
 6b22d13701de54bfcf119b01,2026-12-29T06:42:03Z,2026-12-16T17:58:15Z,bobbypaper,nnue-sparse-affine-loop,STC,0,10+0.1,1,0,2,passed,436928,0.66,0.48,3751.8
+6b2577b1356dabb25c64b805,2026-12-29T08:31:05Z,2026-12-18T18:13:05Z,ianfab,cfut_see,STC,0,10+0.1,1,0,2,passed,221888,0.88,0.71,1905.3
