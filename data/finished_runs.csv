@@ -10506,3 +10506,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b316ea89c2511510e77d40d,2026-12-28T21:46:36Z,2026-12-27T20:01:44Z,bbus,o3-lmr-capture-history-latest,STC,0,10+0.1,1,0,2,stopped,22912,-2.17,2.19,196.7
 6b32e5619c2511510e77d617,2026-12-28T22:40:33Z,2026-12-28T22:40:33Z,lsst,az-5pct,LTC,0,60+0.6,1,,,stopped,0,,,0.0
 6b300eecf71068189eef2a1c,2026-12-28T22:47:27Z,2026-12-26T19:01:00Z,0x539,tt-save-singular,STC,0,10+0.1,1,0,2,rejected,59456,-0.96,1.36,510.5
+6b27dd75356dabb25c64bb94,2026-12-29T00:19:13Z,2026-12-20T13:51:49Z,feeling4vibes,test/nonlinear-50-move-rule-dampening,STC,0,10+0.1,1,0,2,rejected,188672,0.03,0.77,1620.1
