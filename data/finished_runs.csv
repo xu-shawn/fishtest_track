@@ -10552,3 +10552,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b351d9ea417f7728a1cdb0a,2026-12-30T15:28:44Z,2026-12-30T15:05:02Z,AdrianStockfish,seBonus,STC,0,10+0.1,1,0,2,rejected,1760,-58.99,8.22,15.1
 6b345cada417f7728a1cda11,2026-12-30T15:53:47Z,2026-12-30T01:21:49Z,CoderProandTester,best-move-focus,STC,0,10+0.1,1,0,2,rejected,11200,-7.20,3.13,96.2
 6b350d24a417f7728a1cdafd,2026-12-30T17:19:23Z,2026-12-30T13:54:44Z,shawnxu,test1807,STC,1,10+0.1,1,0,2,stopped,2528,-0.41,6.64,21.7
+6b34186135f9bcc46652de51,2026-12-30T17:55:55Z,2026-12-29T20:30:25Z,THRedLeader,lmr-hindsight-balance,STC,0,10+0.1,1,0,2,stopped,25472,-2.50,2.09,218.7
