@@ -10549,3 +10549,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2ec5b6f71068189eef2881,2026-12-30T11:41:51Z,2026-12-25T19:36:22Z,TheBlackPlague,smp-noise-constant,SMP,0,5+0.05,8,0,2,stopped,43256,-1.01,1.54,1485.7
 6b33abda9c2511510e77d6c4,2026-12-30T13:24:35Z,2026-12-29T12:47:22Z,sanityeclipse000,qs-stalemate-filter,STC,0,10+0.1,1,-1.75,0.25,stopped,21152,-1.74,2.18,181.6
 6b1b989534056ca0b2342008,2026-12-30T14:54:14Z,2026-12-11T06:30:45Z,Vizvezdenec,movepickerTwksReb1,LTC,0,60+0.6,1,-1.75,0.25,passed,238842,-0.00,0.64,12305.1
+6b351d9ea417f7728a1cdb0a,2026-12-30T15:28:44Z,2026-12-30T15:05:02Z,AdrianStockfish,seBonus,STC,0,10+0.1,1,0,2,rejected,1760,-58.99,8.22,15.1
