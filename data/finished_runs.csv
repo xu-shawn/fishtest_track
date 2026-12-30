@@ -10562,3 +10562,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b29ad93718fdce2b2196be6,2026-12-30T20:04:45Z,2026-12-21T22:52:03Z,Gruenerapfel,nmp-split-reduction,STC,0,10+0.1,1,0,2,rejected,151232,-0.09,0.86,1298.6
 6b2a261d718fdce2b2196c36,2026-12-30T20:13:55Z,2026-12-22T07:26:21Z,ianfab,lmp_eval_alpha,LTC,0,60+0.6,1,0.5,2.5,stopped,63432,-0.39,1.23,3268.0
 6b2e8b15f71068189eef2821,2026-12-30T20:39:02Z,2026-12-25T15:26:13Z,ChairSleeper,exp/nmp-corrhist,STC,0,10+0.1,1,0,2,rejected,135296,-0.15,0.90,1161.7
+6b282a7e718fdce2b21969b3,2026-12-30T21:04:09Z,2026-12-20T19:20:30Z,fwoodruff,refutation-common,STC,0,10+0.1,1,0,2,rejected,221024,0.09,0.71,1897.9
