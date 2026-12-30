@@ -10539,3 +10539,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b30db4f9c2511510e77d28c,2026-12-30T02:52:01Z,2026-12-27T09:33:03Z,Fisherman,SortMore,STC,0,10+0.1,1,0,2,rejected,54848,-1.10,1.41,471.0
 6b2d14cf718fdce2b2196e62,2026-12-30T02:56:24Z,2026-12-24T12:49:19Z,penneponne,c2s/65c-se-hist-cap-fade-deep,STC,0,10+0.1,1,0,2,rejected,111104,-0.29,1.00,954.0
 6b341d1235f9bcc46652de59,2026-12-30T04:14:11Z,2026-12-29T20:50:26Z,fwoodruff,near-miss-hash,STC,0,10+0.1,1,0,2,rejected,7392,-11.10,3.81,63.5
+6b3148479c2511510e77d39f,2026-12-30T09:28:21Z,2026-12-27T17:17:59Z,shawnxu,test1806,LTC,1,60+0.6,1,0.5,2.5,passed,166296,1.17,0.76,8567.6
