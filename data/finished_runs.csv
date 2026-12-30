@@ -10553,3 +10553,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b345cada417f7728a1cda11,2026-12-30T15:53:47Z,2026-12-30T01:21:49Z,CoderProandTester,best-move-focus,STC,0,10+0.1,1,0,2,rejected,11200,-7.20,3.13,96.2
 6b350d24a417f7728a1cdafd,2026-12-30T17:19:23Z,2026-12-30T13:54:44Z,shawnxu,test1807,STC,1,10+0.1,1,0,2,stopped,2528,-0.41,6.64,21.7
 6b34186135f9bcc46652de51,2026-12-30T17:55:55Z,2026-12-29T20:30:25Z,THRedLeader,lmr-hindsight-balance,STC,0,10+0.1,1,0,2,stopped,25472,-2.50,2.09,218.7
+6b354970a417f7728a1cdb36,2026-12-30T18:12:00Z,2026-12-30T18:12:00Z,vsnehank,rsi-v11-sparse,STC,1,10+0.1,1,0,2,stopped,0,,,0.0
+6b34d5daa417f7728a1cdaa7,2026-12-30T18:39:21Z,2026-12-30T09:58:50Z,fwoodruff,ignore-ttpv-after-extension,STC,0,10+0.1,1,0,2,stopped,6912,-5.38,4.01,59.4
+6b336d079c2511510e77d696,2026-12-30T18:44:49Z,2026-12-29T08:19:19Z,ianfab,se_recap,STC,0,10+0.1,1,0,2,rejected,28672,-2.54,1.95,246.2
