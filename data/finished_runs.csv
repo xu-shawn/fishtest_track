@@ -10534,3 +10534,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b341d0d35f9bcc46652de57,2026-12-29T20:50:21Z,2026-12-29T20:50:21Z,jimaster,nn-margin-depth,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b34217235f9bcc46652de5f,2026-12-29T21:20:46Z,2026-12-29T21:09:06Z,jimaster,nn-margin-depth,STC,0,10+0.1,1,0,2,stopped,64,-5.43,31.97,0.5
 6b318e019c2511510e77d436,2026-12-29T21:24:10Z,2026-12-27T22:15:29Z,CoderProandTester,persistent-move-history,STC,0,10+0.1,1,0,2,stopped,44160,-0.54,1.55,379.2
+6b308dae9c2511510e77d185,2026-12-30T01:26:55Z,2026-12-27T04:01:50Z,Omed,movepick_lph,STC,0,10+0.1,1,0,2,rejected,76896,-0.61,1.14,660.3
