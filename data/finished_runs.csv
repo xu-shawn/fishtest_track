@@ -10556,3 +10556,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b354970a417f7728a1cdb36,2026-12-30T18:12:00Z,2026-12-30T18:12:00Z,vsnehank,rsi-v11-sparse,STC,1,10+0.1,1,0,2,stopped,0,,,0.0
 6b34d5daa417f7728a1cdaa7,2026-12-30T18:39:21Z,2026-12-30T09:58:50Z,fwoodruff,ignore-ttpv-after-extension,STC,0,10+0.1,1,0,2,stopped,6912,-5.38,4.01,59.4
 6b336d079c2511510e77d696,2026-12-30T18:44:49Z,2026-12-29T08:19:19Z,ianfab,se_recap,STC,0,10+0.1,1,0,2,rejected,28672,-2.54,1.95,246.2
+6b2dba72718fdce2b2196f39,2026-12-30T19:05:01Z,2026-12-25T00:36:02Z,Benroc,nearnull-nodes-steps-rebased,LTC,0,60+0.6,1,0.5,2.5,rejected,44928,-1.11,1.46,2314.7
