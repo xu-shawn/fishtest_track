@@ -10536,3 +10536,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b308dae9c2511510e77d185,2026-12-30T01:26:55Z,2026-12-27T04:01:50Z,Omed,movepick_lph,STC,0,10+0.1,1,0,2,rejected,76896,-0.61,1.14,660.3
 6b318e019c2511510e77d436,2026-12-30T02:00:50Z,2026-12-27T22:15:29Z,CoderProandTester,persistent-move-history,STC,0,10+0.1,1,0,2,stopped,44480,-0.44,1.55,381.9
 6b3147a19c2511510e77d398,2026-12-30T02:23:12Z,2026-12-27T17:15:13Z,Krystal,singular-gap-lmr,STC,0,10+0.1,1,0,2,rejected,46176,-1.36,1.53,396.5
+6b30db4f9c2511510e77d28c,2026-12-30T02:52:01Z,2026-12-27T09:33:03Z,Fisherman,SortMore,STC,0,10+0.1,1,0,2,rejected,54848,-1.10,1.41,471.0
+6b2d14cf718fdce2b2196e62,2026-12-30T02:56:24Z,2026-12-24T12:49:19Z,penneponne,c2s/65c-se-hist-cap-fade-deep,STC,0,10+0.1,1,0,2,rejected,111104,-0.29,1.00,954.0
