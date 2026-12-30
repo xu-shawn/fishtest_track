@@ -10551,3 +10551,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b1b989534056ca0b2342008,2026-12-30T14:54:14Z,2026-12-11T06:30:45Z,Vizvezdenec,movepickerTwksReb1,LTC,0,60+0.6,1,-1.75,0.25,passed,238842,-0.00,0.64,12305.1
 6b351d9ea417f7728a1cdb0a,2026-12-30T15:28:44Z,2026-12-30T15:05:02Z,AdrianStockfish,seBonus,STC,0,10+0.1,1,0,2,rejected,1760,-58.99,8.22,15.1
 6b345cada417f7728a1cda11,2026-12-30T15:53:47Z,2026-12-30T01:21:49Z,CoderProandTester,best-move-focus,STC,0,10+0.1,1,0,2,rejected,11200,-7.20,3.13,96.2
+6b350d24a417f7728a1cdafd,2026-12-30T17:19:23Z,2026-12-30T13:54:44Z,shawnxu,test1807,STC,1,10+0.1,1,0,2,stopped,2528,-0.41,6.64,21.7
