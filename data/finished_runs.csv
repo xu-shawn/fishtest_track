@@ -10557,3 +10557,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b34d5daa417f7728a1cdaa7,2026-12-30T18:39:21Z,2026-12-30T09:58:50Z,fwoodruff,ignore-ttpv-after-extension,STC,0,10+0.1,1,0,2,stopped,6912,-5.38,4.01,59.4
 6b336d079c2511510e77d696,2026-12-30T18:44:49Z,2026-12-29T08:19:19Z,ianfab,se_recap,STC,0,10+0.1,1,0,2,rejected,28672,-2.54,1.95,246.2
 6b2dba72718fdce2b2196f39,2026-12-30T19:05:01Z,2026-12-25T00:36:02Z,Benroc,nearnull-nodes-steps-rebased,LTC,0,60+0.6,1,0.5,2.5,rejected,44928,-1.11,1.46,2314.7
+6b281dd0718fdce2b21969a0,2026-12-30T19:21:22Z,2026-12-20T18:26:24Z,ianfab,threat_28,STC,0,10+0.1,1,0,2,rejected,230048,0.11,0.69,1975.3
+6b343ae3a417f7728a1cd9f1,2026-12-30T19:26:07Z,2026-12-29T22:57:39Z,cooper,losing-quiets-later,STC,0,10+0.1,1,0,2,rejected,22912,-3.31,2.19,196.7
