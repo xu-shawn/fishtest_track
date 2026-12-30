@@ -10547,3 +10547,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b305ddf9c2511510e77d0f8,2026-12-30T11:19:09Z,2026-12-27T00:37:51Z,Gruenerapfel,rfp-eval-swing,STC,0,10+0.1,1,0,2,rejected,66560,-0.81,1.29,571.5
 6b2ec5e7f71068189eef2885,2026-12-30T11:41:50Z,2026-12-25T19:37:11Z,TheBlackPlague,smp-noise-own-constant,SMP,0,5+0.05,8,0,2,stopped,39096,0.36,1.60,1342.8
 6b2ec5b6f71068189eef2881,2026-12-30T11:41:51Z,2026-12-25T19:36:22Z,TheBlackPlague,smp-noise-constant,SMP,0,5+0.05,8,0,2,stopped,43256,-1.01,1.54,1485.7
+6b33abda9c2511510e77d6c4,2026-12-30T13:24:35Z,2026-12-29T12:47:22Z,sanityeclipse000,qs-stalemate-filter,STC,0,10+0.1,1,-1.75,0.25,stopped,21152,-1.74,2.18,181.6
