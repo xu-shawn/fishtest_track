@@ -1,15 +1,12 @@
 id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,llr,started
-6b3524f3a417f7728a1cdb11,Vizvezdenec,nmpReturnSE1,STC,0,10+0.1,1,0,2,14752,2.97,2.72,3578,252,1.25,2026-12-30T15:36:19Z
-6b35ba0a7628cc4accf9aff7,shawnxu,test1809,VLTC,1,180+1.8,1,0.5,2.5,14630,0.21,2.45,222,22,-0.24,2026-12-31T02:12:26Z
-6b32158a9c2511510e77d51e,Benroc,relative-eval-gain,LTC,0,60+0.6,1,0.5,2.5,42228,0.49,1.50,192,12,-0.30,2026-12-28T07:53:46Z
-6b3617487628cc4accf9b241,fwoodruff,hindsight-beats-alpha,LTC,0,60+0.6,1,0.5,2.5,2952,-1.53,5.45,104,9,-0.25,2026-12-31T08:50:16Z
-6b31132f9c2511510e77d317,Imranqsl212,branch-6864,STC,0,10+0.1,1,0,2,80096,0.27,1.12,64,8,-0.56,2026-12-27T13:31:27Z
-6b33a6c29c2511510e77d6bd,asherhawk,qsearch-capthist-see,STC,0,10+0.1,1,0,2,156736,0.59,0.84,40,4,0.54,2026-12-29T12:25:38Z
-6b32d94d9c2511510e77d60a,jimaster,nn-margin-nullmove-reduction,STC,0,10+0.1,1,0,2,46656,0.78,1.54,35,3,0.46,2026-12-28T21:49:01Z
-6b3559b3b484b58520d3fea7,ianfab,se_effort,STC,0,10+0.1,1,0,2,1184,2.35,9.62,16,2,0.08,2026-12-30T19:21:23Z
-6b1eac8d9d928429d7ec5915,CoderProandTester,hindsight/reduction,LTC,0,60+0.6,1,0.5,2.5,371244,0.73,0.51,12,1,0.60,2026-12-13T14:32:45Z
-6b2a423d718fdce2b2196c4d,rn,effort-transpositions,STC,0,10+0.1,1,0,2,409824,0.34,0.52,8,1,-2.11,2026-12-22T09:26:21Z
-6b31ec7d9c2511510e77d503,linrock,simp-neon-helpers,STC,0,10+0.1,1,-1.75,0.25,70784,0.15,1.18,3,1,1.27,2026-12-28T04:58:37Z
+6b3524f3a417f7728a1cdb11,Vizvezdenec,nmpReturnSE1,STC,0,10+0.1,1,0,2,289152,0.56,0.62,7316,488,0.69,2026-12-30T15:36:19Z
+6b1eac8d9d928429d7ec5915,CoderProandTester,hindsight/reduction,LTC,0,60+0.6,1,0.5,2.5,380682,0.73,0.50,1933,135,0.60,2026-12-13T14:32:45Z
+6b35ba0a7628cc4accf9aff7,shawnxu,test1809,VLTC,1,180+1.8,1,0.5,2.5,15282,0.30,2.40,287,24,-0.21,2026-12-31T02:12:26Z
+6b32d94d9c2511510e77d60a,jimaster,nn-margin-nullmove-reduction,STC,0,10+0.1,1,0,2,52160,0.70,1.46,189,20,0.37,2026-12-28T21:49:01Z
+6b33a6c29c2511510e77d6bd,asherhawk,qsearch-capthist-see,STC,0,10+0.1,1,0,2,157536,0.60,0.84,16,1,0.60,2026-12-29T12:25:38Z
+6b3559b3b484b58520d3fea7,ianfab,se_effort,STC,0,10+0.1,1,0,2,1376,4.54,9.01,16,2,0.19,2026-12-30T19:21:23Z
+6b24638501de54bfcf119ca9,Gruenerapfel,codex/previous-score-only,LTC,0,60+0.6,1,-1.75,0.25,155898,-0.28,0.78,12,1,0.33,2026-12-17T22:34:45Z
+6b3617487628cc4accf9b241,fwoodruff,hindsight-beats-alpha,LTC,0,60+0.6,1,0.5,2.5,3366,-0.62,5.11,8,2,-0.16,2026-12-31T08:50:16Z
 6b34e777a417f7728a1cdae0,0x539,arm-gcc-fix,STC,0,10+0.1,1,0,2,9952,2.93,3.16,0,0,0.88,2026-12-30T11:13:59Z
 6b30facd9c2511510e77d2ed,0x539,i16-rb,LTC,0,60+0.6,1,-1.75,0.25,41886,-0.41,1.51,0,0,-0.10,2026-12-27T11:47:25Z
 6b33d8b79c2511510e77d6f6,0x539,mp-filter-ttmove,LTC,0,60+0.6,1,-1.75,0.25,13032,-2.13,2.69,0,0,-0.86,2026-12-29T15:58:47Z
@@ -47,7 +44,6 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b3578077628cc4accf9af71,fwoodruff,window-grid-17,STC,0,10+0.1,1,0,2,224,-9.31,22.32,0,0,-0.07,2026-12-30T21:30:47Z
 6b2d3505718fdce2b2196e8f,Gruenerapfel,claude/zen-gates-5x0muq,STC,0,10+0.1,1,0,2,28192,0.49,1.91,0,0,0.02,2026-12-24T15:06:45Z
 6b2d3534718fdce2b2196e92,Gruenerapfel,claude/zen-gates-5x0muq,SMP,0,5+0.05,8,0,2,7288,-0.29,3.73,0,0,-0.19,2026-12-24T15:07:32Z
-6b24638501de54bfcf119ca9,Gruenerapfel,codex/previous-score-only,LTC,0,60+0.6,1,-1.75,0.25,155814,-0.29,0.79,0,0,0.32,2026-12-17T22:34:45Z
 6b201edbf73cf8495f939143,Gruenerapfel,fail-high-aspiration-rebased,LTC,0,60+0.6,1,0.5,2.5,87570,0.31,1.05,0,0,-1.19,2026-12-14T16:52:43Z
 6b2f9d10f71068189eef299d,Gruenerapfel,rfp-uncertainty-balanced,STC,0,10+0.1,1,0,2,75776,-0.03,1.21,0,0,-1.33,2026-12-26T10:55:12Z
 6b2faa60f71068189eef29ac,Gruenerapfel,rfp-uncertainty-protect,STC,0,10+0.1,1,0,2,90016,0.15,1.10,0,0,-1.03,2026-12-26T11:52:00Z
@@ -58,6 +54,7 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b362483331a3068d26b8ee9,ianfab,se_corrhist,STC,0,10+0.1,1,0,2,0,,,0,0,0.00,2026-12-31T09:46:43Z
 6b2fc780f71068189eef29b9,ianfab,ttmhx,STC,0,10+0.1,1,0,2,78784,0.54,1.19,0,0,0.13,2026-12-26T13:56:16Z
 6b31137f9c2511510e77d319,Imranqsl212,branch-6481,STC,0,10+0.1,1,0,2,76928,-0.23,1.14,0,0,-1.92,2026-12-27T13:32:47Z
+6b31132f9c2511510e77d317,Imranqsl212,branch-6864,STC,0,10+0.1,1,0,2,80896,0.42,1.11,0,0,-0.14,2026-12-27T13:31:27Z
 6b361e167628cc4accf9b244,ishu,lmr-confirm-bonus,STC,0,10+0.1,1,0,2,0,,,0,0,0.00,2026-12-31T09:19:18Z
 6b34ef5ca417f7728a1cdaeb,jimaster,lmr-pv-fail-low-streak,STC,0,10+0.1,1,0,2,9024,-0.39,3.49,0,0,-0.27,2026-12-30T11:47:40Z
 6b283af8718fdce2b21969c3,jimaster,nearnull-margin-correction,STC,0,10+0.1,1,0,2,239968,0.43,0.68,0,0,-0.44,2026-12-20T20:30:48Z
@@ -75,6 +72,7 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b3195f19c2511510e77d447,linrock,neon-nnz-mask,STC,0,10+0.1,1,-1.75,0.25,84096,-0.29,1.08,0,0,0.18,2026-12-27T22:49:21Z
 6b35f10c7628cc4accf9b23c,linrock,pre-tt-see,STC,0,10+0.1,1,0,2,0,,,0,0,0.00,2026-12-31T06:07:08Z
 6b35e86e7628cc4accf9b231,linrock,prefetch-quiet-hist,STC,0,10+0.1,1,0,2,0,,,0,0,0.00,2026-12-31T05:30:22Z
+6b31ec7d9c2511510e77d503,linrock,simp-neon-helpers,STC,0,10+0.1,1,-1.75,0.25,70848,0.15,1.18,0,0,1.25,2026-12-28T04:58:37Z
 6b3256ff9c2511510e77d568,Mineta,test/bdd7e18e/1,STC,0,10+0.1,1,0,2,64064,0.65,1.25,0,0,0.42,2026-12-28T12:33:03Z
 6b3102b59c2511510e77d2f5,Nonlinear,conthist-tweak-2,STC,0,10+0.1,1,0,2,70592,-0.30,1.25,0,0,-1.88,2026-12-27T12:21:09Z
 6b3105349c2511510e77d2f9,Nonlinear,conthist-tweak-2,STC,0,10+0.1,1,0,2,65792,-0.18,1.30,0,0,-1.49,2026-12-27T12:31:48Z
@@ -86,6 +84,7 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b32150c9c2511510e77d519,Omed,search_optimize_2,STC,0,10+0.1,1,0,2,46368,0.46,1.54,0,0,-0.04,2026-12-28T07:51:40Z
 6b35e9897628cc4accf9b238,penneponne,c2s/10b-tm-reply-surprise-balanced,LTC,0,60+0.6,1,0.5,2.5,26988,-0.13,1.81,0,0,-0.80,2026-12-31T05:35:05Z
 6b343a33a417f7728a1cd9ee,penneponne,c2s/68d-mainhist-threats-compact,LTC,0,60+0.6,1,0.5,2.5,8754,-0.52,3.34,0,0,-0.38,2026-12-29T22:54:43Z
+6b2a423d718fdce2b2196c4d,rn,effort-transpositions,STC,0,10+0.1,1,0,2,409920,0.34,0.52,0,0,-2.07,2026-12-22T09:26:21Z
 6b2e2b68eaebfcf40224b9a0,rn,rm-followPV,LTC,0,60+0.6,1,-1.75,0.25,50418,-0.93,1.37,0,0,-1.09,2026-12-25T08:38:00Z
 6b29578f718fdce2b2196b5b,rn,rm-itervalue,STC,0,10+0.1,1,-1.75,0.25,187264,-0.32,0.74,0,0,0.25,2026-12-21T16:45:03Z
 6b2490ef356dabb25c64b6e0,sg,blending_node_type2,VVLTC,0,60+0.6,8,-1.75,0.25,21104,-0.41,1.87,0,0,-0.10,2026-12-18T01:48:31Z
