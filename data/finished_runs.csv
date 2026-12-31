@@ -10596,3 +10596,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b30facd9c2511510e77d2ed,2026-12-31T19:39:54Z,2026-12-27T11:47:25Z,0x539,i16-rb,LTC,0,60+0.6,1,-1.75,0.25,passed,304356,-0.08,0.56,15680.4
 6b29578f718fdce2b2196b5b,2026-12-31T19:48:04Z,2026-12-21T16:45:03Z,rn,rm-itervalue,STC,0,10+0.1,1,-1.75,0.25,passed,261120,-0.03,0.63,2242.2
 6b3525d1a417f7728a1cdb15,2026-12-31T19:55:57Z,2026-12-30T15:40:01Z,Vizvezdenec,nmpReturnSE2,STC,0,10+0.1,1,0,2,passed,137568,1.12,0.90,1181.3
+6b3578077628cc4accf9af71,2026-12-31T23:00:07Z,2026-12-30T21:30:47Z,fwoodruff,window-grid-17,STC,0,10+0.1,1,0,2,rejected,18976,-4.08,2.41,162.9
