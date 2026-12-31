@@ -10584,3 +10584,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b32158a9c2511510e77d51e,2026-12-31T12:52:14Z,2026-12-28T07:53:46Z,Benroc,relative-eval-gain,LTC,0,60+0.6,1,0.5,2.5,stopped,42396,0.53,1.50,2184.2
 6b1eac8d9d928429d7ec5915,2026-12-31T14:22:49Z,2026-12-13T14:32:45Z,CoderProandTester,hindsight/reduction,LTC,0,60+0.6,1,0.5,2.5,rejected,441792,0.50,0.47,22761.1
 6b3426cba417f7728a1cd9d6,2026-12-31T15:28:35Z,2026-12-29T21:31:55Z,HappyNoah,lmr-history-reciprocal-17bit-cached,STC,0,10+0.1,1,0,2,rejected,78208,-0.58,1.12,671.5
+6b35e86e7628cc4accf9b231,2026-12-31T16:14:05Z,2026-12-31T05:30:22Z,linrock,prefetch-quiet-hist,STC,0,10+0.1,1,0,2,passed,56608,1.90,1.31,486.1
