@@ -1,12 +1,13 @@
 id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,llr,started
-6b3557a7b484b58520d3fe92,vdv,master,Progtest,1,60+0.6,8,,,35976,39.84,1.47,25914,1628,,2026-12-30T19:12:39Z
-6b33a6c29c2511510e77d6bd,asherhawk,qsearch-capthist-see,STC,0,10+0.1,1,0,2,206688,0.65,0.73,359,59,1.13,2026-12-29T12:25:38Z
-6b353b18a417f7728a1cdb24,shawnxu,test1808,STC,1,10+0.1,1,0,2,18432,3.81,2.45,135,33,2.07,2026-12-30T17:10:48Z
-6b359ea07628cc4accf9afc5,feeling4vibes,test/tweak-score-improvement-reduction-3-reb,LTC,0,60+0.6,1,0.5,2.5,73542,0.49,1.14,30,7,-0.52,2026-12-31T00:15:28Z
-6b30facd9c2511510e77d2ed,0x539,i16-rb,LTC,0,60+0.6,1,-1.75,0.25,110886,-0.44,0.92,27,6,-0.40,2026-12-27T11:47:25Z
-6b33d8b79c2511510e77d6f6,0x539,mp-filter-ttmove,LTC,0,60+0.6,1,-1.75,0.25,13038,-2.16,2.69,4,1,-0.87,2026-12-29T15:58:47Z
+6b30facd9c2511510e77d2ed,0x539,i16-rb,LTC,0,60+0.6,1,-1.75,0.25,116718,-0.43,0.90,18820,1226,-0.40,2026-12-27T11:47:25Z
+6b3557a7b484b58520d3fe92,vdv,master,Progtest,1,60+0.6,8,,,56100,40.51,1.19,5688,377,,2026-12-30T19:12:39Z
+6b359ea07628cc4accf9afc5,feeling4vibes,test/tweak-score-improvement-reduction-3-reb,LTC,0,60+0.6,1,0.5,2.5,73668,0.46,1.14,1244,77,-0.60,2026-12-31T00:15:28Z
+6b31624d9c2511510e77d402,fwoodruff,window-grid,STC,0,10+0.1,1,0,2,61504,0.95,1.34,1147,75,0.97,2026-12-27T19:09:01Z
+6b35f10c7628cc4accf9b23c,linrock,pre-tt-see,STC,0,10+0.1,1,0,2,896,5.82,10.22,8,1,0.18,2026-12-31T06:07:08Z
+6b33d8b79c2511510e77d6f6,0x539,mp-filter-ttmove,LTC,0,60+0.6,1,-1.75,0.25,13050,-2.24,2.69,4,1,-0.91,2026-12-29T15:58:47Z
 6b34e777a417f7728a1cdae0,0x539,arm-gcc-fix,STC,0,10+0.1,1,0,2,9952,2.93,3.16,0,0,0.88,2026-12-30T11:13:59Z
 6b2fd60bf71068189eef29c3,AdrianStockfish,iirCheck,STC,0,10+0.1,1,0,2,90848,-0.14,1.10,0,0,-1.94,2026-12-26T14:58:19Z
+6b36a087c909e03418f8af8d,aleks,threat-history,STC,0,10+0.1,1,0,2,0,,,0,0,0.00,2026-12-31T18:35:51Z
 6b3591ee7628cc4accf9af94,Benroc,lmr-child-eval,STC,0,10+0.1,1,0,2,5760,0.30,4.23,0,0,-0.03,2026-12-30T23:21:18Z
 6b3595607628cc4accf9afa4,Benroc,nearnull-depth-nodes5m,VVLTC,0,60+0.6,8,0.5,2.5,0,,,0,0,0.00,2026-12-30T23:36:00Z
 6b33ae659c2511510e77d6c7,Benroc,nearnull-tt,STC,0,10+0.1,1,0,2,25952,-0.79,2.06,0,0,-1.13,2026-12-29T12:58:13Z
@@ -36,7 +37,6 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b30bbda9c2511510e77d21d,fwoodruff,hash-cutoff-credit,STC,0,10+0.1,1,0,2,74656,0.58,1.22,0,0,0.23,2026-12-27T07:18:50Z
 6b354f95a417f7728a1cdb40,fwoodruff,keep-deeper-hash,STC,0,10+0.1,1,0,2,1120,-5.58,10.10,0,0,-0.23,2026-12-30T18:38:13Z
 6b369665c909e03418f8af87,fwoodruff,reuse-clear-refutations,STC,0,10+0.1,1,0,2,0,,,0,0,0.00,2026-12-31T17:52:37Z
-6b31624d9c2511510e77d402,fwoodruff,window-grid,STC,0,10+0.1,1,0,2,60704,0.90,1.34,0,0,0.85,2026-12-27T19:09:01Z
 6b3578077628cc4accf9af71,fwoodruff,window-grid-17,STC,0,10+0.1,1,0,2,224,-9.31,22.32,0,0,-0.07,2026-12-30T21:30:47Z
 6b2d3505718fdce2b2196e8f,Gruenerapfel,claude/zen-gates-5x0muq,STC,0,10+0.1,1,0,2,28192,0.49,1.91,0,0,0.02,2026-12-24T15:06:45Z
 6b2d3534718fdce2b2196e92,Gruenerapfel,claude/zen-gates-5x0muq,SMP,0,5+0.05,8,0,2,7288,-0.29,3.73,0,0,-0.19,2026-12-24T15:07:32Z
@@ -68,7 +68,6 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b31da1e9c2511510e77d4e4,kraftyrocks,skip-unused-qsearch-history,STC,0,10+0.1,1,0,2,55840,0.35,1.34,0,0,-0.23,2026-12-28T03:40:14Z
 6b359ad47628cc4accf9afac,kraftyrocks,taper-aspiration-stc,STC,0,10+0.1,1,0,2,832,-1.25,11.67,0,0,-0.05,2026-12-30T23:59:16Z
 6b3195f19c2511510e77d447,linrock,neon-nnz-mask,STC,0,10+0.1,1,-1.75,0.25,84096,-0.29,1.08,0,0,0.18,2026-12-27T22:49:21Z
-6b35f10c7628cc4accf9b23c,linrock,pre-tt-see,STC,0,10+0.1,1,0,2,832,7.10,10.63,0,0,0.20,2026-12-31T06:07:08Z
 6b3256ff9c2511510e77d568,Mineta,test/bdd7e18e/1,STC,0,10+0.1,1,0,2,67424,0.44,1.22,0,0,-0.06,2026-12-28T12:33:03Z
 6b367fe6aa4fe0e79e71fb10,namahanna,cv-emadn-rfplmr,STC,0,10+0.1,1,0,2,2880,0.60,5.74,0,0,0.02,2026-12-31T16:16:38Z
 6b3102b59c2511510e77d2f5,Nonlinear,conthist-tweak-2,STC,0,10+0.1,1,0,2,70592,-0.30,1.25,0,0,-1.88,2026-12-27T12:21:09Z
@@ -94,7 +93,7 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b2d8f20718fdce2b2196ee7,sg,blending_node_type3,LTC,0,60+0.6,1,0.5,2.5,51000,-0.00,1.37,0,0,-1.27,2026-12-24T21:31:12Z
 6b2dd48d718fdce2b2196f4c,sg,tune_reduction_node_type,SPSA,0,60+0.6,8,,,5918,0.70,3.58,0,0,,2026-12-25T02:27:25Z
 6b0e117d9f65cf9079e27d4d,shawnxu,test1785,VVLTC,0,60+0.6,8,0.5,2.5,65436,0.60,1.09,0,0,-0.03,2026-12-01T00:14:53Z
-6b353b1fa417f7728a1cdb26,shawnxu,test1808,Nodestime,1,100+1,1,-1.75,0.25,86248,-0.71,1.12,0,0,-1.03,2026-12-30T17:10:55Z
+6b353b1fa417f7728a1cdb26,shawnxu,test1808,Nodestime,1,100+1,1,-1.75,0.25,86344,-0.66,1.12,0,0,-0.89,2026-12-30T17:10:55Z
 6b35ba0a7628cc4accf9aff7,shawnxu,test1809,VLTC,1,180+1.8,1,0.5,2.5,18054,0.37,2.21,0,0,-0.20,2026-12-31T02:12:26Z
 6b35ddfa7628cc4accf9b205,shawnxu,test1810,Nodestime,1,100+1,1,-1.75,0.25,1772,-1.18,7.84,0,0,-0.05,2026-12-31T04:45:46Z
 6b354f09a417f7728a1cdb3e,sohanbhat,researched-move-history,STC,0,10+0.1,1,0,2,480,-2.89,14.88,0,0,-0.06,2026-12-30T18:35:53Z

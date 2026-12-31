@@ -10589,3 +10589,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b3676f6aa4fe0e79e71f902,2026-12-31T17:10:00Z,2026-12-31T15:38:30Z,shawnxu,test1810,STC,1,10+0.1,1,0,2,rejected,149408,-0.09,0.87,1282.9
 6b3617487628cc4accf9b241,2026-12-31T17:45:22Z,2026-12-31T08:50:16Z,fwoodruff,hindsight-beats-alpha,LTC,0,60+0.6,1,0.5,2.5,rejected,114726,-0.02,0.91,5910.7
 6b3370359c2511510e77d69a,2026-12-31T17:53:08Z,2026-12-29T08:32:53Z,ianfab,cfut_see,LTC,0,60+0.6,1,0.5,2.5,rejected,69498,-0.47,1.17,3580.5
+6b353b18a417f7728a1cdb24,2026-12-31T18:23:48Z,2026-12-30T17:10:48Z,shawnxu,test1808,STC,1,10+0.1,1,0,2,passed,21248,4.55,2.28,182.4
+6b33a6c29c2511510e77d6bd,2026-12-31T18:37:49Z,2026-12-29T12:25:38Z,asherhawk,qsearch-capthist-see,STC,0,10+0.1,1,0,2,passed,235200,0.86,0.69,2019.6
