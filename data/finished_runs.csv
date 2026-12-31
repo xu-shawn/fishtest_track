@@ -10382,7 +10382,6 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2c476e718fdce2b2196deb,2026-12-23T22:13:02Z,2026-12-23T22:13:02Z,ElephantMuse,aspiration-delta-6,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b2903be718fdce2b2196b14,2026-12-23T22:47:19Z,2026-12-21T10:47:26Z,fwoodruff,prophylaxis-demote,STC,0,10+0.1,1,0,2,stopped,46400,-0.88,1.55,398.4
 6b28faea718fdce2b2196b0d,2026-12-23T23:19:00Z,2026-12-21T10:09:46Z,rn,tame-infinity,STC,0,10+0.1,1,-1.75,0.25,passed,50464,1.27,1.40,433.3
-6b1eac8d9d928429d7ec5915,2026-12-24T02:35:11Z,2026-12-13T14:32:45Z,CoderProandTester,hindsight/reduction,LTC,0,60+0.6,1,0.5,2.5,failed,186708,0.46,0.72,9619.2
 6b2bf9a7718fdce2b2196da5,2026-12-24T04:47:29Z,2026-12-23T16:41:11Z,Mineta,test/2f24354c/1,STC,0,10+0.1,1,0,2,passed,39040,2.61,1.62,335.2
 6b285eab718fdce2b2196a1a,2026-12-24T05:32:34Z,2026-12-20T23:03:07Z,Fisherman,ICL_AVX512_16,STC,0,10+0.1,1,0,2,stopped,127936,-0.05,0.89,1098.5
 6b2ad6c9718fdce2b2196ce2,2026-12-24T05:40:15Z,2026-12-22T20:00:09Z,Fisherman,SkipEval,STC,0,10+0.1,1,0,2,stopped,29696,-1.57,1.95,255.0
@@ -10583,3 +10582,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2fe94bf71068189eef29d0,2026-12-31T11:27:11Z,2026-12-26T16:20:27Z,ElephantMuse,ttPv-history-bonus-b,STC,0,10+0.1,1,0,2,rejected,123648,-0.21,0.95,1061.7
 6b35d3277628cc4accf9b1f2,2026-12-31T12:45:33Z,2026-12-31T03:59:35Z,vsnehank,simplify-multicut-correction,LTC,0,60+0.6,1,-1.75,0.25,passed,111462,0.38,0.92,5742.5
 6b32158a9c2511510e77d51e,2026-12-31T12:52:14Z,2026-12-28T07:53:46Z,Benroc,relative-eval-gain,LTC,0,60+0.6,1,0.5,2.5,stopped,42396,0.53,1.50,2184.2
+6b1eac8d9d928429d7ec5915,2026-12-31T14:22:49Z,2026-12-13T14:32:45Z,CoderProandTester,hindsight/reduction,LTC,0,60+0.6,1,0.5,2.5,rejected,441792,0.50,0.47,22761.1
