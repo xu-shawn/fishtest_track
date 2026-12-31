@@ -10575,3 +10575,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b3593cc7628cc4accf9af9c,2026-12-31T01:55:33Z,2026-12-30T23:29:16Z,shawnxu,test1810,LTC,1,60+0.6,1,0,2,passed,49404,2.10,1.40,2545.3
 6b35b7b57628cc4accf9afe0,2026-12-31T02:02:29Z,2026-12-31T02:02:29Z,shawnxu,test1809,VLTC,1,180+1.8,1,0.5,2.5,stopped,0,,,0.0
 6b3593647628cc4accf9af98,2026-12-31T02:03:24Z,2026-12-30T23:27:32Z,Viren6,v13,VVLTC,1,60+0.6,8,,,completed,20000,18.66,2.15,8243.2
+6b3211ce9c2511510e77d516,2026-12-31T02:20:09Z,2026-12-28T07:37:50Z,vsnehank,simplify-cmhc-multipliers,LTC,0,60+0.6,1,-1.75,0.25,passed,63744,0.93,1.22,3284.1
