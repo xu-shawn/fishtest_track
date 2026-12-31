@@ -10569,3 +10569,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b3551e6b484b58520d3fe78,2026-12-30T23:22:32Z,2026-12-30T18:48:06Z,shawnxu,test1809,Nodestime,1,100+1,1,0,2,passed,18756,5.09,2.41,1610.5
 6b302338f71068189eef2a2f,2026-12-30T23:29:12Z,2026-12-26T20:27:36Z,vsnehank,simplify-multicut-correction,STC,0,10+0.1,1,-1.75,0.25,passed,86400,0.64,1.13,741.9
 6b3595247628cc4accf9afa1,2026-12-30T23:35:00Z,2026-12-30T23:35:00Z,Benroc,nearnull-depth-nodes5m,VVLTC,0,60+0.6,8,0.5,2.5,stopped,0,,,0.0
+6b2d4b1b718fdce2b2196ea2,2026-12-30T23:54:32Z,2026-12-24T16:40:59Z,feeling4vibes,test/tweak-score-improvement-reduction-3,STC,0,10+0.1,1,0,2,passed,188480,0.95,0.77,1618.4
+6b33e5dd35f9bcc46652ddf2,2026-12-30T23:55:48Z,2026-12-29T16:54:53Z,vsnehank,simplify-full-depth-threshold,LTC,0,60+0.6,1,-1.75,0.25,passed,51918,1.21,1.35,2674.8
