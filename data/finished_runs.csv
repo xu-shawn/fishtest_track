@@ -10578,3 +10578,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b3593647628cc4accf9af98,2026-12-31T02:03:24Z,2026-12-30T23:27:32Z,Viren6,v13,VVLTC,1,60+0.6,8,,,completed,20000,18.66,2.15,8243.2
 6b3211ce9c2511510e77d516,2026-12-31T02:20:09Z,2026-12-28T07:37:50Z,vsnehank,simplify-cmhc-multipliers,LTC,0,60+0.6,1,-1.75,0.25,passed,63744,0.93,1.22,3284.1
 6b2d14ba718fdce2b2196e60,2026-12-31T03:14:05Z,2026-12-24T12:48:58Z,penneponne,c2s/10b-tm-reply-surprise-balanced,STC,0,10+0.1,1,0,2,passed,182656,0.93,0.76,1568.4
+6b24aaa2356dabb25c64b720,2026-12-31T09:59:41Z,2026-12-18T03:38:10Z,alunwarn,thread-local-bounds,SMP,0,20+0.2,8,0.5,2.5,passed,199264,1.04,0.66,27376.2
