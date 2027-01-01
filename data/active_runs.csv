@@ -1,10 +1,9 @@
 id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,llr,started
-6b37cf2f0f2f8f00f922efb4,Benroc,relative-eval-gain-offset,LTC,0,60+0.6,1,0.5,2.5,38292,2.11,1.58,821,56,1.98,2027-01-01T16:07:11Z
-6b38051a2a20042247db7676,cooper,all-node-deep-reduction,STC,0,10+0.1,1,0,2,16384,1.31,2.58,508,60,0.47,2027-01-01T19:57:14Z
-6b37b44b76b88b50d69b13b9,Vizvezdenec,nmpRedSEreb2,LTC,0,60+0.6,1,0.5,2.5,77442,1.28,1.11,479,41,1.70,2027-01-01T14:12:27Z
-6b3806722a20042247db767a,ishu,capture-bonus-depth,STC,0,10+0.1,1,0,2,512,8.14,14.18,66,6,0.14,2027-01-01T20:02:58Z
-6b2d8cf5718fdce2b2196edf,Benroc,null-tt,STC,0,10+0.1,1,0,2,163072,0.57,0.83,8,1,0.45,2026-12-24T21:21:57Z
-6b37e77d2a20042247db7653,ishu,tt-cutoff-prior-bonus,STC,0,10+0.1,1,0,2,41984,0.21,1.61,8,1,-0.40,2027-01-01T17:50:53Z
+6b37cf2f0f2f8f00f922efb4,Benroc,relative-eval-gain-offset,LTC,0,60+0.6,1,0.5,2.5,43758,2.36,1.48,797,52,2.66,2027-01-01T16:07:11Z
+6b37b44b76b88b50d69b13b9,Vizvezdenec,nmpRedSEreb2,LTC,0,60+0.6,1,0.5,2.5,83628,1.25,1.07,490,43,1.72,2027-01-01T14:12:27Z
+6b38051a2a20042247db7676,cooper,all-node-deep-reduction,STC,0,10+0.1,1,0,2,30176,0.92,1.90,331,38,0.45,2027-01-01T19:57:14Z
+6b3806722a20042247db767a,ishu,capture-bonus-depth,STC,0,10+0.1,1,0,2,9952,1.08,3.26,219,25,0.21,2027-01-01T20:02:58Z
+6b2d8cf5718fdce2b2196edf,Benroc,null-tt,STC,0,10+0.1,1,0,2,163552,0.55,0.82,40,5,0.36,2026-12-24T21:21:57Z
 6b2fd60bf71068189eef29c3,AdrianStockfish,iirCheck,STC,0,10+0.1,1,0,2,92032,-0.03,1.10,0,0,-1.62,2026-12-26T14:58:19Z
 6b36c407512ebc0fe2467234,alunwarn,thread-local-bounds-320k,SMP,0,20+0.2,8,0.5,2.5,0,,,0,0,0.00,2026-12-31T21:07:19Z
 6b3591ee7628cc4accf9af94,Benroc,lmr-child-eval,STC,0,10+0.1,1,0,2,11360,-1.65,3.09,0,0,-0.83,2026-12-30T23:21:18Z
@@ -56,6 +55,7 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b2fc780f71068189eef29b9,ianfab,ttmhx,STC,0,10+0.1,1,0,2,109216,0.35,1.01,0,0,-0.53,2026-12-26T13:56:16Z
 6b31132f9c2511510e77d317,Imranqsl212,branch-6864,STC,0,10+0.1,1,0,2,90880,0.31,1.04,0,0,-0.49,2026-12-27T13:31:27Z
 6b361e167628cc4accf9b244,ishu,lmr-confirm-bonus,STC,0,10+0.1,1,0,2,12128,-0.09,3.00,0,0,-0.24,2026-12-31T09:19:18Z
+6b37e77d2a20042247db7653,ishu,tt-cutoff-prior-bonus,STC,0,10+0.1,1,0,2,42016,0.19,1.61,0,0,-0.42,2027-01-01T17:50:53Z
 6b3680e4aa4fe0e79e71fb12,ishu,tune-eval-margins,SPSA,0,60+0.6,1,,,0,,,0,0,,2026-12-31T16:20:52Z
 6b34ef5ca417f7728a1cdaeb,jimaster,lmr-pv-fail-low-streak,STC,0,10+0.1,1,0,2,9504,-0.18,3.39,0,0,-0.22,2026-12-30T11:47:40Z
 6b283af8718fdce2b21969c3,jimaster,nearnull-margin-correction,STC,0,10+0.1,1,0,2,241440,0.44,0.68,0,0,-0.40,2026-12-20T20:30:48Z
