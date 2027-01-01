@@ -1,14 +1,15 @@
 id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,llr,started
-6b3764917ef8e292aad88e14,feeling4vibes,test/mp-bonus-for-attacking-the-opponent-3-reb,LTC,0,60+0.6,1,0.5,2.5,74898,0.76,1.12,738,83,0.22,2027-01-01T08:32:17Z
-6b38051a2a20042247db7676,cooper,all-node-deep-reduction,STC,0,10+0.1,1,0,2,80224,1.17,1.17,466,41,1.86,2027-01-01T19:57:14Z
-6b37e2052a20042247db764f,Gruenerapfel,lmr-skip-short-research,LTC,0,60+0.6,1,0.5,2.5,29652,0.02,1.79,262,13,-0.71,2027-01-01T17:27:33Z
-6b38268de391e070d05157ea,fwoodruff,runaway-lines,STC,0,10+0.1,1,0,2,736,6.61,12.05,228,29,0.16,2027-01-01T22:19:57Z
-6b37ccfb0f2f8f00f922efab,ianfab,eval_above_beta,LTC,0,60+0.6,1,0.5,2.5,21732,0.08,2.11,129,10,-0.48,2027-01-01T15:57:47Z
-6b381fd02a20042247db76b2,ishu,ttmove-history-lmr,STC,0,10+0.1,1,0,2,6688,-2.81,4.01,75,8,-0.76,2027-01-01T21:51:12Z
-6b382ffee391e070d05157fb,CoderProandTester,search-nnue-pawn-structure-cache,STC,0,10+0.1,1,0,2,160,-13.03,23.98,56,7,-0.08,2027-01-01T23:00:14Z
-6b381e762a20042247db76ae,anurag2801,history-tt-balanced,STC,0,10+0.1,1,0,2,5664,0.80,4.36,8,1,0.06,2027-01-01T21:45:26Z
+6b3764917ef8e292aad88e14,feeling4vibes,test/mp-bonus-for-attacking-the-opponent-3-reb,LTC,0,60+0.6,1,0.5,2.5,83766,0.57,1.06,960,85,-0.33,2027-01-01T08:32:17Z
+6b38268de391e070d05157ea,fwoodruff,runaway-lines,STC,0,10+0.1,1,0,2,15680,-3.12,2.66,607,63,-1.92,2027-01-01T22:19:57Z
+6b3788b376b88b50d69b1392,rn,rm-itervalue,LTC,0,60+0.6,1,-1.75,0.25,924,-10.91,10.10,246,24,-0.36,2027-01-01T11:06:27Z
+6b382ffee391e070d05157fb,CoderProandTester,search-nnue-pawn-structure-cache,STC,0,10+0.1,1,0,2,3552,-3.42,5.20,138,18,-0.50,2027-01-01T23:00:14Z
+6b383835e391e070d0515805,Benroc,relative-eval-gain-no-cmh,LTC,0,60+0.6,1,-1.75,0.25,6,120.22,109.70,72,18,0.01,2027-01-01T23:35:17Z
+6b37ccfb0f2f8f00f922efab,ianfab,eval_above_beta,LTC,0,60+0.6,1,0.5,2.5,22470,0.12,2.07,12,2,-0.46,2027-01-01T15:57:47Z
+6b383359e391e070d0515800,ianfab,cut_below_alpha,STC,0,10+0.1,1,0,2,0,,,8,1,0.00,2027-01-01T23:14:33Z
+6b37e2052a20042247db764f,Gruenerapfel,lmr-skip-short-research,LTC,0,60+0.6,1,0.5,2.5,30012,0.13,1.78,1,1,-0.61,2027-01-01T17:27:33Z
 6b2fd60bf71068189eef29c3,AdrianStockfish,iirCheck,STC,0,10+0.1,1,0,2,92032,-0.03,1.10,0,0,-1.62,2026-12-26T14:58:19Z
 6b36c407512ebc0fe2467234,alunwarn,thread-local-bounds-320k,SMP,0,20+0.2,8,0.5,2.5,0,,,0,0,0.00,2026-12-31T21:07:19Z
+6b381e762a20042247db76ae,anurag2801,history-tt-balanced,STC,0,10+0.1,1,0,2,5760,0.48,4.33,0,0,0.00,2027-01-01T21:45:26Z
 6b3591ee7628cc4accf9af94,Benroc,lmr-child-eval,STC,0,10+0.1,1,0,2,11360,-1.65,3.09,0,0,-0.83,2026-12-30T23:21:18Z
 6b3595607628cc4accf9afa4,Benroc,nearnull-depth-nodes5m,VVLTC,0,60+0.6,8,0.5,2.5,0,,,0,0,0.00,2026-12-30T23:36:00Z
 6b33ae659c2511510e77d6c7,Benroc,nearnull-tt,STC,0,10+0.1,1,0,2,25952,-0.79,2.06,0,0,-1.13,2026-12-29T12:58:13Z
@@ -45,7 +46,6 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b24638501de54bfcf119ca9,Gruenerapfel,codex/previous-score-only,LTC,0,60+0.6,1,-1.75,0.25,333204,-0.50,0.54,0,0,-1.90,2026-12-17T22:34:45Z
 6b2f9d10f71068189eef299d,Gruenerapfel,rfp-uncertainty-balanced,STC,0,10+0.1,1,0,2,75776,-0.03,1.21,0,0,-1.33,2026-12-26T10:55:12Z
 6b2faa60f71068189eef29ac,Gruenerapfel,rfp-uncertainty-protect,STC,0,10+0.1,1,0,2,90016,0.15,1.10,0,0,-1.03,2026-12-26T11:52:00Z
-6b383359e391e070d0515800,ianfab,cut_below_alpha,STC,0,10+0.1,1,0,2,0,,,0,0,0.00,2027-01-01T23:14:33Z
 6b2d8eea718fdce2b2196ee5,ianfab,lmr_ttupper,LTC,0,60+0.6,1,0.5,2.5,60474,0.01,1.26,0,0,-1.48,2026-12-24T21:30:18Z
 6b362483331a3068d26b8ee9,ianfab,se_corrhist,STC,0,10+0.1,1,0,2,83040,0.11,1.15,0,0,-1.07,2026-12-31T09:46:43Z
 6b3559b3b484b58520d3fea7,ianfab,se_effort,STC,0,10+0.1,1,0,2,21824,-0.65,2.25,0,0,-0.84,2026-12-30T19:21:23Z
@@ -54,6 +54,7 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b3806722a20042247db767a,ishu,capture-bonus-depth,STC,0,10+0.1,1,0,2,29504,-0.41,1.91,0,0,-0.91,2027-01-01T20:02:58Z
 6b361e167628cc4accf9b244,ishu,lmr-confirm-bonus,STC,0,10+0.1,1,0,2,12128,-0.09,3.00,0,0,-0.24,2026-12-31T09:19:18Z
 6b37e77d2a20042247db7653,ishu,tt-cutoff-prior-bonus,STC,0,10+0.1,1,0,2,42016,0.19,1.61,0,0,-0.42,2027-01-01T17:50:53Z
+6b381fd02a20042247db76b2,ishu,ttmove-history-lmr,STC,0,10+0.1,1,0,2,8192,-2.54,3.63,0,0,-0.85,2027-01-01T21:51:12Z
 6b34ef5ca417f7728a1cdaeb,jimaster,lmr-pv-fail-low-streak,STC,0,10+0.1,1,0,2,9504,-0.18,3.39,0,0,-0.22,2026-12-30T11:47:40Z
 6b283af8718fdce2b21969c3,jimaster,nearnull-margin-correction,STC,0,10+0.1,1,0,2,241440,0.44,0.68,0,0,-0.40,2026-12-20T20:30:48Z
 6b32d94d9c2511510e77d60a,jimaster,nn-margin-nullmove-reduction,STC,0,10+0.1,1,0,2,60320,0.21,1.36,0,0,-0.56,2026-12-28T21:49:01Z
@@ -83,7 +84,6 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b3685bdaa4fe0e79e71fb18,penneponne,c2s/74-refuted-early-quiet-mainhist,STC,0,10+0.1,1,0,2,24736,0.35,2.12,0,0,-0.12,2026-12-31T16:41:33Z
 6b2a423d718fdce2b2196c4d,rn,effort-transpositions,STC,0,10+0.1,1,0,2,410400,0.36,0.52,0,0,-1.78,2026-12-22T09:26:21Z
 6b2e2b68eaebfcf40224b9a0,rn,rm-followPV,LTC,0,60+0.6,1,-1.75,0.25,66774,-0.98,1.19,0,0,-1.58,2026-12-25T08:38:00Z
-6b3788b376b88b50d69b1392,rn,rm-itervalue,LTC,0,60+0.6,1,-1.75,0.25,312,-14.48,17.50,0,0,-0.16,2027-01-01T11:06:27Z
 6b2490ef356dabb25c64b6e0,sg,blending_node_type2,VVLTC,0,60+0.6,8,-1.75,0.25,21104,-0.41,1.87,0,0,-0.10,2026-12-18T01:48:31Z
 6b2d8f20718fdce2b2196ee7,sg,blending_node_type3,LTC,0,60+0.6,1,0.5,2.5,51000,-0.00,1.37,0,0,-1.27,2026-12-24T21:31:12Z
 6b2dd48d718fdce2b2196f4c,sg,tune_reduction_node_type,SPSA,0,60+0.6,8,,,5918,0.70,3.58,0,0,,2026-12-25T02:27:25Z
