@@ -10600,3 +10600,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b3578077628cc4accf9af71,2026-12-31T23:00:07Z,2026-12-30T21:30:47Z,fwoodruff,window-grid-17,STC,0,10+0.1,1,0,2,rejected,18976,-4.08,2.41,162.9
 6b3685e6aa4fe0e79e71fb1a,2027-01-01T00:08:06Z,2026-12-31T16:42:14Z,penneponne,c2s/72-hindsight-evalrecord-no-drop,STC,0,10+0.1,1,0,2,rejected,43616,-1.51,1.59,374.5
 6b3587a97628cc4accf9af82,2027-01-01T00:22:06Z,2026-12-30T22:37:29Z,ianfab,lmr_quiet_record,STC,0,10+0.1,1,0,2,rejected,38432,-1.77,1.70,330.0
+6b369665c909e03418f8af87,2027-01-01T02:12:21Z,2026-12-31T17:52:37Z,fwoodruff,reuse-clear-refutations,STC,0,10+0.1,1,0,2,rejected,27488,-2.69,2.01,236.0
+6b368689aa4fe0e79e71fb20,2027-01-01T02:14:04Z,2026-12-31T16:44:57Z,penneponne,c2s/75-tm-reply-eval-guarded,STC,0,10+0.1,1,0,2,rejected,38240,-1.71,1.64,328.4
