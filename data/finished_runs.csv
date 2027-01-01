@@ -10614,7 +10614,10 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b3524f3a417f7728a1cdb11,2027-01-01T13:57:00Z,2026-12-30T15:36:19Z,Vizvezdenec,nmpReturnSE1,STC,0,10+0.1,1,0,2,passed,527488,0.65,0.46,4529.4
 6b37a26c76b88b50d69b13af,2027-01-01T15:05:43Z,2027-01-01T12:56:12Z,ianfab,eval_above_beta,STC,0,10+0.1,1,0,2,passed,45408,2.39,1.56,389.9
 6b37ab5476b88b50d69b13b3,2027-01-01T15:20:23Z,2027-01-01T13:34:12Z,Gruenerapfel,lmr-skip-short-research,STC,0,10+0.1,1,0,2,passed,21408,4.51,2.26,183.8
+6b36bc70e43e428daec4fe23,2027-01-01T15:35:38Z,2026-12-31T20:34:56Z,Vizvezdenec,nmpReturnSEreb1,LTC,0,60+0.6,1,0.5,2.5,stopped,76914,0.44,1.11,3962.6
 6b37c0e576b88b50d69b13c4,2027-01-01T16:06:23Z,2027-01-01T15:06:13Z,Benroc,relative-eval-gain-offset,STC,0,10+0.1,1,0,2,passed,36864,2.83,1.72,316.5
 6b37cf220f2f8f00f922efb1,2027-01-01T16:06:58Z,2027-01-01T16:06:58Z,Benroc,relative-eval-gain-offset,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
 6b2ddf7d718fdce2b2196f50,2027-01-01T17:21:47Z,2026-12-25T03:14:05Z,ChairSleeper,exp/eval-record-init,STC,0,10+0.1,1,0,2,rejected,156544,-0.07,0.84,1344.2
 6b36a087c909e03418f8af8d,2027-01-01T19:40:20Z,2026-12-31T18:35:51Z,aleks,threat-history,STC,0,10+0.1,1,0,2,passed,75104,1.64,1.22,644.9
+6b37cf2f0f2f8f00f922efb4,2027-01-01T21:46:16Z,2027-01-01T16:07:11Z,Benroc,relative-eval-gain-offset,LTC,0,60+0.6,1,0.5,2.5,passed,50910,2.27,1.37,2622.9
+6b37b44b76b88b50d69b13b9,2027-01-01T21:56:42Z,2027-01-01T14:12:27Z,Vizvezdenec,nmpRedSEreb2,LTC,0,60+0.6,1,0.5,2.5,passed,92028,1.56,1.02,4741.3
