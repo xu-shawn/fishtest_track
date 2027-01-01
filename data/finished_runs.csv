@@ -10580,6 +10580,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b24aaa2356dabb25c64b720,2026-12-31T09:59:41Z,2026-12-18T03:38:10Z,alunwarn,thread-local-bounds,SMP,0,20+0.2,8,0.5,2.5,passed,199264,1.04,0.66,27376.2
 6b355799b484b58520d3fe90,2026-12-31T11:21:26Z,2026-12-30T19:12:25Z,vdv,master,Progtest,1,60+0.6,1,,,completed,60000,58.53,1.26,3091.2
 6b2fe94bf71068189eef29d0,2026-12-31T11:27:11Z,2026-12-26T16:20:27Z,ElephantMuse,ttPv-history-bonus-b,STC,0,10+0.1,1,0,2,rejected,123648,-0.21,0.95,1061.7
+6b34e777a417f7728a1cdae0,2026-12-31T11:41:42Z,2026-12-30T11:13:59Z,0x539,arm-gcc-fix,STC,0,10+0.1,1,0,2,stopped,9952,2.93,3.16,85.5
 6b35d3277628cc4accf9b1f2,2026-12-31T12:45:33Z,2026-12-31T03:59:35Z,vsnehank,simplify-multicut-correction,LTC,0,60+0.6,1,-1.75,0.25,passed,111462,0.38,0.92,5742.5
 6b32158a9c2511510e77d51e,2026-12-31T12:52:14Z,2026-12-28T07:53:46Z,Benroc,relative-eval-gain,LTC,0,60+0.6,1,0.5,2.5,stopped,42396,0.53,1.50,2184.2
 6b1eac8d9d928429d7ec5915,2026-12-31T14:22:49Z,2026-12-13T14:32:45Z,CoderProandTester,hindsight/reduction,LTC,0,60+0.6,1,0.5,2.5,rejected,441792,0.50,0.47,22761.1
@@ -10598,3 +10599,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b3525d1a417f7728a1cdb15,2026-12-31T19:55:57Z,2026-12-30T15:40:01Z,Vizvezdenec,nmpReturnSE2,STC,0,10+0.1,1,0,2,passed,137568,1.12,0.90,1181.3
 6b3578077628cc4accf9af71,2026-12-31T23:00:07Z,2026-12-30T21:30:47Z,fwoodruff,window-grid-17,STC,0,10+0.1,1,0,2,rejected,18976,-4.08,2.41,162.9
 6b3685e6aa4fe0e79e71fb1a,2027-01-01T00:08:06Z,2026-12-31T16:42:14Z,penneponne,c2s/72-hindsight-evalrecord-no-drop,STC,0,10+0.1,1,0,2,rejected,43616,-1.51,1.59,374.5
+6b3587a97628cc4accf9af82,2027-01-01T00:22:06Z,2026-12-30T22:37:29Z,ianfab,lmr_quiet_record,STC,0,10+0.1,1,0,2,rejected,38432,-1.77,1.70,330.0
