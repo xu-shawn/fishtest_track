@@ -1,12 +1,12 @@
 id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,llr,started
-6b36bc70e43e428daec4fe23,Vizvezdenec,nmpReturnSEreb1,LTC,0,60+0.6,1,0.5,2.5,40188,1.11,1.53,828,63,0.63,2026-12-31T20:34:56Z
-6b37886476b88b50d69b1390,fwoodruff,hindsight-combo,STC,0,10+0.1,1,0,2,12640,-0.19,2.98,489,57,-0.29,2027-01-01T11:05:08Z
-6b3764917ef8e292aad88e14,feeling4vibes,test/mp-bonus-for-attacking-the-opponent-3-reb,LTC,0,60+0.6,1,0.5,2.5,29526,1.51,1.79,425,32,0.90,2027-01-01T08:32:17Z
-6b3524f3a417f7728a1cdb11,Vizvezdenec,nmpReturnSE1,STC,0,10+0.1,1,0,2,478016,0.52,0.48,66,9,0.49,2026-12-30T15:36:19Z
-6b36b211e43e428daec4fc15,fauzi2,pickmo6,STC,0,10+0.1,1,0,2,38432,0.73,1.68,35,2,0.32,2026-12-31T19:50:41Z
-6b343a33a417f7728a1cd9ee,penneponne,c2s/68d-mainhist-threats-compact,LTC,0,60+0.6,1,0.5,2.5,32760,-0.16,1.72,4,1,-1.00,2026-12-29T22:54:43Z
+6b3764917ef8e292aad88e14,feeling4vibes,test/mp-bonus-for-attacking-the-opponent-3-reb,LTC,0,60+0.6,1,0.5,2.5,34812,1.75,1.65,685,60,1.36,2027-01-01T08:32:17Z
+6b36bc70e43e428daec4fe23,Vizvezdenec,nmpReturnSEreb1,LTC,0,60+0.6,1,0.5,2.5,45948,0.71,1.43,643,37,0.06,2026-12-31T20:34:56Z
+6b37951c76b88b50d69b13a7,THRedLeader,qs-defended-attacker,STC,0,10+0.1,1,0,2,1632,8.30,8.32,352,42,0.43,2027-01-01T11:59:24Z
+6b37886476b88b50d69b1390,fwoodruff,hindsight-combo,STC,0,10+0.1,1,0,2,28544,0.49,1.98,144,18,-0.00,2027-01-01T11:05:08Z
+6b3524f3a417f7728a1cdb11,Vizvezdenec,nmpReturnSE1,STC,0,10+0.1,1,0,2,482656,0.54,0.48,94,9,0.90,2026-12-30T15:36:19Z
+6b36b211e43e428daec4fc15,fauzi2,pickmo6,STC,0,10+0.1,1,0,2,40064,0.67,1.65,24,2,0.25,2026-12-31T19:50:41Z
+6b36a087c909e03418f8af8d,aleks,threat-history,STC,0,10+0.1,1,0,2,1792,-3.68,7.63,8,1,-0.26,2026-12-31T18:35:51Z
 6b2fd60bf71068189eef29c3,AdrianStockfish,iirCheck,STC,0,10+0.1,1,0,2,92032,-0.03,1.10,0,0,-1.62,2026-12-26T14:58:19Z
-6b36a087c909e03418f8af8d,aleks,threat-history,STC,0,10+0.1,1,0,2,1664,-2.30,7.95,0,0,-0.16,2026-12-31T18:35:51Z
 6b36c407512ebc0fe2467234,alunwarn,thread-local-bounds-320k,SMP,0,20+0.2,8,0.5,2.5,0,,,0,0,0.00,2026-12-31T21:07:19Z
 6b3591ee7628cc4accf9af94,Benroc,lmr-child-eval,STC,0,10+0.1,1,0,2,11360,-1.65,3.09,0,0,-0.83,2026-12-30T23:21:18Z
 6b3595607628cc4accf9afa4,Benroc,nearnull-depth-nodes5m,VVLTC,0,60+0.6,8,0.5,2.5,0,,,0,0,0.00,2026-12-30T23:36:00Z
@@ -79,6 +79,7 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b34d61ba417f7728a1cdaaa,nullmovelab,nearnull-tt-upper,STC,0,10+0.1,1,0,2,6240,-0.61,4.16,0,0,-0.23,2026-12-30T09:59:55Z
 6b32150c9c2511510e77d519,Omed,search_optimize_2,STC,0,10+0.1,1,0,2,46784,0.42,1.53,0,0,-0.10,2026-12-28T07:51:40Z
 6b35e9897628cc4accf9b238,penneponne,c2s/10b-tm-reply-surprise-balanced,LTC,0,60+0.6,1,0.5,2.5,27402,-0.30,1.80,0,0,-1.00,2026-12-31T05:35:05Z
+6b343a33a417f7728a1cd9ee,penneponne,c2s/68d-mainhist-threats-compact,LTC,0,60+0.6,1,0.5,2.5,32766,-0.16,1.72,0,0,-1.00,2026-12-29T22:54:43Z
 6b36866faa4fe0e79e71fb1e,penneponne,c2s/70-compact-butterfly-hist,STC,0,10+0.1,1,0,2,5280,-1.84,4.36,0,0,-0.43,2026-12-31T16:44:31Z
 6b36861eaa4fe0e79e71fb1c,penneponne,c2s/71-skip-zero-faillow-bonus,STC,0,10+0.1,1,0,2,57856,-0.32,1.38,0,0,-1.59,2026-12-31T16:43:10Z
 6b3685a7aa4fe0e79e71fb16,penneponne,c2s/73-mainhist-attacked-to-fast,STC,0,10+0.1,1,0,2,45984,0.07,1.54,0,0,-0.66,2026-12-31T16:41:11Z
