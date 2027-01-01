@@ -10613,3 +10613,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b3787aa76b88b50d69b138d,2027-01-01T11:02:02Z,2027-01-01T11:02:02Z,rn,rm-itervalue,LTC,0,60+0.6,1,-1.75,0.25,stopped,0,,,0.0
 6b3524f3a417f7728a1cdb11,2027-01-01T13:57:00Z,2026-12-30T15:36:19Z,Vizvezdenec,nmpReturnSE1,STC,0,10+0.1,1,0,2,passed,527488,0.65,0.46,4529.4
 6b37a26c76b88b50d69b13af,2027-01-01T15:05:43Z,2027-01-01T12:56:12Z,ianfab,eval_above_beta,STC,0,10+0.1,1,0,2,passed,45408,2.39,1.56,389.9
+6b37ab5476b88b50d69b13b3,2027-01-01T15:20:23Z,2027-01-01T13:34:12Z,Gruenerapfel,lmr-skip-short-research,STC,0,10+0.1,1,0,2,passed,21408,4.51,2.26,183.8
