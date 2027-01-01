@@ -1,10 +1,10 @@
 id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,llr,started
-6b354f09a417f7728a1cdb3e,sohanbhat,researched-move-history,STC,0,10+0.1,1,0,2,55808,1.16,1.41,778,90,1.26,2026-12-30T18:35:53Z
-6b33d8b79c2511510e77d6f6,0x539,mp-filter-ttmove,LTC,0,60+0.6,1,-1.75,0.25,85128,0.44,1.05,578,70,2.45,2026-12-29T15:58:47Z
-6b36861eaa4fe0e79e71fb1c,penneponne,c2s/71-skip-zero-faillow-bonus,STC,0,10+0.1,1,0,2,9056,1.76,3.46,363,39,0.40,2026-12-31T16:43:10Z
-6b27f532356dabb25c64bba6,tobi437a,e1-quiet-check-see-margin,LTC,0,60+0.6,1,0.5,2.5,175584,0.51,0.74,41,7,-1.13,2026-12-20T15:33:06Z
-6b3195f19c2511510e77d447,linrock,neon-nnz-mask,STC,0,10+0.1,1,-1.75,0.25,109120,-0.41,0.95,35,8,-0.26,2026-12-27T22:49:21Z
-6b2fd60bf71068189eef29c3,AdrianStockfish,iirCheck,STC,0,10+0.1,1,0,2,90848,-0.14,1.10,0,0,-1.94,2026-12-26T14:58:19Z
+6b354f09a417f7728a1cdb3e,sohanbhat,researched-move-history,STC,0,10+0.1,1,0,2,90080,0.81,1.11,974,103,0.99,2026-12-30T18:35:53Z
+6b36861eaa4fe0e79e71fb1c,penneponne,c2s/71-skip-zero-faillow-bonus,STC,0,10+0.1,1,0,2,36000,0.26,1.75,663,76,-0.28,2026-12-31T16:43:10Z
+6b36bbede43e428daec4fe1f,linrock,movepick-noinline,STC,0,10+0.1,1,0,2,1024,-2.71,9.82,93,12,-0.12,2026-12-31T20:32:45Z
+6b3195f19c2511510e77d447,linrock,neon-nnz-mask,STC,0,10+0.1,1,-1.75,0.25,111392,-0.46,0.94,63,15,-0.47,2026-12-27T22:49:21Z
+6b2fd60bf71068189eef29c3,AdrianStockfish,iirCheck,STC,0,10+0.1,1,0,2,90848,-0.14,1.10,20,2,-1.94,2026-12-26T14:58:19Z
+6b27f532356dabb25c64bba6,tobi437a,e1-quiet-check-see-margin,LTC,0,60+0.6,1,0.5,2.5,175800,0.50,0.74,20,5,-1.15,2026-12-20T15:33:06Z
 6b36a087c909e03418f8af8d,aleks,threat-history,STC,0,10+0.1,1,0,2,1440,-2.41,8.62,0,0,-0.14,2026-12-31T18:35:51Z
 6b36c407512ebc0fe2467234,alunwarn,thread-local-bounds-320k,SMP,0,20+0.2,8,0.5,2.5,0,,,0,0,0.00,2026-12-31T21:07:19Z
 6b3591ee7628cc4accf9af94,Benroc,lmr-child-eval,STC,0,10+0.1,1,0,2,5760,0.30,4.23,0,0,-0.03,2026-12-30T23:21:18Z
@@ -47,7 +47,6 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b201edbf73cf8495f939143,Gruenerapfel,fail-high-aspiration-rebased,LTC,0,60+0.6,1,0.5,2.5,87570,0.31,1.05,0,0,-1.19,2026-12-14T16:52:43Z
 6b2f9d10f71068189eef299d,Gruenerapfel,rfp-uncertainty-balanced,STC,0,10+0.1,1,0,2,75776,-0.03,1.21,0,0,-1.33,2026-12-26T10:55:12Z
 6b2faa60f71068189eef29ac,Gruenerapfel,rfp-uncertainty-protect,STC,0,10+0.1,1,0,2,90016,0.15,1.10,0,0,-1.03,2026-12-26T11:52:00Z
-6b36c1f2512ebc0fe2467230,ianfab,cfut_see2,STC,0,10+0.1,1,0,2,0,,,0,0,0.00,2026-12-31T20:58:26Z
 6b2d8eea718fdce2b2196ee5,ianfab,lmr_ttupper,LTC,0,60+0.6,1,0.5,2.5,60474,0.01,1.26,0,0,-1.48,2026-12-24T21:30:18Z
 6b362483331a3068d26b8ee9,ianfab,se_corrhist,STC,0,10+0.1,1,0,2,83040,0.11,1.15,0,0,-1.07,2026-12-31T09:46:43Z
 6b3559b3b484b58520d3fea7,ianfab,se_effort,STC,0,10+0.1,1,0,2,21824,-0.65,2.25,0,0,-0.84,2026-12-30T19:21:23Z
@@ -70,7 +69,6 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b34803ca417f7728a1cda29,kraftyrocks,see-reuse,STC,0,10+0.1,1,0,2,7872,-1.59,3.48,0,0,-0.59,2026-12-30T03:53:32Z
 6b31da1e9c2511510e77d4e4,kraftyrocks,skip-unused-qsearch-history,STC,0,10+0.1,1,0,2,55840,0.35,1.34,0,0,-0.23,2026-12-28T03:40:14Z
 6b359ad47628cc4accf9afac,kraftyrocks,taper-aspiration-stc,STC,0,10+0.1,1,0,2,832,-1.25,11.67,0,0,-0.05,2026-12-30T23:59:16Z
-6b36bbede43e428daec4fe1f,linrock,movepick-noinline,STC,0,10+0.1,1,0,2,0,,,0,0,0.00,2026-12-31T20:32:45Z
 6b35f10c7628cc4accf9b23c,linrock,pre-tt-see,STC,0,10+0.1,1,0,2,4128,-1.09,4.92,0,0,-0.23,2026-12-31T06:07:08Z
 6b3256ff9c2511510e77d568,Mineta,test/bdd7e18e/1,STC,0,10+0.1,1,0,2,67424,0.44,1.22,0,0,-0.06,2026-12-28T12:33:03Z
 6b367fe6aa4fe0e79e71fb10,namahanna,cv-emadn-rfplmr,STC,0,10+0.1,1,0,2,3360,0.52,5.28,0,0,0.01,2026-12-31T16:16:38Z
@@ -95,7 +93,7 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b0e117d9f65cf9079e27d4d,shawnxu,test1785,VVLTC,0,60+0.6,8,0.5,2.5,65436,0.60,1.09,0,0,-0.03,2026-12-01T00:14:53Z
 6b353b1fa417f7728a1cdb26,shawnxu,test1808,Nodestime,1,100+1,1,-1.75,0.25,86392,-0.70,1.12,0,0,-0.98,2026-12-30T17:10:55Z
 6b35ba0a7628cc4accf9aff7,shawnxu,test1809,VLTC,1,180+1.8,1,0.5,2.5,18054,0.37,2.21,0,0,-0.20,2026-12-31T02:12:26Z
-6b35ddfa7628cc4accf9b205,shawnxu,test1810,Nodestime,1,100+1,1,-1.75,0.25,58932,-0.27,1.40,0,0,0.21,2026-12-31T04:45:46Z
+6b35ddfa7628cc4accf9b205,shawnxu,test1810,Nodestime,1,100+1,1,-1.75,0.25,58980,-0.27,1.40,0,0,0.20,2026-12-31T04:45:46Z
 6b36c316512ebc0fe2467232,THRedLeader,smp-helper-depth,SMP,0,5+0.05,4,0,2,0,,,0,0,0.00,2026-12-31T21:03:18Z
 6b312fb19c2511510e77d364,THRedLeader,time-management-effort-slope,STC,0,10+0.1,1,0,2,73600,0.48,1.17,0,0,0.03,2026-12-27T15:33:05Z
 6b3524faa417f7728a1cdb13,THRedLeader,tm-weight-root-changes,STC,0,10+0.1,1,0,2,3776,-0.92,5.10,0,0,-0.19,2026-12-30T15:36:26Z
