@@ -10609,3 +10609,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b3106819c2511510e77d2fd,2027-01-01T05:37:57Z,2026-12-27T12:37:21Z,Nonlinear,conthist-tweak-2,STC,0,10+0.1,1,0,2,rejected,80608,-0.58,1.17,692.2
 6b2c3856718fdce2b2196dd3,2027-01-01T07:43:01Z,2026-12-23T21:08:38Z,feeling4vibes,test/mp-bonus-for-attacking-the-opponent-3,STC,0,10+0.1,1,0,2,passed,221952,0.89,0.71,1905.8
 6b25bbfc356dabb25c64b89d,2027-01-01T10:15:27Z,2026-12-18T23:04:28Z,fauzi2,14005,STC,0,10+0.1,1,-1.75,0.25,passed,641472,-0.23,0.42,5508.1
+6b30d4289c2511510e77d263,2027-01-01T10:28:56Z,2026-12-27T09:02:32Z,Vizvezdenec,movepickerTwks7,STC,0,10+0.1,1,0,2,rejected,68320,-0.77,1.26,586.6
