@@ -10604,3 +10604,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b368689aa4fe0e79e71fb20,2027-01-01T02:14:04Z,2026-12-31T16:44:57Z,penneponne,c2s/75-tm-reply-eval-guarded,STC,0,10+0.1,1,0,2,rejected,38240,-1.71,1.64,328.4
 6b33d8b79c2511510e77d6f6,2027-01-01T03:02:29Z,2026-12-29T15:58:47Z,0x539,mp-filter-ttmove,LTC,0,60+0.6,1,-1.75,0.25,passed,87882,0.57,1.04,4527.7
 6b36c1f2512ebc0fe2467230,2027-01-01T03:10:28Z,2026-12-31T20:58:26Z,ianfab,cfut_see2,STC,0,10+0.1,1,0,2,rejected,2496,-36.89,6.95,21.4
+6b3102b59c2511510e77d2f5,2027-01-01T04:14:21Z,2026-12-27T12:21:09Z,Nonlinear,conthist-tweak-2,STC,0,10+0.1,1,0,2,rejected,97856,-0.40,1.06,840.3
