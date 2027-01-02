@@ -1,9 +1,10 @@
 id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,llr,started
-6b38cada0d9277bc57ace3d9,rustamcpp,lmr-recheck-bonus,STC,0,10+0.1,1,0,2,38976,1.70,1.67,772,77,1.63,2027-01-02T10:00:58Z
-6b38cfc00d9277bc57ace3f9,Benroc,null-tt-rebased,LTC,0,60+0.6,1,0.5,2.5,25614,0.64,1.91,763,53,-0.03,2027-01-02T10:21:52Z
-6b3872f0e391e070d0515837,sohanbhat,near-tt-cutoff,STC,0,10+0.1,1,0,2,156864,0.72,0.83,209,18,1.24,2027-01-02T03:45:52Z
-6b3785e176b88b50d69b138a,fauzi2,14005,LTC,0,60+0.6,1,-1.75,0.25,114342,-0.23,0.92,191,12,0.46,2027-01-01T10:54:25Z
-6b38cc690d9277bc57ace3e1,rustamcpp,eval-record-margin,STC,0,10+0.1,1,0,2,16288,-0.79,2.61,104,13,-0.71,2027-01-02T10:07:37Z
+6b3785e176b88b50d69b138a,fauzi2,14005,LTC,0,60+0.6,1,-1.75,0.25,119436,-0.17,0.90,1308,122,0.75,2027-01-01T10:54:25Z
+6b3872f0e391e070d0515837,sohanbhat,near-tt-cutoff,STC,0,10+0.1,1,0,2,166848,0.77,0.81,708,76,1.64,2027-01-02T03:45:52Z
+6b38cfc00d9277bc57ace3f9,Benroc,null-tt-rebased,LTC,0,60+0.6,1,0.5,2.5,31200,-0.09,1.73,157,16,-0.88,2027-01-02T10:21:52Z
+6b38caff0d9277bc57ace3db,Gruenerapfel,tt-cutoff-reject-5pct,STC,0,10+0.1,1,0,2,0,,,19,1,0.00,2027-01-02T10:01:35Z
+6b38e164233732ebe9e4feea,xoto,moretime1,STC,0,10+0.1,1,0,2,0,,,8,1,0.00,2027-01-02T11:37:08Z
+6b38cc760d9277bc57ace3e3,rustamcpp,qsearch-tt-margin,STC,0,10+0.1,1,0,2,0,,,4,1,0.00,2027-01-02T10:07:50Z
 6b388cefe391e070d051587d,AdrianStockfish,TT,STC,0,10+0.1,1,0,2,9824,-0.42,3.16,0,0,-0.31,2027-01-02T05:36:47Z
 6b2fd60bf71068189eef29c3,AdrianStockfish,iirCheck,STC,0,10+0.1,1,0,2,92032,-0.03,1.10,0,0,-1.62,2026-12-26T14:58:19Z
 6b36c407512ebc0fe2467234,alunwarn,thread-local-bounds-320k,SMP,0,20+0.2,8,0.5,2.5,0,,,0,0,0.00,2026-12-31T21:07:19Z
@@ -41,7 +42,6 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b36ddd1512ebc0fe2467442,fwoodruff,window-grid-nearest,STC,0,10+0.1,1,0,2,66464,0.07,1.29,0,0,-0.94,2026-12-31T22:57:21Z
 6b24638501de54bfcf119ca9,Gruenerapfel,codex/previous-score-only,LTC,0,60+0.6,1,-1.75,0.25,333204,-0.50,0.54,0,0,-1.90,2026-12-17T22:34:45Z
 6b37e2052a20042247db764f,Gruenerapfel,lmr-skip-short-research,LTC,0,60+0.6,1,0.5,2.5,33714,-0.12,1.68,0,0,-0.99,2027-01-01T17:27:33Z
-6b38caff0d9277bc57ace3db,Gruenerapfel,tt-cutoff-reject-5pct,STC,0,10+0.1,1,0,2,0,,,0,0,0.00,2027-01-02T10:01:35Z
 6b37ccfb0f2f8f00f922efab,ianfab,eval_above_beta,LTC,0,60+0.6,1,0.5,2.5,23664,-0.26,2.02,0,0,-0.81,2027-01-01T15:57:47Z
 6b2d8eea718fdce2b2196ee5,ianfab,lmr_ttupper,LTC,0,60+0.6,1,0.5,2.5,60474,0.01,1.26,0,0,-1.48,2026-12-24T21:30:18Z
 6b362483331a3068d26b8ee9,ianfab,se_corrhist,STC,0,10+0.1,1,0,2,83040,0.11,1.15,0,0,-1.07,2026-12-31T09:46:43Z
@@ -81,7 +81,7 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b2a423d718fdce2b2196c4d,rn,effort-transpositions,STC,0,10+0.1,1,0,2,410400,0.36,0.52,0,0,-1.78,2026-12-22T09:26:21Z
 6b2e2b68eaebfcf40224b9a0,rn,rm-followPV,LTC,0,60+0.6,1,-1.75,0.25,66774,-0.98,1.19,0,0,-1.58,2026-12-25T08:38:00Z
 6b3788b376b88b50d69b1392,rn,rm-itervalue,LTC,0,60+0.6,1,-1.75,0.25,35274,-1.39,1.59,0,0,-1.42,2027-01-01T11:06:27Z
-6b38cc760d9277bc57ace3e3,rustamcpp,qsearch-tt-margin,STC,0,10+0.1,1,0,2,0,,,0,0,0.00,2027-01-02T10:07:50Z
+6b38cc690d9277bc57ace3e1,rustamcpp,eval-record-margin,STC,0,10+0.1,1,0,2,17824,-0.25,2.49,0,0,-0.45,2027-01-02T10:07:37Z
 6b2490ef356dabb25c64b6e0,sg,blending_node_type2,VVLTC,0,60+0.6,8,-1.75,0.25,21104,-0.41,1.87,0,0,-0.10,2026-12-18T01:48:31Z
 6b2d8f20718fdce2b2196ee7,sg,blending_node_type3,LTC,0,60+0.6,1,0.5,2.5,51000,-0.00,1.37,0,0,-1.27,2026-12-24T21:31:12Z
 6b2dd48d718fdce2b2196f4c,sg,tune_reduction_node_type,SPSA,0,60+0.6,8,,,5918,0.70,3.58,0,0,,2026-12-25T02:27:25Z
@@ -103,5 +103,4 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b26b834356dabb25c64ba19,Vizvezdenec,movepickerTwks6,STC,0,10+0.1,1,0,2,226912,0.36,0.70,0,0,-0.99,2026-12-19T17:00:36Z
 6b38a6c3e32e4850432b2a51,Vizvezdenec,nmpDepthInc1,STC,0,10+0.1,1,0,2,18016,0.02,2.48,0,0,-0.29,2027-01-02T07:26:59Z
 6b35489ca417f7728a1cdb34,vsnehank,quiet-sibling-record,STC,0,10+0.1,1,0,2,14144,-0.56,2.78,0,0,-0.51,2026-12-30T18:08:28Z
-6b38e164233732ebe9e4feea,xoto,moretime1,STC,0,10+0.1,1,0,2,0,,,0,0,0.00,2027-01-02T11:37:08Z
 6b2fdc22f71068189eef29c8,xoto,tm_model_2c,STC,0,10+0.1,1,0,2,86432,-0.02,1.12,0,0,-1.48,2026-12-26T15:24:18Z

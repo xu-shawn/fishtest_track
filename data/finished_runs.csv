@@ -10639,3 +10639,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b2faa60f71068189eef29ac,2027-01-02T09:43:24Z,2026-12-26T11:52:00Z,Gruenerapfel,rfp-uncertainty-protect,STC,0,10+0.1,1,0,2,stopped,90176,0.15,1.10,774.3
 6b38b4b1e32e4850432b2a5c,2027-01-02T09:57:22Z,2027-01-02T08:26:25Z,fwoodruff,window-grid,LTC,0,60+0.6,1,0.5,2.5,rejected,14298,-4.96,2.59,736.6
 6b3819cc2a20042247db76a5,2027-01-02T10:45:01Z,2027-01-01T21:25:32Z,linrock,neon-sparse-2chain,STC,0,10+0.1,1,-1.75,0.25,passed,60736,0.99,1.27,521.5
+6b38cada0d9277bc57ace3d9,2027-01-02T13:10:26Z,2027-01-02T10:00:58Z,rustamcpp,lmr-recheck-bonus,STC,0,10+0.1,1,0,2,passed,64224,1.82,1.30,551.5
