@@ -1,10 +1,9 @@
 id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,llr,started
-6b3872f0e391e070d0515837,sohanbhat,near-tt-cutoff,STC,0,10+0.1,1,0,2,108320,1.06,1.00,906,87,2.13,2027-01-02T03:45:52Z
-6b38cfc00d9277bc57ace3f9,Benroc,null-tt-rebased,LTC,0,60+0.6,1,0.5,2.5,14844,0.40,2.51,655,47,-0.15,2027-01-02T10:21:52Z
-6b38cada0d9277bc57ace3d9,rustamcpp,lmr-recheck-bonus,STC,0,10+0.1,1,0,2,9472,1.54,3.42,219,24,0.34,2027-01-02T10:00:58Z
-6b3785e176b88b50d69b138a,fauzi2,14005,LTC,0,60+0.6,1,-1.75,0.25,108414,-0.14,0.94,92,7,0.78,2027-01-01T10:54:25Z
-6b38cc690d9277bc57ace3e1,rustamcpp,eval-record-margin,STC,0,10+0.1,1,0,2,2144,4.86,7.20,16,2,0.32,2027-01-02T10:07:37Z
-6b383835e391e070d0515805,Benroc,relative-eval-gain-no-cmh,LTC,0,60+0.6,1,-1.75,0.25,82272,-0.37,1.08,4,1,-0.10,2027-01-01T23:35:17Z
+6b3785e176b88b50d69b138a,fauzi2,14005,LTC,0,60+0.6,1,-1.75,0.25,111204,-0.23,0.93,519,36,0.46,2027-01-01T10:54:25Z
+6b38cfc00d9277bc57ace3f9,Benroc,null-tt-rebased,LTC,0,60+0.6,1,0.5,2.5,19812,1.00,2.18,512,44,0.24,2027-01-02T10:21:52Z
+6b3872f0e391e070d0515837,sohanbhat,near-tt-cutoff,STC,0,10+0.1,1,0,2,141440,1.05,0.88,451,39,2.71,2027-01-02T03:45:52Z
+6b38cc690d9277bc57ace3e1,rustamcpp,eval-record-margin,STC,0,10+0.1,1,0,2,8192,1.74,3.70,264,30,0.34,2027-01-02T10:07:37Z
+6b38cada0d9277bc57ace3d9,rustamcpp,lmr-recheck-bonus,STC,0,10+0.1,1,0,2,16960,2.23,2.55,144,18,1.00,2027-01-02T10:00:58Z
 6b388cefe391e070d051587d,AdrianStockfish,TT,STC,0,10+0.1,1,0,2,9824,-0.42,3.16,0,0,-0.31,2027-01-02T05:36:47Z
 6b2fd60bf71068189eef29c3,AdrianStockfish,iirCheck,STC,0,10+0.1,1,0,2,92032,-0.03,1.10,0,0,-1.62,2026-12-26T14:58:19Z
 6b36c407512ebc0fe2467234,alunwarn,thread-local-bounds-320k,SMP,0,20+0.2,8,0.5,2.5,0,,,0,0,0.00,2026-12-31T21:07:19Z
@@ -12,6 +11,7 @@ id,username,branch,type,net,tc,threads,elo0,elo1,games,elo,elo95,cores,workers,l
 6b3595607628cc4accf9afa4,Benroc,nearnull-depth-nodes5m,VVLTC,0,60+0.6,8,0.5,2.5,0,,,0,0,0.00,2026-12-30T23:36:00Z
 6b33ae659c2511510e77d6c7,Benroc,nearnull-tt,STC,0,10+0.1,1,0,2,26912,-0.53,2.02,0,0,-0.93,2026-12-29T12:58:13Z
 6b295ce2718fdce2b2196b66,Benroc,nearnull-undo,STC,0,10+0.1,1,0,2,186816,0.35,0.77,0,0,-0.86,2026-12-21T17:07:46Z
+6b383835e391e070d0515805,Benroc,relative-eval-gain-no-cmh,LTC,0,60+0.6,1,-1.75,0.25,82296,-0.38,1.08,0,0,-0.12,2027-01-01T23:35:17Z
 6b2123fd01de54bfcf119967,bobbypaper,correction-prefetch-fields,STC,0,10+0.1,1,0,2,484416,0.41,0.45,0,0,-0.92,2026-12-15T11:26:53Z
 6b2c35ee718fdce2b2196dd0,bobbypaper,smp-thread-disagreement-v1-fixed,SMP,0,20+0.2,8,0.5,2.5,51040,0.68,1.30,0,0,0.06,2026-12-23T20:58:22Z
 6b3851d1e391e070d0515828,CoderProandTester,search-context-aware-lmr,STC,0,10+0.1,1,0,2,0,,,0,0,0.00,2027-01-02T01:24:33Z
