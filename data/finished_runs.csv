@@ -10617,6 +10617,7 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b36bc70e43e428daec4fe23,2027-01-01T15:35:38Z,2026-12-31T20:34:56Z,Vizvezdenec,nmpReturnSEreb1,LTC,0,60+0.6,1,0.5,2.5,stopped,76914,0.44,1.11,3962.6
 6b37c0e576b88b50d69b13c4,2027-01-01T16:06:23Z,2027-01-01T15:06:13Z,Benroc,relative-eval-gain-offset,STC,0,10+0.1,1,0,2,passed,36864,2.83,1.72,316.5
 6b37cf220f2f8f00f922efb1,2027-01-01T16:06:58Z,2027-01-01T16:06:58Z,Benroc,relative-eval-gain-offset,STC,0,10+0.1,1,0,2,stopped,0,,,0.0
+6b3219a99c2511510e77d522,2027-01-01T16:40:07Z,2026-12-28T08:11:21Z,jmuzhen,clean-ttmove-hist,STC,0,10+0.1,1,0,2,stopped,51456,-0.22,1.46,441.8
 6b2ddf7d718fdce2b2196f50,2027-01-01T17:21:47Z,2026-12-25T03:14:05Z,ChairSleeper,exp/eval-record-init,STC,0,10+0.1,1,0,2,rejected,156544,-0.07,0.84,1344.2
 6b36a087c909e03418f8af8d,2027-01-01T19:40:20Z,2026-12-31T18:35:51Z,aleks,threat-history,STC,0,10+0.1,1,0,2,passed,75104,1.64,1.22,644.9
 6b3801b62a20042247db7661,2027-01-01T19:42:46Z,2027-01-01T19:42:46Z,cooper,simplify-qsearch-blends,STC,0,10+0.1,1,-1.75,0.25,stopped,0,,,0.0
