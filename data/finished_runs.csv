@@ -10631,3 +10631,5 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b383359e391e070d0515800,2027-01-02T00:29:52Z,2027-01-01T23:14:33Z,ianfab,cut_below_alpha,STC,0,10+0.1,1,0,2,rejected,22624,-3.32,2.19,194.3
 6b382ffee391e070d05157fb,2027-01-02T01:00:36Z,2027-01-01T23:00:14Z,CoderProandTester,search-nnue-pawn-structure-cache,STC,0,10+0.1,1,0,2,rejected,19456,-3.80,2.27,167.1
 6b2d8cf5718fdce2b2196edf,2027-01-02T03:08:32Z,2026-12-24T21:21:57Z,Benroc,null-tt,STC,0,10+0.1,1,0,2,passed,195712,0.94,0.75,1680.5
+6b383f33e391e070d051580c,2027-01-02T03:20:11Z,2027-01-02T00:05:07Z,cooper,all-node-deep-reduction,LTC,0,60+0.6,1,0.5,2.5,stopped,24792,-0.42,1.96,1277.3
+6b381e762a20042247db76ae,2027-01-02T04:00:24Z,2027-01-01T21:45:26Z,anurag2801,history-tt-balanced,STC,0,10+0.1,1,0,2,rejected,71808,-0.71,1.24,616.6
