@@ -10625,3 +10625,4 @@ id,finished,started,username,branch,type,net,tc,threads,elo0,elo1,outcome,games,
 6b382695e391e070d05157ec,2027-01-01T22:20:05Z,2027-01-01T22:20:05Z,ishu,tune-eval-margins-v2,SPSA,0,60+0.6,1,,,stopped,0,,,0.0
 6b381bd92a20042247db76a9,2027-01-01T22:21:35Z,2027-01-01T21:34:17Z,elarif,sacrifice-extension,STC,0,10+0.1,1,0,2,rejected,11456,-7.10,3.10,98.4
 6b38051a2a20042247db7676,2027-01-01T23:28:42Z,2027-01-01T19:57:14Z,cooper,all-node-deep-reduction,STC,0,10+0.1,1,0,2,passed,94464,1.41,1.08,811.1
+6b38268de391e070d05157ea,2027-01-01T23:49:46Z,2027-01-01T22:19:57Z,fwoodruff,runaway-lines,STC,0,10+0.1,1,0,2,rejected,21248,-3.63,2.28,182.4

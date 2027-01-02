@@ -10728,3 +10728,111 @@ date,kind,name,core_hours,count_hours,mnps_hours
 2027-01-01,hours,compiler,24.0,0.0,
 2027-01-01,hours,contributor,24.0,0.0,
 2027-01-01,hours,mnps,24.0,0.0,
+2027-01-02,arch,apple-silicon,14.5,2.5,17.1
+2027-01-02,arch,armv8-dotprod,116.4,6.5,91.9
+2027-01-02,arch,loongarch64-lasx,19.0,1.0,6.7
+2027-01-02,arch,x86-64-avx2,121.4,9.0,80.8
+2027-01-02,arch,x86-64-avx512,262.4,31.5,117.3
+2027-01-02,arch,x86-64-avx512icl,140.4,20.5,166.4
+2027-01-02,arch,x86-64-avxvnni,68.5,8.0,53.8
+2027-01-02,arch,x86-64-bmi2,236.9,25.0,134.3
+2027-01-02,arch,x86-64-sse41-popcnt,4.0,1.0,0.9
+2027-01-02,arch,x86-64-vnni512,39.0,1.0,26.1
+2027-01-02,author,anurag2801,12.0,0.5,
+2027-01-02,author,Benroc,268.4,1.0,
+2027-01-02,author,CoderProandTester,66.0,0.5,
+2027-01-02,author,cooper,286.8,0.5,
+2027-01-02,author,feeling4vibes,113.4,0.5,
+2027-01-02,author,Gruenerapfel,0.5,0.5,
+2027-01-02,author,ianfab,212.9,0.5,
+2027-01-02,author,rn,62.5,0.5,
+2027-01-02,compiler,clang++ 17.0.0,3.5,0.5,3.4
+2027-01-02,compiler,clang++ 17.0.6,12.0,0.5,11.6
+2027-01-02,compiler,clang++ 18.1.3,2.0,1.0,0.9
+2027-01-02,compiler,clang++ 21.0.0,9.0,1.5,10.8
+2027-01-02,compiler,clang++ 21.1.3,2.0,0.5,2.8
+2027-01-02,compiler,clang++ 22.1.8,110.9,2.5,106.4
+2027-01-02,compiler,clang++ 23.1.8,10.5,1.5,7.3
+2027-01-02,compiler,g++ 10.2.1,28.0,1.0,11.3
+2027-01-02,compiler,g++ 10.5.0,2.0,0.5,1.1
+2027-01-02,compiler,g++ 11.4.0,4.0,0.5,1.6
+2027-01-02,compiler,g++ 12.2.0,1.5,0.5,2.3
+2027-01-02,compiler,g++ 13.3.0,350.3,36.5,172.8
+2027-01-02,compiler,g++ 13.3.1,8.0,0.5,4.7
+2027-01-02,compiler,g++ 14.2.0,91.9,4.5,41.0
+2027-01-02,compiler,g++ 15.1.0,2.0,0.5,0.6
+2027-01-02,compiler,g++ 15.2.0,164.4,34.5,126.5
+2027-01-02,compiler,g++ 16.1.0,24.0,2.0,8.8
+2027-01-02,compiler,g++ 16.2.0,106.9,10.0,119.6
+2027-01-02,compiler,g++ 16.2.1,89.5,7.0,61.3
+2027-01-02,contributor,0x539,102.9,2.0,89.4
+2027-01-02,contributor,ali-al-zhrani,0.5,0.5,0.2
+2027-01-02,contributor,amicic,3.0,0.5,2.0
+2027-01-02,contributor,AngelBePro,2.0,0.5,0.3
+2027-01-02,contributor,Antihistamine,3.0,1.0,2.1
+2027-01-02,contributor,ChessDBCN,235.9,29.5,101.9
+2027-01-02,contributor,chunter18,9.0,1.0,5.3
+2027-01-02,contributor,CypressChess,20.0,2.5,8.3
+2027-01-02,contributor,DADA,1.5,0.5,1.4
+2027-01-02,contributor,DMBK,4.0,0.5,2.9
+2027-01-02,contributor,Drewsel,1.5,0.5,0.6
+2027-01-02,contributor,Dubslow,6.0,0.5,6.6
+2027-01-02,contributor,Epic29,4.0,0.5,5.4
+2027-01-02,contributor,EWouters,10.5,1.5,7.3
+2027-01-02,contributor,fogleman,16.5,1.5,9.2
+2027-01-02,contributor,fwoodruff,2.0,0.5,2.8
+2027-01-02,contributor,g70333,0.5,0.5,0.1
+2027-01-02,contributor,gekkehenker,6.0,1.0,5.0
+2027-01-02,contributor,goyosFishTest,1.0,0.5,0.5
+2027-01-02,contributor,gvreuls,8.0,0.5,4.7
+2027-01-02,contributor,InverseInductor,2.0,0.5,2.4
+2027-01-02,contributor,javran,4.0,0.5,4.7
+2027-01-02,contributor,johnwinning,3.0,0.5,2.4
+2027-01-02,contributor,JonstonChan,2.0,1.0,0.9
+2027-01-02,contributor,Lavis,2.0,0.5,2.1
+2027-01-02,contributor,leszek,7.5,0.5,2.4
+2027-01-02,contributor,lvdv,6.0,0.5,4.4
+2027-01-02,contributor,M0CZY,2.0,0.5,0.5
+2027-01-02,contributor,MarcusTullius,10.0,0.5,10.5
+2027-01-02,contributor,marik0,2.0,0.5,0.6
+2027-01-02,contributor,markkulix,1.0,0.5,1.4
+2027-01-02,contributor,maximmasiutin,5.0,1.0,1.7
+2027-01-02,contributor,mecevdimitar,7.5,0.5,1.8
+2027-01-02,contributor,MediumBerry5575,93.9,23.5,84.6
+2027-01-02,contributor,megaman7de,5.0,0.5,3.1
+2027-01-02,contributor,Mineta,8.0,0.5,17.0
+2027-01-02,contributor,msnt,4.0,0.5,4.6
+2027-01-02,contributor,mtw,53.0,1.5,73.5
+2027-01-02,contributor,niklasf,31.5,0.5,16.2
+2027-01-02,contributor,OCISHI,1.0,0.5,0.5
+2027-01-02,contributor,okrout,47.0,3.5,36.4
+2027-01-02,contributor,orangeandblue,1.5,0.5,1.9
+2027-01-02,contributor,qgluca,2.0,0.5,3.4
+2027-01-02,contributor,RickGroszkiewicz,0.5,0.5,0.3
+2027-01-02,contributor,rn,4.0,0.5,1.5
+2027-01-02,contributor,sanityeclipse000,6.0,0.5,3.1
+2027-01-02,contributor,sebastronomy,13.5,1.0,14.0
+2027-01-02,contributor,Serpensin,0.5,0.5,0.2
+2027-01-02,contributor,Spprtr,3.5,0.5,2.3
+2027-01-02,contributor,Squidroot,1.0,0.5,0.4
+2027-01-02,contributor,sylvek,6.5,1.5,5.2
+2027-01-02,contributor,szupaw,4.0,1.5,1.9
+2027-01-02,contributor,technologov,36.0,1.5,16.4
+2027-01-02,contributor,theforgottentime,1.5,0.5,1.5
+2027-01-02,contributor,ThreeSadPandas,1.0,0.5,0.4
+2027-01-02,contributor,tolkki963,8.0,1.0,4.7
+2027-01-02,contributor,Torom,12.0,0.5,10.9
+2027-01-02,contributor,Vejlby,2.0,0.5,1.7
+2027-01-02,contributor,Wencey,75.0,2.0,25.8
+2027-01-02,contributor,wizzouk,83.5,3.0,51.7
+2027-01-02,contributor,WoodMan777,6.0,1.0,4.0
+2027-01-02,contributor,xuhdev,1.5,1.0,2.1
+2027-01-02,contributor,YvesKn,2.0,0.5,0.6
+2027-01-02,contributor,zeryl,6.5,0.5,4.4
+2027-01-02,contributor,Zirie,7.5,0.5,7.0
+2027-01-02,contributor,zoe,2.0,0.5,0.5
+2027-01-02,hours,arch,0.5,0.0,
+2027-01-02,hours,author,0.5,0.0,
+2027-01-02,hours,compiler,0.5,0.0,
+2027-01-02,hours,contributor,0.5,0.0,
+2027-01-02,hours,mnps,0.5,0.0,
